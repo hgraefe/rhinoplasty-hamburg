@@ -13,7 +13,6 @@ function getLocale(request: NextRequest) {
 }
 
 export function middleware(request: NextRequest) {
-    // Check if there is any supported locale in the pathname
     const {pathname} = request.nextUrl
     const pathnameHasLocale = acceptedLocales.some(
         (locale) => pathname.startsWith(`/${locale}/`) || pathname === `/${locale}`
@@ -24,8 +23,6 @@ export function middleware(request: NextRequest) {
     // Redirect if there is no locale
     const locale = getLocale(request)
     request.nextUrl.pathname = `/${locale}${pathname}`
-    // e.g. incoming request is /products
-    // The new URL is now /en-US/products
     return NextResponse.redirect(request.nextUrl)
 }
 
@@ -34,6 +31,6 @@ export const config = {
         // Skip all internal paths (_next)
         '/((?!_next).*)',
         // Optional: only run on root (/) URL
-        // '/'
+        '/'
     ],
 }

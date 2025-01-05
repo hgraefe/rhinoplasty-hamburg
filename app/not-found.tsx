@@ -1,9 +1,17 @@
+import RootLayout from "@/app/[lang]/layout";
+import Link from "next/link";
+
 export default function NotFound() {
     return (
-        <main className={"w-screen h-screen flex justify-center items-center"}>
-            <div>
-                <h1>404 - Page Not Found</h1>
-            </div>
-        </main>
+        <RootLayout params={Promise.resolve({lang: "de"})}>
+            <main className={"flex flex-grow justify-center items-center bg-primary text-light"}>
+                <div className={"text-center flex flex-col space-y-4"}>
+                    <h1 className={"text-4xl"}>Seite konnte nicht gefunden werden.</h1>
+                    <p className={"text-lg"}>Versuche es später erneut oder kehre auf die <Link href={"/"} className={
+                        "underline font-bold"
+                    }>Homepage</Link> zurück.</p>
+                </div>
+            </main>
+        </RootLayout>
     )
 }
