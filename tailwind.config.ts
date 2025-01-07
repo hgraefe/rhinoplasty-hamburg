@@ -12,6 +12,9 @@ export default {
         "primary": "#040827",
         "light": "#F2F0EF",
       },
+      gridTemplateColumns: {
+        "xl": "repeat(12, 82px)",
+      }
     },
   },
   plugins: [],
