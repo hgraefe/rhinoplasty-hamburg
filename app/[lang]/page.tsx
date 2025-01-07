@@ -1,4 +1,5 @@
 import Link from "next/link";
+import {getTranslation} from "@/app/util";
 
 export default async function Home({params}: Readonly<{ params: Promise<{ lang: string }> }>) {
     const lang = (await params).lang;
@@ -8,15 +9,11 @@ export default async function Home({params}: Readonly<{ params: Promise<{ lang: 
                 className={"bg-primary grid xl:grid-cols-xl xl:gap-5 justify-center xl:h-[calc(100vh-5rem)] relative overflow-hidden text-light"}>
                 <div
                     className={"z-20 col-start-2 col-span-6 size-full flex flex-col justify-center xl:space-y-6 pb-20"}>
-                    <h2 className={"text-5xl font-bold"}>Rhinoplastik für Hamburg</h2>
-                    <p className={"w-[80%]"}>
-                        Als etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA
-                        Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive
-                        ästhetische Verfahren.
-                    </p>
+                    <h2 className={"text-5xl font-bold"}>{getTranslation(lang, "home-hero-title")}</h2>
+                    <p className={"w-[80%]"}>{getTranslation(lang, "home-hero-text")}</p>
                     <p>
                         <Link href={"#"} className={"font-bold underline hover:no-underline xl:pt-3 w-auto"}>
-                            Erfahren Sie mehr
+                            {getTranslation(lang, "home-hero-button")}
                         </Link>
                     </p>
                 </div>

@@ -1,6 +1,7 @@
 import Image from "next/image";
 import Link from "next/link";
 import HeaderLocaleButtons from "@/app/_components/header-locale-buttons";
+import {getTranslation} from "@/app/util";
 
 export default function Header({locale}: { locale: string }) {
     return (
@@ -16,7 +17,7 @@ export default function Header({locale}: { locale: string }) {
                 <div className={"flex items-end justify-end"}>
                     <nav className={"flex xl:space-x-6 items-end"}>
                         <div className={"flex xl:space-x-6 xl:pb-1"}>
-                            <Link href={`/${locale}`} className={"hover:font-bold hover:underline"}>Home</Link>
+                            <Link href={`/${locale}`} className={"hover:font-bold hover:underline"}>{getTranslation(locale, "home-header-navbar-home")}</Link>
                             <Link href={""} className={"hover:font-bold hover:underline"}>Link 2</Link>
                             <Link href={""} className={"hover:font-bold hover:underline"}>Link 3</Link>
                             <Link href={""} className={"hover:font-bold hover:underline"}>Link 3</Link>
@@ -24,7 +25,9 @@ export default function Header({locale}: { locale: string }) {
                         <div className={"flex flex-col items-center"}>
                             <HeaderLocaleButtons locale={locale}/>
                             <Link href={`/${locale}/kontakt`}>
-                                <button className={"xl:px-4 xl:py-1 text-primary bg-light rounded-2xl hover:bg-[#CECDCD]"}>Kontakt</button>
+                                <button className={"xl:px-4 xl:py-1 text-primary bg-light rounded-2xl hover:bg-[#CECDCD]"}>
+                                    {getTranslation(locale, "home-header-navbar-contact")}
+                                </button>
                             </Link>
                         </div>
                     </nav>
