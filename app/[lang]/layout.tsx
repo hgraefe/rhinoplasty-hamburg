@@ -1,6 +1,7 @@
 import type {Metadata} from "next";
 import {Afacad} from "next/font/google";
 import "../globals.css";
+import Header from "@/app/_components/header";
 
 const afacad = Afacad({subsets: ["latin"],});
 
@@ -21,8 +22,9 @@ export default async function RootLayout(
     return (
         <html lang={lang}>
         <body
-            className={`${afacad.className} antialiased min-h-[100vh] flex flex-col`}
+            className={`${afacad.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}
         >
+        <Header locale={lang}/>
         {children}
         </body>
         </html>
