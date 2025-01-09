@@ -1,4 +1,5 @@
 import {getDictionaryNumber, getTranslation} from "@/app/util";
+import BlueBannerCounter from "@/app/_components/bue-banner-counter";
 
 export default function BlueBanner({lang}: { lang: string }) {
     return (
@@ -9,16 +10,7 @@ export default function BlueBanner({lang}: { lang: string }) {
                     <h3 className={"text-4xl font-bold"}>{getTranslation(lang, "blue-banner-title")}</h3>
                     <p className={""}>{getTranslation(lang, "blue-banner-text")}</p>
                 </div>
-                <div className={"xl:w-[25%]"}>
-                    <div className={"xl:space-y-2"}>
-                        <h3 className={"font-bold text-[6rem] leading-[6rem]"}>{getDictionaryNumber(lang, "blue-banner-operative-experience-value")}</h3>
-                        <h4 className={"font-bold text-2xl"}>{getTranslation(lang, "blue-banner-operative-experience-title")}</h4>
-                    </div>
-                    <div className={"xl:space-y-2"}>
-                        <h3 className={"font-bold text-[6rem] leading-[6rem]"}>{getDictionaryNumber(lang, "blue-banner-successful-operations-value")}</h3>
-                        <h4 className={"font-bold text-2xl"}>{getTranslation(lang, "blue-banner-successful-operations-title")}</h4>
-                    </div>
-                </div>
+                <BlueBannerCounter lang={lang}/>
             </div>
         </section>
     )
