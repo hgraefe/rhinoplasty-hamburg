@@ -1,4 +1,4 @@
-import {getDictionaryNumber, getTranslation} from "@/app/util";
+import {getTranslation} from "@/app/util";
 import BlueBannerCounter from "@/app/_components/bue-banner-counter";
 
 export default function BlueBanner({lang}: { lang: string }) {
