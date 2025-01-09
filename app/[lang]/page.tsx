@@ -1,12 +1,13 @@
 import Link from "next/link";
 import {getTranslation} from "@/app/util";
+import BlueBanner from "@/app/_components/blue-banner";
 
 export default async function Home({params}: Readonly<{ params: Promise<{ lang: string }> }>) {
     const lang = (await params).lang;
     return (
-        <main className={""}>
-            <section
-                className={"bg-primary grid xl:grid-cols-xl xl:gap-5 justify-center xl:h-[calc(100vh-5rem)] relative overflow-hidden text-light"}>
+        <main>
+            <section id={"hero"}
+                     className={"bg-primary grid xl:grid-cols-xl xl:gap-5 justify-center xl:h-[calc(100vh-5rem)] relative overflow-hidden text-light"}>
                 <div
                     className={"z-20 col-start-2 col-span-6 size-full flex flex-col justify-center xl:space-y-6 pb-20"}>
                     <h2 className={"text-5xl font-bold"}>{getTranslation(lang, "home-hero-title")}</h2>
@@ -18,7 +19,7 @@ export default async function Home({params}: Readonly<{ params: Promise<{ lang: 
                     </p>
                 </div>
                 <div className={"absolute inset-0 z-10 flex justify-center items-end"}>
-                    <div className={"xl:w-[921px] xl:h-[921px] relative xl:-right-[28rem]"}
+                    <div className={"xl:w-[921px] xl:h-[921px] relative xl:-right-[28rem] opacity-65"}
                          style={{
                              backgroundImage: "url('/hero-stock.png')",
                              backgroundSize: "cover",
@@ -34,6 +35,7 @@ export default async function Home({params}: Readonly<{ params: Promise<{ lang: 
                          }}/>
                 </div>
             </section>
+            <BlueBanner lang={lang}/>
         </main>
     );
 }
