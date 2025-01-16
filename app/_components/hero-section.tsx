@@ -9,14 +9,12 @@ export default function HeroSection({lang}: { lang: string }) {
                 className={"z-20 col-start-2 col-span-6 size-full flex flex-col justify-center xl:space-y-6 pb-20"}>
                 <h2 className={"text-5xl font-bold"}>{getTranslation(lang, "home-hero-title")}</h2>
                 <p className={"w-[80%]"}>{getTranslation(lang, "home-hero-text")}</p>
-                <p>
-                    <Link href={"#"}
-                          className={"font-bold underline hover:no-underline xl:pt-3 w-auto flex items-center space-x-4 group"}>
+                <Link href={"#"}
+                      className={"font-bold underline hover:no-underline xl:pt-3 flex items-center space-x-4 group"}>
                         <span>{getTranslation(lang, "home-hero-button")}</span>
                         <ArrowSmall
                             className={"xl:-translate-x-2 xl:duration-500 ease-in-out group-hover:translate-x-0 w-5"}/>
-                    </Link>
-                </p>
+                </Link>
             </div>
             <div className={"absolute inset-0 z-10 flex justify-center items-end"}>
                 <div className={"xl:w-[921px] xl:h-[921px] relative xl:-right-[28rem] opacity-65"}

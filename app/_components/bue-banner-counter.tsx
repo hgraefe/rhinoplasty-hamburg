@@ -5,7 +5,7 @@ import CountUp from "react-countup";
 
 export default function BlueBannerCounter({lang}: { lang: string }) {
     return (
-        <div className={"xl:w-[25%]"}>
+        <div className={""}>
             <div className={"xl:space-y-2"}>
                 <h3 className={"font-bold text-[6rem] leading-[6rem]"}>
                     <CountUp end={getDictionaryNumber(lang, "blue-banner-operative-experience-value")} duration={3.5}
