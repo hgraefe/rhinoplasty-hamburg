@@ -31,33 +31,25 @@
     "de": "Operative Erfahrung",
     "en": "Operative Experience"
   },
-  "blue-banner-operative-experience-value": {
-    "de": "21",
-    "en": "21"
-  },
   "blue-banner-successful-operations-title": {
     "de": "Erfolgreiche Operationen",
     "en": "Successful Operations"
   },
   "blue-banner-successful-operations-value": {
-    "de": "3146",
-    "en": "3146"
+    "de": "4500",
+    "en": "4500"
   },
   "white-banner-title": {
     "de": "Rhinoplastik - [...Fakten blabla...]",
     "en": "Rhinoplasty - [...facts blabla...]"
   },
   "white-banner-text": {
-    "de": "Als etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive ästhetische Verfahren.\nAls etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive ästhetische Verfahren.\n\nAls etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive ästhetische Verfahren.\n\nAls etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive ästhetische Verfahren.\nAls etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive ästhetische Verfahren.\n\nAls etabliertes Institut für Filler, Hyaluron und Botox®-Kurse in Berlin widmet sich die MIA Akademie der Förderung der fachlichen Kompetenz und dem Verständnis für minimalinvasive ästhetische Verfahren.",
+    "de": "Die Rhinoplastik, auch Nasenkorrektur genannt, ist einer der häufigsten und anspruchsvollsten Eingriffe der ästhetischen und funktionellen Chirurgie. Sie dient dazu, die Form, Größe und Funktion der Nase zu optimieren und individuell an die Proportionen des Gesichts anzupassen. Ob zur Korrektur von Höckern, Schiefnasen, breiten Nasenrücken oder unproportionalen Nasenspitzen, oder zur Behebung von Atemproblemen – die Rhinoplastik vereint Ästhetik und Funktion auf höchstem Niveau. \nEs gibt verschiedene Techniken, darunter die geschlossene Methode ohne äußere Narben, die offene Methode für komplexe Korrekturen sowie moderne Verfahren wie die „Dorsal Preservation“, die den natürlichen Nasenrücken bewahrt. Für strukturelle Eingriffe wird oft körpereigenes Material wie Knorpel und Faszien verwendet, um stabile und natürliche Ergebnisse zu erzielen. ",
     "en": "As an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional expertise and understanding of minimally invasive aesthetic procedures.\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional competence and understanding of minimally invasive aesthetic procedures.\n\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional competence and understanding of minimally invasive aesthetic procedures.\n\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional expertise and understanding of minimally invasive aesthetic procedures.\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional expertise and understanding of minimally invasive aesthetic procedures.\n\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional competence and understanding of minimally invasive aesthetic procedures."
   },
-  "cards-title-1": {
-    "de": "Kachelgruppe 1",
-    "en": "Cardgroup 1"
-  },
-  "cards-title-2": {
-    "de": "Kachelgruppe 2",
-    "en": "Cardgroup 2"
+  "cards-title-about-nose": {
+    "de": "Über die Nase",
+    "en": "About the Nose"
   },
   "card-1": {
     "de": "Kachel 1",
