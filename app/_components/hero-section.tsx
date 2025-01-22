@@ -19,7 +19,7 @@ export default function HeroSection({lang}: { lang: string }) {
             <div className={"absolute inset-0 z-10 flex justify-center items-end"}>
                 <div className={"xl:w-[921px] xl:h-[921px] relative xl:-right-[28rem] opacity-65"}
                      style={{
-                         backgroundImage: "url('/hero-stock.png')",
+                         backgroundImage: "url('/assets/hero-stock.png')",
                          backgroundSize: "cover",
                          backgroundPosition: "center"
                      }}/>
