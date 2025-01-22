@@ -13,18 +13,15 @@ export const metadata: Metadata = {
 export default async function RootLayout(
     {
         children,
-        params
     }: Readonly<{
         children: React.ReactNode;
-        params: Promise<{ lang: string }>
     }>) {
-    const lang = (await params).lang;
     return (
-        <html lang={lang}>
+        <html lang={"de"}>
         <body
             className={`${afacad.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}
         >
-        <Header locale={lang}/>
+        <Header locale={"de"}/>
         {children}
         </body>
         </html>

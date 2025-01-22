@@ -8,15 +8,21 @@ export default function HeaderLocaleButtons({locale}: { locale: string }) {
 
     const replaceLocale = (newLocale: string) => {
         const segments = pathname.split('/');
-        segments[1] = newLocale;
+        if (segments[1] === 'en' || segments[1] === 'de') {
+            segments[1] = newLocale;
+        } else {
+            segments.splice(1, 0, newLocale);
+        }
         return segments.join('/');
     };
 
     return (
         <div className={"flex xl:space-x-2 xl:pb-1"}>
-            <Link href={replaceLocale('en')} className={`${locale === 'en' ? 'underline' : ''} hover:font-bold hover:underline`}>EN</Link>
+            <Link href={replaceLocale('en')}
+                  className={`${locale === 'en' ? 'underline' : ''} hover:font-bold hover:underline`}>EN</Link>
             <p className={"font-bold"}>|</p>
-            <Link href={replaceLocale('de')} className={`${locale === 'de' ? 'underline' : ''} hover:font-bold hover:underline`}>DE</Link>
+            <Link href={replaceLocale('de')}
+                  className={`${locale === 'de' ? 'underline' : ''} hover:font-bold hover:underline`}>DE</Link>
         </div>
     )
 }
