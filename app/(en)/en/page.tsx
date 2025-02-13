@@ -9,11 +9,12 @@ export default async function Home() {
             <HeroSection lang={"en"}/>
             <BlueBanner lang={"en"}/>
             <WhiteBanner lang={"en"}/>
-            <Cards lang={"en"} cards={[{title: "1", path: "/1"}, {title: "2", path: "/2"}, {title: "3", path: "/3"}, {
-                title: "4",
-                path: `/en/kontakt`
-            }]}
-                   title={"about-nose"}/>
+            <Cards lang={"en"} cards={[
+                {title: "1", path: "/1"},
+                {title: "2", path: "/2"},
+                {title: "3", path: "/3"},
+                {title: "4", path: `/en/kontakt`}
+            ]} title={"about-nose"}/>
         </main>
     );
 }

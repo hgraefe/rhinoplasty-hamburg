@@ -1,5 +1,7 @@
+import Contact from "@/app/_components/contact";
+
 export default function Kontakt() {
     return (
-        <>en</>
+        <Contact lang={"en"}/>
     )
 }

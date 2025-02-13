@@ -9,7 +9,7 @@ export default function Header({locale}: { locale: string }) {
             <div className={"flex col-span-12 justify-between"}>
                 <div className={"flex items-end"}>
                     <Link href={`/${locale}`} className={"flex items-center xl:space-x-4"}>
-                        <Image src={"/logo-small.png"} alt={"logo-small"} width={112} height={50}
+                        <Image src={"/assets/logo-small.png"} alt={"logo-small"} width={112} height={50}
                                className={"h-[50px] rounded-lg"}/>
                         <h1 className={"xl:text-4xl font-bold"}>Dr. Graefe</h1>
                     </Link>

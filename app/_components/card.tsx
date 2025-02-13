@@ -8,7 +8,7 @@ export default function Card({lang, card}: { lang: string, card: { title: string
             <Link href={card.path} className={"group"}>
                 <div className="relative w-full xl:h-64 xl:rounded-t-lg overflow-hidden">
                     <Image
-                        src={'/cards/' + card.title + '.png'}
+                        src={'/assets/cards/' + card.title + '.png'}
                         alt={card.title}
                         fill
                         priority
