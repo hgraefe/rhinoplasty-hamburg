@@ -9,10 +9,13 @@ export default function Home() {
             <HeroSection lang={"de"}/>
             <BlueBanner lang={"de"}/>
             <WhiteBanner lang={"de"}/>
-            <Cards lang={"de"} cards={[{title: "1", path: "/1"}, {title: "2", path: "/2"}, {title: "3", path: "/3"}, {
-                title: "4",
-                path: `/kontakt`
-            }]} title={"about-nose"}/>
+            <Cards lang={"de"} cards={[
+                {title: "septumplasty", path: "/de/nasenkorrektur/septumplastik"},
+                {title: "nosetip-correction", path: "/de/nasenkorrektur/nasenspitzenkorrektur"},
+                {title: "nosespine-correction", path: "/de/nasenkorrektur/nasenrückenkorrektur"},
+                {title: "septorhinoplasty", path: `/de/nasenkorrektur/septorhinoplastik`},
+                {title: "nose-recorrection", path: `/de/nasenkorrektur/nasennachkorrektur`}
+            ]} title={"nose-correction"}/>
         </main>
     );
 }

@@ -31,7 +31,8 @@ export default function BlueBannerCounter({lang}: { lang: string }) {
             <div className={"xl:space-y-2"}>
                 <h3 className={"font-bold xl:text-[6rem] xl:leading-[6rem]"}>
                     <CountUp end={getDictionaryNumber(lang, "blue-banner-successful-operations-value")} duration={3.5}
-                             useEasing={true} enableScrollSpy={true} scrollSpyDelay={200} scrollSpyOnce={true} suffix={"+"}/>
+                             useEasing={true} enableScrollSpy={true} scrollSpyDelay={200} scrollSpyOnce={true}
+                             prefix={"+"}/>
                 </h3>
                 <h4 className={"font-bold xl:text-2xl"}>{getTranslation(lang, "blue-banner-successful-operations-title")}</h4>
             </div>

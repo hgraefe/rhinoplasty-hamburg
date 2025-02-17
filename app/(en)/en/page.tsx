@@ -10,11 +10,12 @@ export default async function Home() {
             <BlueBanner lang={"en"}/>
             <WhiteBanner lang={"en"}/>
             <Cards lang={"en"} cards={[
-                {title: "1", path: "/1"},
-                {title: "2", path: "/2"},
-                {title: "3", path: "/3"},
-                {title: "4", path: `/en/kontakt`}
-            ]} title={"about-nose"}/>
+                {title: "septumplasty", path: "/en/nasenkorrektur/septumplastik"},
+                {title: "nosetip-correction", path: "/en/nasenkorrektur/nasenspitzenkorrektur"},
+                {title: "nosespine-correction", path: "/en/nasenkorrektur/nasenrückenkorrektur"},
+                {title: "septorhinoplasty", path: `/en/nasenkorrektur/septorhinoplastik`},
+                {title: "nose-recorrection", path: `/en/nasenkorrektur/nasennachkorrektur`}
+            ]} title={"nose-correction"}/>
         </main>
     );
 }

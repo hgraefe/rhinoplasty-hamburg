@@ -3,6 +3,38 @@
     "de": "Startseite",
     "en": "Home"
   },
+  "home-header-navbar-nose-correction": {
+    "de": "Nasenkorrektur",
+    "en": "Nose Correction"
+  },
+  "home-header-navbar-nose-correction-septumplasty": {
+    "de": "Septumplastik",
+    "en": "Septumplasty"
+  },
+  "home-header-navbar-nose-correction-nosetip-correction": {
+    "de": "Nasenspitzenkorrektur",
+    "en": "Nose Tip Correction"
+  },
+  "home-header-navbar-nose-correction-nosespine-correction": {
+    "de": "Nasenrückenkorrektur",
+    "en": "Nose Spine Correction"
+  },
+  "home-header-navbar-nose-correction-septorhinoplasty": {
+    "de": "Septorhinoplastik",
+    "en": "Septorhinoplasty"
+  },
+  "home-header-navbar-nose-correction-nose-recorrection": {
+    "de": "Nasennachkorrektur",
+    "en": "Nose Recorrection"
+  },
+  "home-header-navbar-about-dr-graefe": {
+    "de": "Über Dr. Graefe",
+    "en": "About Dr. Graefe"
+  },
+  "home-header-navbar-process": {
+    "de": "Ablauf",
+    "en": "Process"
+  },
   "home-header-navbar-contact": {
     "de": "Kontakt",
     "en": "Contact"
@@ -36,8 +68,8 @@
     "en": "Successful Operations"
   },
   "blue-banner-successful-operations-value": {
-    "de": "4500",
-    "en": "4500"
+    "de": "3100",
+    "en": "3100"
   },
   "white-banner-title": {
     "de": "Rhinoplastik - [...Fakten blabla...]",
@@ -47,24 +79,44 @@
     "de": "Die Rhinoplastik, auch Nasenkorrektur genannt, ist einer der häufigsten und anspruchsvollsten Eingriffe der ästhetischen und funktionellen Chirurgie. Sie dient dazu, die Form, Größe und Funktion der Nase zu optimieren und individuell an die Proportionen des Gesichts anzupassen. Ob zur Korrektur von Höckern, Schiefnasen, breiten Nasenrücken oder unproportionalen Nasenspitzen, oder zur Behebung von Atemproblemen – die Rhinoplastik vereint Ästhetik und Funktion auf höchstem Niveau. \nEs gibt verschiedene Techniken, darunter die geschlossene Methode ohne äußere Narben, die offene Methode für komplexe Korrekturen sowie moderne Verfahren wie die „Dorsal Preservation“, die den natürlichen Nasenrücken bewahrt. Für strukturelle Eingriffe wird oft körpereigenes Material wie Knorpel und Faszien verwendet, um stabile und natürliche Ergebnisse zu erzielen. ",
     "en": "As an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional expertise and understanding of minimally invasive aesthetic procedures.\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional competence and understanding of minimally invasive aesthetic procedures.\n\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional competence and understanding of minimally invasive aesthetic procedures.\n\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional expertise and understanding of minimally invasive aesthetic procedures.\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional expertise and understanding of minimally invasive aesthetic procedures.\n\nAs an established institute for fillers, hyaluronic acid and Botox® courses in Berlin, the MIA Academy is dedicated to promoting professional competence and understanding of minimally invasive aesthetic procedures."
   },
-  "cards-title-about-nose": {
-    "de": "Über die Nase",
-    "en": "About the Nose"
+  "cards-title-nose-correction": {
+    "de": "Nasenkorrektur",
+    "en": "Nose Correction"
   },
-  "card-1": {
-    "de": "Kachel 1",
-    "en": "Card 1"
+  "card-septumplasty": {
+    "de": "Septumplastik",
+    "en": "Septumplasty"
   },
-  "card-2": {
-    "de": "Kachel 2",
-    "en": "Card 2"
+  "card-nosetip-correction": {
+    "de": "Nasenspitzenkorrektur",
+    "en": "Nose Tip Correction"
   },
-  "card-3": {
-    "de": "Kachel 3",
-    "en": "Card 3"
+  "card-nosespine-correction": {
+    "de": "Nasenrückenkorrektur",
+    "en": "Nose Spine Correction"
   },
-  "card-4": {
-    "de": "Kachel 4",
-    "en": "Card 4"
+  "card-septorhinoplasty": {
+    "de": "Septorhinoplastik",
+    "en": "Septorhinoplasty"
+  },
+  "card-nose-recorrection": {
+    "de": "Nasennachkorrektur",
+    "en": "Nose Recorrection"
+  },
+  "footer-legal-title": {
+    "de": "Rechtliches",
+    "en": "Legal"
+  },
+  "footer-legal-imprint": {
+    "de": "Impressum",
+    "en": "Imprint"
+  },
+  "footer-legal-data-security": {
+    "de": "Datenschutz",
+    "en": "Data Security"
+  },
+  "footer-legal-agb": {
+    "de": "AGB",
+    "en": "Terms and Conditions"
   }
 }
