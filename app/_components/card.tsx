@@ -6,7 +6,7 @@ export default function Card({lang, card}: { lang: string, card: { title: string
     return (
         <div className={"p-4 overflow-hidden"}>
             <Link href={card.path} className={"group"}>
-                <div className="relative w-full xl:h-64 xl:rounded-t-lg overflow-hidden">
+                <div className="relative w-full rounded-t-lg h-28 md:h-52 lg:h-52 xl:h-64 overflow-hidden">
                     <Image
                         src={'/assets/cards/' + card.title + '.png'}
                         alt={card.title}
@@ -17,9 +17,9 @@ export default function Card({lang, card}: { lang: string, card: { title: string
                     />
                 </div>
                 <div
-                    className={"bg-primary xl:rounded-b-lg flex justify-between items-center text-light xl:h-12 xl:px-8"}>
-                    <p className={"xl:text-2xl group-hover:underline"}>{getTranslation(lang, "card-" + card.title)}</p>
-                    <ArrowSmall className={"xl:-translate-x-2 xl:duration-500 ease-in-out group-hover:translate-x-0"}/>
+                    className={"bg-primary rounded-b-lg flex justify-between items-center text-light h-8 px-2 md:h-10 md:px-3 xl:h-12 xl:px-4"}>
+                    <p className={"text-sm md:text-lg xl:text-2xl group-hover:underline"}>{getTranslation(lang, "card-" + card.title)}</p>
+                    <ArrowSmall className={"hidden md:inline xl:-translate-x-2 xl:duration-500 ease-in-out group-hover:translate-x-0"}/>
                 </div>
             </Link>
         </div>

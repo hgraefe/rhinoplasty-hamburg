@@ -8,9 +8,9 @@ export default function Cards({lang, title, cards}: {
 }) {
     return (
         <section id={title}
-                 className={"grid xl:grid-cols-xl xl:gap-5 justify-center xl:my-32"}>
-            <h3 className={"col-span-12 font-bold xl:text-4xl"}>{getTranslation(lang, "cards-title-" + title)}</h3>
-            <div className={"col-span-12 grid grid-cols-3"}>
+                 className={"grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center my-11"}>
+            <h3 className={"col-span-12 text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "cards-title-" + title)}</h3>
+            <div className={"col-span-12 grid grid-cols-2 lg:grid-cols-3"}>
                 {cards.map((card, index) => (
                     <Card key={index} lang={lang} card={card}/>
                 ))}

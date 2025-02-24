@@ -19,22 +19,21 @@ export default function BlueBannerCounter({lang}: { lang: string }) {
     }
 
     return (
-        <div className={"xl:w-[35%]"}>
-            <div className={"xl:space-y-2"}>
-                <h3 className={"font-bold xl:text-[6rem] xl:leading-[6rem] flex justify-between xl:pr-28"}>
-                    <CountUp end={calculateFullYearsSince(8, 2008)} duration={3.5}
+        <div className={"md:flex md:w-[80%] md:justify-between lg:flex-col lg:justify-start lg:w-[35%]"}>
+            <div className={"lg:space-y-2"}>
+                <h3 className={"font-bold text-5xl xl:text-[5rem] xl:leading-[5rem] flex justify-between xl:pr-28"}>
+                    <CountUp end={calculateFullYearsSince(8, 2008)} duration={2.5}
                              useEasing={true} enableScrollSpy={true} scrollSpyDelay={200} scrollSpyOnce={true}/>
-                    <span className={"xl:text-[4rem] xl:leading-[6rem]"}>Jahre</span>
                 </h3>
-                <h4 className={"font-bold xl:text-2xl"}>{getTranslation(lang, "blue-banner-operative-experience-title")}</h4>
+                <h4 className={"font-bold text-xl xl:text-2xl"}>{getTranslation(lang, "blue-banner-operative-experience-title")}</h4>
             </div>
-            <div className={"xl:space-y-2"}>
-                <h3 className={"font-bold xl:text-[6rem] xl:leading-[6rem]"}>
-                    <CountUp end={getDictionaryNumber(lang, "blue-banner-successful-operations-value")} duration={3.5}
+            <div className={"lg:space-y-2"}>
+                <h3 className={"font-bold text-5xl leading-[4rem] md:leading-none lg:leading-[4rem] xl:text-[5rem] xl:leading-[5rem]"}>
+                    <CountUp end={getDictionaryNumber(lang, "blue-banner-successful-operations-value")} duration={2.5}
                              useEasing={true} enableScrollSpy={true} scrollSpyDelay={200} scrollSpyOnce={true}
-                             prefix={"+"}/>
+                             suffix={"+"}/>
                 </h3>
-                <h4 className={"font-bold xl:text-2xl"}>{getTranslation(lang, "blue-banner-successful-operations-title")}</h4>
+                <h4 className={"font-bold text-xl xl:text-2xl"}>{getTranslation(lang, "blue-banner-successful-operations-title")}</h4>
             </div>
         </div>
     )

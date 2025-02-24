@@ -17,7 +17,7 @@ export default function HeaderLocaleButtons({locale}: { locale: string }) {
     };
 
     return (
-        <div className={"flex xl:space-x-2 xl:pb-1"}>
+        <div className={"flex lg:space-x-2 xl:pb-1"}>
             <Link href={replaceLocale('en')}
                   className={`${locale === 'en' ? 'underline' : ''} hover:font-bold hover:underline`}>EN</Link>
             <p className={"font-bold"}>|</p>

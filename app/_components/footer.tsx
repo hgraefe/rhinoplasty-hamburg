@@ -5,10 +5,11 @@ import Link from "next/link";
 export default function Footer({lang}: { lang: string }) {
     return (
         <footer
-            className={"text-light bg-primary grid xl:grid-cols-xl xl:gap-5 justify-center xl:pb-12 xl:pt-20"}>
-            <div className={"flex flex-col col-span-5 xl:p-2"}>
-                <h3 className={"xl:text-4xl font-bold"}>Dr. Graefe</h3>
-                <p className={"xl:mb-8"}>
+            className={"text-light bg-primary grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center pb-10 pt-8 md:pt-12"}>
+            <Medflex/>
+            <div className={"flex flex-col col-span-5 p-2"}>
+                <h3 className={"text-xl md:text-2xl lg:text-4xl font-bold"}>Dr. Graefe</h3>
+                <p className={"md:mb-4 lg:mb-8"}>
                     <br/>
                     {lang === "en" ? "Contakt" : "Kontakt"}:<br/>
                     Dr. med. Hendrik Graefe<br/>
@@ -18,21 +19,28 @@ export default function Footer({lang}: { lang: string }) {
                     Mail: <a href={"mailto:info@rhinoplastik-hamburg.de"}
                              className={"text-blue-500 underline"}>info@rhinoplastik-hamburg.de</a><br/>
                 </p>
-                <Medflex/>
+                <div className={"hidden md:inline"}>
+                    <div id="medflex-widget-container1"/>
+                </div>
             </div>
-            <div className={"flex flex-col col-span-3 col-start-10 xl:p-2 text-gray-400 xl:space-y-2"}>
-                <h4 className={"xl:text-2xl"}>{getTranslation(lang, "footer-legal-title")}</h4>
+            <div className={"flex flex-col col-span-4 col-start-8 p-2 text-gray-400 md:space-y-2"}>
+                <h4 className={"text-xl md:text-2xl lg:text-4xl"}>{getTranslation(lang, "footer-legal-title")}</h4>
                 <nav className={"flex flex-col"}>
-                    <Link href={`/${lang}/impressum`} className={"underline hover:no-underline"}>
+                    <Link href={`/${lang}/impressum`} className={"underline hover:no-underline"}
+                          as={`/${lang}/impressum`}>
                         {getTranslation(lang, "footer-legal-imprint")}
                     </Link>
-                    <Link href={`/${lang}/datenschutz`} className={"underline hover:no-underline"}>
+                    <Link href={`/${lang}/datenschutz`} className={"underline hover:no-underline"}
+                          as={`/${lang}/datenschutz`}>
                         {getTranslation(lang, "footer-legal-data-security")}
                     </Link>
-                    <Link href={`/${lang}/AGB`} className={"underline hover:no-underline"}>
+                    <Link href={`/${lang}/AGB`} className={"underline hover:no-underline"} as={`/${lang}/AGB`}>
                         {getTranslation(lang, "footer-legal-agb")}
                     </Link>
                 </nav>
+            </div>
+            <div className={"flex flex-col col-span-12 md:hidden"}>
+                <div id="medflex-widget-container2"/>
             </div>
         </footer>
     )

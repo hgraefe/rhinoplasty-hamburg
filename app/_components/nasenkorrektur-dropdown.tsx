@@ -13,27 +13,31 @@ export default function NasenkorrekturDropdown({locale}: { locale: string }) {
                 </p>
             </DropdownMenuTrigger>
             <DropdownMenuContent>
-                <Link href={`/${locale}/nasenkorrektur/septumplastik`}>
+                <Link href={`/${locale}/nasenkorrektur/septumplastik`} as={`/${locale}/nasenkorrektur/septumplastik`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-septumplasty")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}>
+                <Link href={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}
+                      as={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-nosetip-correction")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenkorrektur/nasenrueckenkorrektur`}>
+                <Link href={`/${locale}/nasenkorrektur/nasenrueckenkorrektur`}
+                      as={`/${locale}/nasenkorrektur/nasenrueckenkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-nosespine-correction")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`}>
+                <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`}
+                      as={`/${locale}/nasenkorrektur/septorhinoplastik`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenkorrektur/nasennachkorrektur`}>
+                <Link href={`/${locale}/nasenkorrektur/nasennachkorrektur`}
+                      as={`/${locale}/nasenkorrektur/nasennachkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-nose-recorrection")}
                     </DropdownMenuItem>
