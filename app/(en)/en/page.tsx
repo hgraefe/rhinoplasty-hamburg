@@ -12,7 +12,7 @@ export default async function Home() {
             <Cards lang={"en"} cards={[
                 {title: "septumplasty", path: "/en/nasenkorrektur/septumplastik"},
                 {title: "nosetip-correction", path: "/en/nasenkorrektur/nasenspitzenkorrektur"},
-                {title: "nosespine-correction", path: "/en/nasenkorrektur/nasenrückenkorrektur"},
+                {title: "nosespine-correction", path: "/en/nasenkorrektur/nasenrueckenkorrektur"},
                 {title: "septorhinoplasty", path: `/en/nasenkorrektur/septorhinoplastik`},
                 {title: "nose-recorrection", path: `/en/nasenkorrektur/nasennachkorrektur`}
             ]} title={"nose-correction"}/>

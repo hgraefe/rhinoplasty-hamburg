@@ -13,27 +13,27 @@ export default function NasenkorrekturDropdown({locale}: { locale: string }) {
                 </p>
             </DropdownMenuTrigger>
             <DropdownMenuContent>
-                <Link href={`/${locale}/septumplastik`}>
+                <Link href={`/${locale}/nasenkorrektur/septumplastik`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-septumplasty")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenspitzenkorrektur`}>
+                <Link href={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-nosetip-correction")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenrückenkorrektur`}>
+                <Link href={`/${locale}/nasenkorrektur/nasenrueckenkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-nosespine-correction")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/septorhinoplastik`}>
+                <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasennachkorrektur`}>
+                <Link href={`/${locale}/nasenkorrektur/nasennachkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
                         {getTranslation(locale, "home-header-navbar-nose-correction-nose-recorrection")}
                     </DropdownMenuItem>
