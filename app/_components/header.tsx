@@ -27,6 +27,9 @@ export default function Header({locale}: { locale: string }) {
                                 {getTranslation(locale, "home-header-navbar-home")}
                             </Link>
                             <NasenkorrekturDropdown locale={locale}/>
+                            <Link href={`/${locale}/botox`} className={"hover:font-bold hover:underline"} as={`/${locale}/botox`}>
+                                {getTranslation(locale, "home-header-navbar-botox")}
+                            </Link>
                             <Link href={`/${locale}/dr-graefe`} className={"hover:font-bold hover:underline"} as={`/${locale}/dr-graefe`}>
                                 {getTranslation(locale, "home-header-navbar-about-dr-graefe")}
                             </Link>
