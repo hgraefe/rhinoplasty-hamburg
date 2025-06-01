@@ -2,6 +2,7 @@ import BlueBanner from "@/app/_components/blue-banner";
 import WhiteBanner from "@/app/_components/white-banner";
 import Cards from "@/app/_components/cards";
 import HeroSection from "@/app/_components/hero-section";
+import QuoteBanner from "@/app/_components/quote-banner";
 
 export default function Home() {
     return (
@@ -16,6 +17,7 @@ export default function Home() {
                 {title: "septorhinoplasty", path: `/de/nasenkorrektur/septorhinoplastik`},
                 {title: "nose-recorrection", path: `/de/nasenkorrektur/nasennachkorrektur`}
             ]} title={"nose-correction"}/>
+            <QuoteBanner locale={"de"}/>
         </main>
     );
 }

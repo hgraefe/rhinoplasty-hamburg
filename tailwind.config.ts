@@ -9,6 +9,9 @@ export default {
     ],
     theme: {
         extend: {
+            padding: {
+                "default": "3rem"
+            },
             screens: {
                 "xs": "375px",
             },

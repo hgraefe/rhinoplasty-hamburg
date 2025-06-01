@@ -10,11 +10,12 @@ export default function HeroSection({lang}: { lang: string }) {
                 <p className={"text-light-sub text-base xl:w-[80%]"}>{getTranslation(lang, "home-hero-text")}</p>
             </div>
             <div className={"absolute inset-0 z-10 container mx-auto flex justify-end items-end"}>
-                <div className={"relative opacity-65 aspect-[289/401] min-h-[20rem] h-1/2 max-h-[25rem] md:h-3/4 md:max-h-[32rem] lg:min-h-[20rem] lg:h-3/4 lg:max-h-[30rem] xl:min-h-[38rem] xl:h-3/4 xl:max-h-[64rem] -right-16 bg-[url('/assets/hero-stock-small.png')]"}
-                     style={{
-                         backgroundSize: "cover",
-                         backgroundPosition: "center"
-                     }}/>
+                <div
+                    className={"relative opacity-65 aspect-[289/401] min-h-[20rem] h-1/2 max-h-[25rem] md:h-3/4 md:max-h-[32rem] lg:min-h-[20rem] lg:h-3/4 lg:max-h-[30rem] xl:min-h-[38rem] xl:h-3/4 xl:max-h-[64rem] -right-16 bg-[url('/assets/hero-stock-small.png')]"}
+                    style={{
+                        backgroundSize: "cover",
+                        backgroundPosition: "center"
+                    }}/>
             </div>
             <div className={"absolute inset-0 flex justify-center"}>
                 <div className={"relative aspect-[45/32] h-[40rem] md:h-[48rem] lg:h-[50rem] xl:h-[58rem]"}
