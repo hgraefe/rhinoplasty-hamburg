@@ -1,6 +1,7 @@
 import Medflex from "@/app/_components/medflex";
 import {getTranslation} from "@/app/util";
 import Link from "next/link";
+import Image from "next/image";
 
 export default function Footer({lang}: { lang: string }) {
     return (
@@ -19,9 +20,6 @@ export default function Footer({lang}: { lang: string }) {
                     Mail: <a href={"mailto:info@rhinoplastik-hamburg.de"}
                              className={"text-blue-500 underline"}>info@rhinoplastik-hamburg.de</a><br/>
                 </p>
-                <div className={"hidden md:inline"}>
-                    <div id="medflex-widget-container1"/>
-                </div>
             </div>
             <div className={"flex flex-col col-span-4 col-start-8 p-2 text-gray-400 md:space-y-2"}>
                 <h4 className={"text-xl md:text-2xl lg:text-4xl"}>{getTranslation(lang, "footer-legal-title")}</h4>
@@ -39,7 +37,14 @@ export default function Footer({lang}: { lang: string }) {
                     </Link>
                 </nav>
             </div>
-            <div className={"flex flex-col col-span-12 md:hidden"}>
+            <div className={"col-span-12 flex flex-col p-2 py-3 space-y-3"}>
+                <div className={"flex w-full justify-between max-w-[32rem]"}>
+                    <Image className={"w-[45%]"} src={"/assets/RSE-Logo.png"} alt={"RSE"} width={1000}
+                           height={200}/>
+                    <Image className={"w-[45%]"} src={"/assets/EAFPS-Logo.png"} alt={"EAFPS"} width={800}
+                           height={170}/></div>
+            </div>
+            <div className={"flex flex-col col-span-12"}>
                 <div id="medflex-widget-container2"/>
             </div>
         </footer>

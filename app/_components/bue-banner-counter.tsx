@@ -19,7 +19,7 @@ export default function BlueBannerCounter({lang}: { lang: string }) {
     }
 
     return (
-        <div className={"md:flex md:w-[80%] md:justify-between lg:flex-col lg:justify-start lg:w-[35%]"}>
+        <div className={"md:flex md:w-[80%] md:justify-between"}>
             <div className={"lg:space-y-2"}>
                 <h3 className={"font-bold text-5xl xl:text-[5rem] xl:leading-[5rem] flex justify-between xl:pr-28"}>
                     <CountUp end={calculateFullYearsSince(8, 2008)} duration={2.5}

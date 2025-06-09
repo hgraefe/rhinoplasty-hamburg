@@ -8,7 +8,7 @@ import HeaderNavSheet from "@/app/_components/header-nav-sheet";
 export default function Header({locale}: { locale: string }) {
     return (
         <header
-            className={"text-light bg-primary justify-center w-full items-center grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl h-14 lg:h-20 xl:p-2"}>
+            className={"sticky top-0 z-50 text-light bg-primary justify-center w-full items-center grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl h-14 lg:h-20 xl:p-2"}>
             <div className={"flex col-span-12 justify-between"}>
                 <div className={"flex items-end"}>
                     <Link href={`/${locale}`} className={"flex items-center space-x-2 xl:space-x-4"} as={`/${locale}`}>
