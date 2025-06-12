@@ -31,7 +31,7 @@
     "de": "Nasennachkorrektur",
     "en": "Nose Recorrection"
   },
-  "home-header-navbar-about-dr-graefe": {
+  "home-header-navbar-curriculum-vitae": {
     "de": "Curriculum Vitae",
     "en": "Curriculum Vitae"
   },
@@ -126,5 +126,33 @@
   "quote-banner-text": {
     "de": "Die Zufriedenheit unserer Patienten ist unsere oberste Priorität. Wir legen großen Wert auf individuelle Beratung, transparente Kommunikation und eine einfühlsame Betreuung während des gesamten Behandlungsprozesses. Ihr Wohlbefinden steht für uns an erster Stelle.",
     "en": "The satisfaction of our patients is our top priority. We place great importance on individual consultation, transparent communication, and compassionate care throughout the entire treatment process. Your well-being is our first priority."
+  },
+  "coming-soon-text": {
+    "de": "Diese Seite befindet sich im Aufbau. Wir arbeiten daran, Ihnen bald weitere Informationen zur Verfügung zu stellen.",
+    "en": "This page is under construction. We are working to provide you with more information soon."
+  },
+  "curriculum-vitae-section-1-title": {
+    "de": "Dr. Hendrik Graefe",
+    "en": "Dr. Hendrik Graefe"
+  },
+  "curriculum-vitae-section-1-content": {
+    "de": "Dr. Hendrik Graefe wurde 1975 in Hamburg geboren und ist dort aufgewachsen. Er ist verheiratet und Vater von drei Kindern – einer jüngeren Tochter und zwei erwachsenen Söhnen.\n\nSein Medizinstudium absolvierte er von 1996 bis 2003 an der Medizinischen Universität zu Lübeck. Anschließend durchlief er seine Facharztausbildung in der Hals-, Nasen-, Ohrenheilkunde an der Universitätsklinik Lübeck, die er 2008 erfolgreich abschloss. Im selben Jahr wurde er dort zum Oberarzt ernannt.\n\nIm Jahr 2012 kehrte Dr. Graefe in seine Heimatstadt Hamburg zurück. Seitdem ist er an der HNO-Abteilung der Asklepios Klinik St. Georg tätig, wo er im März 2023 zum Leitenden Oberarzt berufen wurde.",
+    "en": "Dr. Hendrik Graefe was born in Hamburg in 1975 and grew up there. He is married and the father of three children – a younger daughter and two adult sons.\n\nHe studied medicine from 1996 to 2003 at the University of Lübeck. After that, he completed his residency in ENT medicine at the University Hospital Lübeck, which he successfully finished in 2008. In the same year, he was appointed senior physician there.\n\nIn 2012, Dr. Graefe returned to his hometown of Hamburg. Since then, he has been working at the ENT department of Asklepios Klinik St. Georg, where he was appointed Chief Senior Physician in March 2023."
+  },
+  "curriculum-vitae-section-2-title": {
+    "de": "Operativer Schwerpunkt: Nasenchirurgie mit Erfahrung & Präzision",
+    "en": "Surgical Focus: Nasal Surgery with Experience & Precision"
+  },
+  "curriculum-vitae-section-2-content": {
+    "de": "Dr. Graefe konzentriert sich seit Beginn seiner Facharztausbildung auf die operative HNO-Heilkunde, um seinen Patientinnen und Patienten bestmögliche operative Ergebnisse zu bieten. Inzwischen hat er mehrere tausend Eingriffe durchgeführt. Diese umfassende Erfahrung spiegelt sich in seiner Präzision, Sicherheit und Ergebnisqualität wider.\n\nSeit 2007 liegt sein besonderer Fokus auf der funktionellen und ästhetischen Nasenchirurgie. Durch die Ausbildung bei namhaften nationalen und internationalen Experten sowie die regelmäßige Teilnahme an renommierten Fortbildungen beherrscht er sowohl moderne Techniken als auch klassische rekonstruktive Verfahren der Rhinoplastik.\n\nAls Facharzt für HNO-Heilkunde ist es ihm ein zentrales Anliegen, dass jede Nase nicht nur ästhetisch überzeugt, sondern auch dauerhaft gut atmet. Für ihn gilt: Form und Funktion gehören untrennbar zusammen.",
+    "en": "Dr. Graefe has focused on operative ENT medicine since the beginning of his residency to provide his patients with the best possible surgical results. He has now performed several thousand procedures, and this extensive experience is reflected in his precision, safety, and quality of results.\n\nSince 2007, he has had a special focus on functional and aesthetic nasal surgery. Through training with renowned national and international experts and regular participation in prestigious continuing education courses, he masters both modern techniques and classical reconstructive procedures in rhinoplasty.\n\nAs an ENT specialist, it is his central concern that every nose not only looks aesthetically pleasing but also breathes well in the long term. For him, form and function are inseparable."
+  },
+  "curriculum-vitae-section-3-title": {
+    "de": "Fachliche Fortbildungen – National & International",
+    "en": "Professional Training – National & International"
+  },
+  "curriculum-vitae-section-3-content": {
+    "de": "Um seinen Patientinnen und Patienten stets die bestmögliche Behandlung auf aktuellem medizinischem Stand bieten zu können, bildet sich Dr. Graefe regelmäßig fort. Eine Auswahl seiner bisherigen Weiterbildungskurse:",
+    "en": "To ensure that he can always provide his patients with the best possible treatment based on the latest medical standards, Dr. Graefe regularly continues his education. Here is a selection of his previous training courses:"
   }
 }

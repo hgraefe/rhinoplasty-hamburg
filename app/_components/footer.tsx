@@ -10,7 +10,7 @@ export default function Footer({lang}: { lang: string }) {
             <Medflex/>
             <div className={"flex flex-col col-span-5 p-2"}>
                 <h3 className={"text-xl md:text-2xl lg:text-4xl font-bold"}>Dr. Graefe</h3>
-                <p className={"md:mb-4 lg:mb-8"}>
+                <p className={"md:mb-4 lg:mb-6"}>
                     <br/>
                     {lang === "en" ? "Contakt" : "Kontakt"}:<br/>
                     Dr. med. Hendrik Graefe<br/>
@@ -37,8 +37,8 @@ export default function Footer({lang}: { lang: string }) {
                     </Link>
                 </nav>
             </div>
-            <div className={"col-span-12 flex flex-col p-2 py-3 space-y-3"}>
-                <div className={"flex w-full justify-between max-w-[32rem]"}>
+            <div className={"col-span-12 flex flex-col p-2 pb-3 space-y-3"}>
+                <div className={"flex w-full justify-between max-w-[42rem]"}>
                     <Image className={"w-[45%]"} src={"/assets/RSE-Logo.png"} alt={"RSE"} width={1000}
                            height={200}/>
                     <Image className={"w-[45%]"} src={"/assets/EAFPS-Logo.png"} alt={"EAFPS"} width={800}

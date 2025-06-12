@@ -1,9 +1,8 @@
 import {impressumDe} from "@/public/assets/impressum";
+import Imprint from "@/app/_components/imprint";
 
 export default function Impressum() {
     return (
-        <main className={"flex flex-col flex-grow"}>
-            <pre>{impressumDe}</pre>
-        </main>
+        <Imprint imprint={impressumDe} lang={"de"}/>
     )
 }

@@ -1,6 +1,7 @@
+import ComingSoon from "@/app/_components/coming-soon";
+
 export default function Septumplastik() {
     return (
-        <main className={"flex flex-col flex-grow"}>
-        </main>
+        <ComingSoon lang={"de"}/>
     )
 }

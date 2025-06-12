@@ -8,6 +8,7 @@ export default function Card({lang, card}: { lang: string, card: { title: string
             <Link href={card.path} className={"group"}>
                 <div className="relative w-full rounded-t-lg h-28 md:h-52 lg:h-52 xl:h-64 overflow-hidden">
                     <Image
+                        className={"group-hover:scale-105 transition-transform duration-500 ease-in-out"}
                         src={'/assets/cards/' + card.title + '.png'}
                         alt={card.title}
                         fill

@@ -72,9 +72,9 @@ export default function HeaderNavSheet({locale}: { locale: string }) {
                             {getTranslation(locale, "home-header-navbar-nose-correction-nose-recorrection")}
                         </Link>
                     </div>
-                    <Link href={`/${locale}/dr-graefe`} onClick={() => setOpen(false)} as={`/${locale}/dr-graefe`}
-                          className={`${path === "/de/dr-graefe" || path === "/en/dr-graefe" ? "font-bold" : ""} w-full border-b`}>
-                        {getTranslation(locale, "home-header-navbar-about-dr-graefe")}
+                    <Link href={`/${locale}/curriculum-vitae`} onClick={() => setOpen(false)} as={`/${locale}/curriculum-vitae`}
+                          className={`${path === "/de/curriculum-vitae" || path === "/en/curriculum-vitae" ? "font-bold" : ""} w-full border-b`}>
+                        {getTranslation(locale, "home-header-navbar-curriculum-vitae")}
                     </Link>
                     <Link href={`/${locale}/ablauf`} onClick={() => setOpen(false)} as={`/${locale}/ablauf`}
                           className={`${path === "/de/ablauf" || path === "/en/ablauf" ? "font-bold" : ""} w-full border-b`}>

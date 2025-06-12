@@ -30,8 +30,8 @@ export default function Header({locale}: { locale: string }) {
                             {/*<Link href={`/${locale}/botox`} className={"hover:font-bold hover:underline"} as={`/${locale}/botox`}>*/}
                             {/*    {getTranslation(locale, "home-header-navbar-botox")}*/}
                             {/*</Link>*/}
-                            <Link href={`/${locale}/dr-graefe`} className={"hover:font-bold hover:underline"} as={`/${locale}/dr-graefe`}>
-                                {getTranslation(locale, "home-header-navbar-about-dr-graefe")}
+                            <Link href={`/${locale}/curriculum-vitae`} className={"hover:font-bold hover:underline"} as={`/${locale}/curriculum-vitae`}>
+                                {getTranslation(locale, "home-header-navbar-curriculum-vitae")}
                             </Link>
                             <Link href={`/${locale}/ablauf`} className={"hover:font-bold hover:underline"} as={`/${locale}/ablauf`}>
                                 {getTranslation(locale, "home-header-navbar-process")}
