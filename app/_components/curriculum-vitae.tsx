@@ -21,7 +21,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             width={150}
                             height={124}
                         />
-                        <p className="text-sm text-justify lg:text-base xl:text-lg">
+                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
                             {getTranslation(lang, "curriculum-vitae-section-1-content")}
                         </p>
                     </div>
@@ -38,7 +38,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         {/*    width={150}*/}
                         {/*    height={124}*/}
                         {/*/>*/}
-                        <p className="text-sm text-justify lg:text-base xl:text-lg lg:columns-2">
+                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg lg:columns-2 lg:gap-12">
                             {getTranslation(lang, "curriculum-vitae-section-2-content")}
                         </p>
                     </div>
@@ -55,9 +55,57 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         {/*    width={150}*/}
                         {/*    height={124}*/}
                         {/*/>*/}
-                        <p className="text-sm text-justify lg:text-base xl:text-lg lg:columns-2">
+                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
                             {getTranslation(lang, "curriculum-vitae-section-3-content")}
                         </p>
+                    </div>
+                    <div className={"flex justify-center"}>
+                        <ol className={"flex flex-col space-y-2"}>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2011</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-1")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2012</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-2")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2016</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-3")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2017</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-4")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2018</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-5")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2019</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-6")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2022</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-7")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2022</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-8")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2024</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-9")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2024</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-10")}
+                            </li>
+                            <li className={""}>
+                                <span
+                                    className={"text-xl lg:text-2xl font-bold"}>2025</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-11")}
+                            </li>
+                        </ol>
                     </div>
                 </div>
             </div>

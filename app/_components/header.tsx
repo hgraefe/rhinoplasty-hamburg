@@ -1,4 +1,3 @@
-import Image from "next/image";
 import Link from "next/link";
 import HeaderLocaleButtons from "@/app/_components/header-locale-buttons";
 import {getTranslation} from "@/app/util";
@@ -12,8 +11,8 @@ export default function Header({locale}: { locale: string }) {
             <div className={"flex col-span-12 justify-between"}>
                 <div className={"flex items-end"}>
                     <Link href={`/${locale}`} className={"flex items-center space-x-2 xl:space-x-4"} as={`/${locale}`}>
-                        <Image src={"/assets/logo-small.png"} alt={"logo-small"} width={112} height={50}
-                               className={"h-[1.375rem] w-[3.125rem] lg:h-[50px] lg:w-28 rounded-lg"}/>
+                        {/*<Image src={"/assets/logo-small.png"} alt={"logo-small"} width={112} height={50}*/}
+                        {/*       className={"h-[1.375rem] w-[3.125rem] lg:h-[50px] lg:w-28 rounded-lg"}/>*/}
                         <h1 className={"text-2xl lg:text-4xl font-bold"}>Dr. Graefe</h1>
                     </Link>
                 </div>
@@ -30,7 +29,8 @@ export default function Header({locale}: { locale: string }) {
                             {/*<Link href={`/${locale}/botox`} className={"hover:font-bold hover:underline"} as={`/${locale}/botox`}>*/}
                             {/*    {getTranslation(locale, "home-header-navbar-botox")}*/}
                             {/*</Link>*/}
-                            <Link href={`/${locale}/curriculum-vitae`} className={"hover:font-bold hover:underline"} as={`/${locale}/curriculum-vitae`}>
+                            <Link href={`/${locale}/curriculum-vitae`} className={"hover:font-bold hover:underline"}
+                                  as={`/${locale}/curriculum-vitae`}>
                                 {getTranslation(locale, "home-header-navbar-curriculum-vitae")}
                             </Link>
                             <Link href={`/${locale}/ablauf`} className={"hover:font-bold hover:underline"} as={`/${locale}/ablauf`}>
