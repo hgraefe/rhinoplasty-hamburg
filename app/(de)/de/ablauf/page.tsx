@@ -1,7 +1,7 @@
-import ComingSoon from "@/app/_components/coming-soon";
+import Process from "@/app/_components/process";
 
 export default function Home() {
     return (
-        <ComingSoon lang={"de"}/>
+        <Process lang={"de"}/>
     );
 }

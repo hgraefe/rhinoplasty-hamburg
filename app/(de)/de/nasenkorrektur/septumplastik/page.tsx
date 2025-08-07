@@ -1,7 +1,7 @@
-import ComingSoon from "@/app/_components/coming-soon";
+import Septumplasty from "@/app/_components/septumplasty";
 
 export default function Septumplastik() {
     return (
-        <ComingSoon lang={"de"}/>
+        <Septumplasty lang={"de"}/>
     )
 }

@@ -22,7 +22,7 @@ export default function BlueBannerCounter({lang}: { lang: string }) {
         <div className={"md:flex md:w-[80%] md:justify-between"}>
             <div className={"lg:space-y-2"}>
                 <h3 className={"font-bold text-5xl xl:text-[5rem] xl:leading-[5rem] flex justify-between xl:pr-28"}>
-                    <CountUp end={calculateFullYearsSince(8, 2008)} duration={2.5}
+                    <CountUp end={calculateFullYearsSince(8, 2003)} duration={2.5}
                              useEasing={true} enableScrollSpy={true} scrollSpyDelay={200} scrollSpyOnce={true}/>
                 </h3>
                 <h4 className={"font-bold text-xl xl:text-2xl"}>{getTranslation(lang, "blue-banner-operative-experience-title")}</h4>

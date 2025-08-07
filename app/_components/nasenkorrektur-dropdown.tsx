@@ -18,6 +18,12 @@ export default function NasenkorrekturDropdown({locale}: { locale: string }) {
                         {getTranslation(locale, "home-header-navbar-nose-correction-septumplasty")}
                     </DropdownMenuItem>
                 </Link>
+                <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`}
+                      as={`/${locale}/nasenkorrektur/septorhinoplastik`}>
+                    <DropdownMenuItem className={"hover:cursor-pointer"}>
+                        {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
+                    </DropdownMenuItem>
+                </Link>
                 <Link href={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}
                       as={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
@@ -30,16 +36,10 @@ export default function NasenkorrekturDropdown({locale}: { locale: string }) {
                         {getTranslation(locale, "home-header-navbar-nose-correction-nosespine-correction")}
                     </DropdownMenuItem>
                 </Link>
-                <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`}
-                      as={`/${locale}/nasenkorrektur/septorhinoplastik`}>
+                <Link href={`/${locale}/nasenkorrektur/revisionsoperation`}
+                      as={`/${locale}/nasenkorrektur/revisionsoperation`}>
                     <DropdownMenuItem className={"hover:cursor-pointer"}>
-                        {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
-                    </DropdownMenuItem>
-                </Link>
-                <Link href={`/${locale}/nasenkorrektur/nasennachkorrektur`}
-                      as={`/${locale}/nasenkorrektur/nasennachkorrektur`}>
-                    <DropdownMenuItem className={"hover:cursor-pointer"}>
-                        {getTranslation(locale, "home-header-navbar-nose-correction-nose-recorrection")}
+                        {getTranslation(locale, "home-header-navbar-nose-correction-revisionsoperation")}
                     </DropdownMenuItem>
                 </Link>
             </DropdownMenuContent>

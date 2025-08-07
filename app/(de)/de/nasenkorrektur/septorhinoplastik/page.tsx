@@ -1,7 +1,7 @@
-import ComingSoon from "@/app/_components/coming-soon";
+import Rhinoplasty from "@/app/_components/rhinoplasty";
 
-export default function Septorhinoplstik() {
+export default function Septorhinoplastik() {
     return (
-        <ComingSoon lang={"de"}/>
+        <Rhinoplasty lang={"de"}/>
     )
 }

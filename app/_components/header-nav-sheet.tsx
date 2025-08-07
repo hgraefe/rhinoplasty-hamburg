@@ -51,6 +51,11 @@ export default function HeaderNavSheet({locale}: { locale: string }) {
                               className={`${path === "/de/nasenkorrektur/septumplastik" || path === "/en/nasenkorrektur/septumplastik" ? "font-bold" : ""} w-full border-b`}>
                             {getTranslation(locale, "home-header-navbar-nose-correction-septumplasty")}
                         </Link>
+                        <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`} onClick={() => setOpen(false)}
+                              as={`/${locale}/nasenkorrektur/septorhinoplastik`}
+                              className={`${path === "/de/nasenkorrektur/septorhinoplastik" || path === "/en/nasenkorrektur/septorhinoplastik" ? "font-bold" : ""} w-full border-b`}>
+                            {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
+                        </Link>
                         <Link href={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`} onClick={() => setOpen(false)}
                               as={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}
                               className={`${path === "/de/nasenkorrektur/nasenspitzenkorrektur" || path === "/en/nasenkorrektur/nasenspitzenkorrektur" ? "font-bold" : ""} w-full border-b`}>
@@ -61,15 +66,10 @@ export default function HeaderNavSheet({locale}: { locale: string }) {
                               className={`${path === "/de/nasenkorrektur/nasenrueckenkorrektur" || path === "/en/nasenkorrektur/nasenrueckenkorrektur" ? "font-bold" : ""} w-full border-b`}>
                             {getTranslation(locale, "home-header-navbar-nose-correction-nosespine-correction")}
                         </Link>
-                        <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/septorhinoplastik`}
-                              className={`${path === "/de/nasenkorrektur/septorhinoplastik" || path === "/en/nasenkorrektur/septorhinoplastik" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
-                        </Link>
-                        <Link href={`/${locale}/nasenkorrektur/nasennachkorrektur`} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/nasennachkorrektur`}
-                              className={`${path === "/de/nasenkorrektur/nasennachkorrektur" || path === "/en/nasenkorrektur/nasennachkorrektur" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-nose-recorrection")}
+                        <Link href={`/${locale}/nasenkorrektur/revisionsoperation`} onClick={() => setOpen(false)}
+                              as={`/${locale}/nasenkorrektur/revisionsoperation`}
+                              className={`${path === "/de/nasenkorrektur/revisionsoperation" || path === "/en/nasenkorrektur/revisionsoperation" ? "font-bold" : ""} w-full border-b`}>
+                            {getTranslation(locale, "home-header-navbar-nose-correction-revisionsoperation")}
                         </Link>
                     </div>
                     <Link href={`/${locale}/curriculum-vitae`} onClick={() => setOpen(false)} as={`/${locale}/curriculum-vitae`}

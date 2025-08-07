@@ -1,7 +1,7 @@
-import ComingSoon from "@/app/_components/coming-soon";
+import NoseTipCorrection from "@/app/_components/nose-tip-correction";
 
 export default function Nasenspitzenkorrektur() {
     return (
-        <ComingSoon lang={"de"}/>
+        <NoseTipCorrection lang={"de"}/>
     )
 }

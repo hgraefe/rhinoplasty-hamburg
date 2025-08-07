@@ -27,9 +27,9 @@
     "de": "Septorhinoplastik",
     "en": "Septorhinoplasty"
   },
-  "home-header-navbar-nose-correction-nose-recorrection": {
-    "de": "Nasennachkorrektur",
-    "en": "Nose Recorrection"
+  "home-header-navbar-nose-correction-revisionsoperation": {
+    "de": "Revisionsoperation",
+    "en": "Revision Surgery"
   },
   "home-header-navbar-curriculum-vitae": {
     "de": "Curriculum Vitae",
@@ -99,9 +99,9 @@
     "de": "Septorhinoplastik",
     "en": "Septorhinoplasty"
   },
-  "card-nose-recorrection": {
-    "de": "Nasennachkorrektur",
-    "en": "Nose Recorrection"
+  "card-revisionsoperation": {
+    "de": "Revisionsoperation",
+    "en": "Revision Surgery"
   },
   "footer-legal-title": {
     "de": "Rechtliches",
@@ -198,5 +198,633 @@
   "curriculum-vitae-section-3-bullet-11": {
     "de": "European Rhinoplasty Course, Brüssel",
     "en": "European Rhinoplasty Course, Brussels"
+  },
+  "septumplasty-section-1-title": {
+    "de": "Septumplastik - Für freie Nasenatmung und mehr Lebensqualität",
+    "en": "Septumplasty - For Free Nasal Breathing and Improved Quality of Life"
+  },
+  "septumplasty-section-1-content": {
+    "de": "Eine verbogene Nasenscheidewand (Septumdeviation) kann zu einer chronischen Behinderung der Nasenatmung führen – mit spürbaren Auswirkungen auf Schlaf, Konzentration, sportliche Leistungsfähigkeit und das allgemeine Wohlbefinden.\n\nDie Septumplastik, also die operative Begradigung der Nasenscheidewand, ist ein etablierter Eingriff, um die Nasenatmung nachhaltig zu verbessern. Auch wenn dieser Eingriff häufig schon früh in der chirurgischen Ausbildung erlernt wird, handelt es sich keineswegs um eine einfache Operation. Eine präzise und funktionell stabile  Korrektur erfordert Erfahrung, anatomisches Feingefühl und chirurgisches Können – Fähigkeiten, die sich nur über viele Jahre konsequenter Ausbildung und Praxis entwickeln.\n\nJe nach Ausmaß der Verkrümmung dauert der Eingriff zwischen 30 Minuten und einer Stunde. Bei komplexeren Fällen – insbesondere bei Revisionseingriffen, also wenn bereits eine Voroperation stattgefunden hat – kann es notwendig sein, zusätzliches Knorpelmaterial zu verwenden. Hier kommen z.B. Knorpel aus der Ohrmuschel oder in seltenen Fällen auch Rippenknorpel zum Einsatz, um die Stabilität und Funktion der Nasenscheidewand wiederherzustellen.\n\nEin besonderes Augenmerk lege ich auf eine schonende Technik: Ich verzichte grundsätzlich auf die Verwendung von Nasentamponaden – das bedeutet für Sie als Patient*in weniger Schmerzen und eine deutlich angenehmere Zeit nach der Operation. Das Ziel jeder Septumplastik ist eine freie Nasenatmung – und damit ein deutliches Plus an Lebensqualität.",
+    "en": "A deviated nasal septum (septal deviation) can lead to chronic obstruction of nasal breathing, significantly affecting sleep, concentration, athletic performance, and overall well-being.\n\nSeptumplasty, the surgical straightening of the nasal septum, is an established procedure to sustainably improve nasal breathing. Although this procedure is often learned early in surgical training, it is by no means a simple operation. A precise and functionally stable correction requires experience, anatomical sensitivity, and surgical skill – abilities that develop only through many years of consistent training and practice.\n\nDepending on the degree of curvature, the procedure takes between 30 minutes and one hour. In more complex cases – especially in revision surgeries, where a previous operation has already taken place – it may be necessary to use additional cartilage material. For example, cartilage from the ear or, in rare cases, rib cartilage may be used to restore the stability and function of the nasal septum.\n\nI pay special attention to a gentle technique: I generally avoid using nasal tampons – this means less pain for you as a patient and a significantly more comfortable recovery period after the operation. The goal of every septumplasty is free nasal breathing – and thus a significant increase in quality of life."
+  },
+  "septumplasty-section-2-title": {
+    "de": "Häufige Fragen zur Septumplastik (Nasenscheidewandkorrektur)",
+    "en": "Frequently Asked Questions about Septumplasty (Nasal Septum Correction)"
+  },
+  "septumplasty-section-2-question-1": {
+    "de": "Was ist eine Septumplastik?",
+    "en": "What is a Septumplasty?"
+  },
+  "septumplasty-section-2-answer-1": {
+    "de": "Die Septumplastik ist ein chirurgischer Eingriff zur Begradigung der verkrümmten Nasenscheidewand. Ziel ist es, die Nasenatmung zu verbessern und damit die Lebensqualität zu erhöhen.",
+    "en": "Septumplasty is a surgical procedure to straighten a deviated nasal septum. The goal is to improve nasal breathing and thus enhance quality of life."
+  },
+  "septumplasty-section-2-question-2": {
+    "de": "Wie lange dauert die Operation?",
+    "en": "How long does the operation take?"
+  },
+  "septumplasty-section-2-answer-2": {
+    "de": "Der Eingriff dauert je nach Komplexität etwa 30 bis 60 Minuten. Bei sehr starken Verkrümmungen oder Voroperationen kann die Operation länger dauern.",
+    "en": "The procedure takes about 30 to 60 minutes, depending on its complexity. In cases of severe curvature or previous surgeries, the operation may take longer."
+  },
+  "septumplasty-section-2-question-3": {
+    "de": "Wird die Nase von außen verändert?",
+    "en": "Does the operation change the appearance of the nose externally?"
+  },
+  "septumplasty-section-2-answer-3": {
+    "de": "Nein. Die Septumplastik erfolgt ausschließlich im Inneren der Nase. Es gibt keine äußeren Veränderungen oder sichtbaren Narben.",
+    "en": "No. Septumplasty is performed entirely inside the nose. There are no external changes or visible scars."
+  },
+  "septumplasty-section-2-question-4": {
+    "de": "Tut die Operation weh?",
+    "en": "Does the operation hurt?"
+  },
+  "septumplasty-section-2-answer-4": {
+    "de": "Die Operation wird in Vollnarkose durchgeführt. Auch danach sind die Schmerzen in der Regel sehr gering. Die meisten Patient*innen empfinden lediglich ein leichtes Druckgefühl oder eine verstopfte Nase in den ersten Tagen.",
+    "en": "The operation is performed under general anesthesia. Afterward, pain is usually minimal. Most patients only feel a slight pressure sensation or a stuffy nose in the first few days."
+  },
+  "rhinoplasty": {
+    "de": "Rhinoplastik",
+    "en": "Rhinoplasty"
+  },
+  "rhinoplasty-section-1-title": {
+    "de": "Rhinoplastik – Die Königsdisziplin der Nasenchirurgie",
+    "en": "Rhinoplasty – The Royal Discipline of Nasal Surgery"
+  },
+  "rhinoplasty-section-1-content": {
+    "de": "Die Rhinoplastik gilt nicht ohne Grund als Königsdisziplin innerhalb der plastischen Gesichtschirurgie: Sie vereint höchste Präzision, umfassende funktionelle Kenntnisse und ein ästhetisches Feingefühl. Eine Nase muss nicht nur gut aussehen, sondern auch optimal funktionieren – beides in Einklang zu bringen, ist eine Herausforderung, der ich mich seit über 20 Jahren mit Leidenschaft widme.\n\nAls HNO-Facharzt mit operativem Schwerpunkt liegt mein besonderes Augenmerk auf der Erhaltung und Wiederherstellung der Nasenfunktion. Denn eine schöne Nase ist wenig wert, wenn sie nicht atmen kann. Deshalb verbinde ich moderne ästhetische Techniken mit fundierter funktioneller Chirurgie – individuell auf Sie und Ihre Wünsche abgestimmt.\n\nIch habe sämtliche gängigen Techniken der Rhinoplastik von Grund auf gelernt und im\nLaufe der Jahre weiter verfeinert. Ob strukturelle Rhinoplastik, nasenrückenerhaltende Techniken (preservation rhinoplasty) oder Hybridverfahren – ich setze stets die Methode ein, die für Ihre Anatomie und Ihr Ziel am geeignetsten ist. Dabei kommen unterschiedlichste Instrumente und Technologien zum Einsatz: klassische Meißel, fein abgestimmte Feilen, Präzisionsbohrer sowie das moderne Ultraschall-Skalpell (Piezo- Technologie) ermöglichen es, besonders schonend und exakt zu arbeiten.",
+    "en": "Rhinoplasty is rightly considered the royal discipline within plastic facial surgery: it combines the highest precision, comprehensive functional knowledge, and aesthetic sensitivity. A nose must not only look good but also function optimally – balancing both is a challenge that I have passionately embraced for over 20 years.\n\nAs an ENT specialist with a surgical focus, I pay special attention to preserving and restoring nasal function. Because a beautiful nose is of little value if it cannot breathe. Therefore, I combine modern aesthetic techniques with well-founded functional surgery – tailored individually to you and your wishes.\n\nI have learned all common techniques of rhinoplasty from the ground up and refined them over the years. Whether structural rhinoplasty, dorsal preservation techniques (preservation rhinoplasty), or hybrid procedures – I always use the method that is most suitable for your anatomy and your goals. Various instruments and technologies are employed: classic chisels, finely tuned files, precision drills, and modern ultrasonic scalpels (Piezo technology) allow for particularly gentle and precise work."
+  },
+  "rhinoplasty-section-2-title": {
+    "de": "Häufige Fragen zur Rhinoplastik",
+    "en": "Frequently Asked Questions about Rhinoplasty"
+  },
+  "rhinoplasty-section-2-question-1": {
+    "de": "Wie lange dauert die Heilung nach einer Nasen-OP?",
+    "en": "How long does it take to heal after a nose surgery?"
+  },
+  "rhinoplasty-section-2-answer-1": {
+    "de": "Die ersten sichtbaren Schwellungen gehen meist nach 2–3 Wochen zurück. Das endgültige Ergebnis zeigt sich jedoch oft erst nach 6–12 Monaten, da sich das Gewebe langsam reorganisiert.",
+    "en": "Visible swelling usually subsides after 2–3 weeks. However, the final result often becomes apparent only after 6–12 months, as the tissue slowly reorganizes."
+  },
+  "rhinoplasty-section-2-question-2": {
+    "de": "Ist die Operation schmerzhaft?",
+    "en": "Is the operation painful?"
+  },
+  "rhinoplasty-section-2-answer-2": {
+    "de": "Viele Patient:innen berichten über erstaunlich geringe Schmerzen. Ein Spannungsgefühl oder leichte Druckempfindlichkeit sind häufiger als echte Schmerzen.",
+    "en": "Many patients report surprisingly little pain. A feeling of tension or slight pressure sensitivity is more common than actual pain."
+  },
+  "rhinoplasty-section-2-question-3": {
+    "de": "Bleibt meine Atmung nach der Operation erhalten?",
+    "en": "Will my breathing remain intact after the operation?"
+  },
+  "rhinoplasty-section-2-answer-3": {
+    "de": "Direkt nach der Operation befinden sich weiche Silikonsplints in der Nase, die mit integrierten Atemröhrchen ausgestattet sind. Dadurch ist in der Regel eine eingeschränkte, aber mögliche Nasenatmung vorhanden. Kompressentamponaden verwenden wir grundsätzlich nicht. Wichtig: Die Nase muss nach der Operation regelmäßig gepflegt und gespült werden. Die Splints werden in der Regel nach einer Woche entfernt – zeitgleich mit der äußeren Schiene auf der Nase. Weitere Fäden an der Nase lösen sich meist selbst auf oder werden je nach Technik ebenfalls nach etwa einer Woche entfernt.",
+    "en": "Immediately after the operation, soft silicone splints are placed in the nose, equipped with integrated breathing tubes. This usually allows for restricted but possible nasal breathing. We do not use compressive tampons. Important: The nose must be regularly cared for and rinsed after the operation. The splints are usually removed after one week, along with the external splint on the nose. Other stitches on the nose typically dissolve on their own or are also removed after about a week, depending on the technique."
+  },
+  "rhinoplasty-section-2-question-4": {
+    "de": "Wann bin ich wieder gesellschaftsfähig?",
+    "en": "When can I return to social activities?"
+  },
+  "rhinoplasty-section-2-answer-4": {
+    "de": "Nach etwa 10–14 Tagen – sobald die äußere Schiene entfernt wurde und erste Schwellungen nachlassen – können Sie meist wieder unter Menschen gehen, ggf. mit etwas Make-up.",
+    "en": "After about 10–14 days – once the external splint has been removed and initial swelling has subsided – you can usually return to social activities, possibly with some makeup."
+  },
+  "rhinoplasty-section-2-question-5": {
+    "de": "Übernimmt die Krankenkasse die Kosten?",
+    "en": "Does the health insurance cover the costs?"
+  },
+  "rhinoplasty-section-2-answer-5": {
+    "de": "Funktionelle Eingriffe an der Nasenscheidewand (Septum) werden in der Regel von der gesetzlichen oder privaten Krankenkasse übernommen. Der plastisch-ästhetische Anteil muss jedoch privat zugezahlt werden.",
+    "en": "Functional procedures on the nasal septum (septum) are usually covered by statutory or private health insurance. However, the plastic-aesthetic component must be paid for privately."
+  },
+  "rhinoplasty-section-2-question-6": {
+    "de": "Wie stark sind Blutergüsse und Schwellungen nach der Operation?",
+    "en": "How severe are bruising and swelling after the operation?"
+  },
+  "rhinoplasty-section-2-answer-6": {
+    "de": "Durch den Einsatz des Ultraschall-Skalpells (Piezo-Technologie) entstehen bei den meisten Patient:innen nur noch geringe oder gar keine Blutergüsse. Schwellungen sind jedoch weiterhin üblich und können insbesondere im Bereich der Nasenspitze über mehrere Wochen bis Monate bestehen bleiben.",
+    "en": "The use of the ultrasonic scalpel (Piezo technology) results in only minor or no bruising for most patients. However, swelling remains common and can persist, especially in the area of the nose tip, for several weeks to months."
+  },
+  "rhinoplasty-section-2-question-7": {
+    "de": "Kann man am Computer das spätere Ergebnis simulieren?",
+    "en": "Can the future result be simulated on a computer?"
+  },
+  "rhinoplasty-section-2-answer-7": {
+    "de": "Eine Computersimulation kann helfen, Vorstellungen und Wünsche zu besprechen – sie stellt jedoch kein verbindliches Ergebnis dar. Wichtig ist: Aus jeder Nase kann nicht jede gewünschte Form gemacht werden.",
+    "en": "A computer simulation can help discuss ideas and wishes, but it does not represent a binding result. Important: Not every desired shape can be achieved from every nose."
+  },
+  "rhinoplasty-section-2-question-8": {
+    "de": "Wird die Operation ambulant oder stationär durchgeführt?",
+    "en": "Is the operation performed on an outpatient or inpatient basis?"
+  },
+  "rhinoplasty-section-2-answer-8": {
+    "de": "In unserer Klinik werden Rhinoplastiken in der Regel stationär durchgeführt. Der Aufenthalt beträgt üblicherweise zwei Tage.",
+    "en": "In our clinic, rhinoplasties are usually performed on an inpatient basis. The stay typically lasts two days."
+  },
+  "nosetip-correction": {
+    "de": "Nasenspitzenkorrektur",
+    "en": "Nose Tip Correction"
+  },
+  "nosetip-correction-section-1-title": {
+    "de": "Nasenspitzenkorrektur – Präzision im Detail",
+    "en": "Nose Tip Correction – Precision in Detail"
+  },
+  "nosetip-correction-section-1-content": {
+    "de": "Die Nasenspitze prägt den Charakter des Gesichts maßgeblich. Eine harmonische, wohlgeformte Spitze kann die gesamte Nasenästhetik positiv beeinflussen – ohne die Form des Nasenrückens stark zu verändern. Die Nasenspitzenkorrektur ist eine besonders anspruchsvolle Teildisziplin der Rhinoplastik, da wenige Millimeter über das ästhetische Gesamtbild entscheiden.",
+    "en": "The nose tip significantly shapes the character of the face. A harmonious, well-formed tip can positively influence the overall aesthetics of the nose without drastically changing the shape of the nose bridge. Nose tip correction is a particularly demanding sub-discipline of rhinoplasty, as just a few millimeters can determine the aesthetic overall picture."
+  },
+  "nosetip-correction-section-1.1-title": {
+    "de": "Wann ist eine Nasenspitzenkorrektur sinnvoll?",
+    "en": "When is a Nose Tip Correction Useful?"
+  },
+  "nosetip-correction-section-1.1-content-1": {
+    "de": "Eine isolierte Nasenspitzenkorrektur eignet sich, wenn:",
+    "en": "An isolated nose tip correction is suitable when:"
+  },
+  "nosetip-correction-section-1.1-content-2.1": {
+    "de": "die Nasenspitze zu breit, zu rund oder zu wulstig wirkt",
+    "en": "the nose tip appears too wide, too round, or too bulbous"
+  },
+  "nosetip-correction-section-1.1-content-2.2": {
+    "de": "eine hängende oder aufgestellte Spitze stört",
+    "en": "a hanging or upturned tip is bothersome"
+  },
+  "nosetip-correction-section-1.1-content-2.3": {
+    "de": "die Symmetrie der Spitze verbessert werden soll",
+    "en": "the symmetry of the tip needs improvement"
+  },
+  "nosetip-correction-section-1.1-content-2.4": {
+    "de": "nach einer Voroperation Asymmetrien oder Unregelmäßigkeiten bestehen",
+    "en": "there are asymmetries or irregularities after a previous surgery"
+  },
+  "nosetip-correction-section-1.1-content-3": {
+    "de": "Oft kann die Nasenspitzenkorrektur ohne Veränderung des Nasenrückens erfolgen – entweder als alleiniger Eingriff oder in Kombination mit einer kompletten Rhinoplastik.",
+    "en": "Often, the nose tip correction can be performed without changing the nose bridge – either as a standalone procedure or in combination with a complete rhinoplasty."
+  },
+  "nosetip-correction-section-1.2-title": {
+    "de": "Techniken der Nasenspitzenkorrektur",
+    "en": "Techniques of Nose Tip Correction"
+  },
+  "nosetip-correction-section-1.2-content-1": {
+    "de": "Ich setze moderne, strukturorientierte Verfahren ein, um eine dauerhafte Form und Stabilität zu erzielen:",
+    "en": "I use modern, structure-oriented techniques to achieve lasting shape and stability:"
+  },
+  "nosetip-correction-section-1.2-content-2.1": {
+    "de": "Knorpelmodellierung (Formen, Verschmälern, Neujustierung der Spitzenknorpel)",
+    "en": "Cartilage modeling (shaping, narrowing, realigning the tip cartilages)"
+  },
+  "nosetip-correction-section-1.2-content-2.2": {
+    "de": "Nähtechniken (z.B. Interdomal-, Transdomal- oder Spanning-Sutures)",
+    "en": "Suture techniques (e.g., interdomal, transdomal, or spanning sutures)"
+  },
+  "nosetip-correction-section-1.2-content-2.3": {
+    "de": "Knorpeltransplantate (z.B. Septalextension-Graft, Tip-Grafts, wenn nötig)",
+    "en": "Cartilage grafts (e.g., septal extension graft, tip grafts, if necessary)"
+  },
+  "nosetip-correction-section-1.2-content-3": {
+    "de": "Der Zugang erfolgt in der Regel offen (über einen kleinen Schnitt am Nasensteg), da dies maximale Präzision ermöglicht. Die feinen Narben sind später kaum sichtbar.",
+    "en": "The approach is usually open (via a small incision at the columella), as this allows for maximum precision. The fine scars are barely visible later."
+  },
+  "nosetip-correction-section-2-title": {
+    "de": "Häufige Fragen zur Nasenspitzenkorrektur",
+    "en": "Frequently Asked Questions about Nose Tip Correction"
+  },
+  "nosetip-correction-section-2-question-1": {
+    "de": "Wie lange dauert die Heilung?",
+    "en": "How long does it take to heal?"
+  },
+  "nosetip-correction-section-2-answer-1": {
+    "de": "Nach ca. 10–14 Tagen sind die Schienen entfernt und die ersten Schwellungen deutlich zurückgegangen. Das endgültige Ergebnis zeigt sich nach 6–12 Monaten, da sich das Gewebe langsam anpasst.",
+    "en": "After about 10–14 days, the splints are removed and the initial swelling has significantly subsided. The final result becomes apparent after 6–12 months, as the tissue slowly adjusts."
+  },
+  "nosetip-correction-section-2-question-2": {
+    "de": "Sind die Schmerzen stark?",
+    "en": "Are the pain levels high?"
+  },
+  "nosetip-correction-section-2-answer-2": {
+    "de": "Die meisten Patient:innen berichten von kaum Schmerzen, eher von einem leichten Spannungsgefühl in der Nasenspitze.",
+    "en": "Most patients report little to no pain, rather a slight feeling of tension in the nose tip."
+  },
+  "nosetip-correction-section-2-question-3": {
+    "de": "Gibt es eine Nasenschiene?",
+    "en": "Is there a nasal splint?"
+  },
+  "nosetip-correction-section-2-answer-3": {
+    "de": "Bei einer isolierten Nasenspitzenkorrektur ist eine äußere Schiene in der Regel nicht notwendig. Innen befinden sich in der Regel keine Tamponaden, sondern bei Bedarf kleine Splints mit Atemröhrchen.",
+    "en": "In an isolated nose tip correction, an external splint is usually not necessary. Inside, there are typically no tampons, but small splints with breathing tubes if needed."
+  },
+  "nosetip-correction-section-2-question-4": {
+    "de": "Wann bin ich wieder gesellschaftsfähig?",
+    "en": "When can I return to social activities?"
+  },
+  "nosetip-correction-section-2-answer-4": {
+    "de": "Meist nach 10 Tagen, ggf. mit etwas Make-up.",
+    "en": "Usually after 10 days, possibly with some makeup."
+  },
+  "nosetip-correction-section-2-question-5": {
+    "de": "Wie lange bleiben Schwellungen?",
+    "en": "Duration of Swelling?"
+  },
+  "nosetip-correction-section-2-answer-5": {
+    "de": "Die Nasenspitze ist der Bereich, der am längsten Schwellungen zeigt – mehrere Wochen bis wenige Monate sind normal.",
+    "en": "The nose tip is the area that shows swelling the longest – several weeks to a few months is normal."
+  },
+  "nosetip-correction-section-2-question-6": {
+    "de": "Übernimmt die Krankenkasse die Kosten?",
+    "en": "Does the health insurance cover the costs?"
+  },
+  "nosetip-correction-section-2-answer-6": {
+    "de": "Rein ästhetische Nasenspitzenkorrekturen sind Privatleistungen. Funktionelle Anteile (z.B. Stabilisierung der Nasenatmung) können ggf. anteilig übernommen werden.",
+    "en": "Purely aesthetic nose tip corrections are private services. Functional components (e.g., stabilization of nasal breathing) may be partially covered by health insurance."
+  },
+  "nosespine-correction": {
+    "de": "Nasenrückenkorrektur",
+    "en": "Nose Spine Correction"
+  },
+  "nosespine-correction-section-1-title": {
+    "de": "Nasenrückenkorrektur – Harmonie für Ihr Profil",
+    "en": "Nose Spine Correction – Harmony for Your Profile"
+  },
+  "nosespine-correction-section-1-content": {
+    "de": "Der Nasenrücken ist das zentrale Element des Nasenprofils. Selbst kleine Unebenheiten, ein ausgeprägter Höcker oder ein abgesunkener Nasenrücken können den Gesamteindruck des Gesichts maßgeblich beeinflussen. Die Nasenrückenkorrektur zielt darauf ab, eine natürliche, harmonische Linienführung zu schaffen – in perfektem Einklang mit der übrigen Gesichtsästhetik und unter Erhalt der Nasenfunktion.",
+    "en": "The nose bridge is the central element of the nose profile. Even small irregularities, a pronounced hump, or a sunken nose bridge can significantly affect the overall impression of the face. The nose spine correction aims to create a natural, harmonious line – in perfect harmony with the rest of the facial aesthetics while preserving nasal function."
+  },
+  "nosespine-correction-section-1.1-title": {
+    "de": "Wann ist eine Nasenrückenkorrektur sinnvoll?",
+    "en": "When is a Nose Spine Correction Useful?"
+  },
+  "nosespine-correction-section-1.1-content-1": {
+    "de": "Eine Korrektur des Nasenrückens wird häufig gewünscht bei:",
+    "en": "A correction of the nose bridge is often desired when:"
+  },
+  "nosespine-correction-section-1.1-content-2.1": {
+    "de": "Höckernase",
+    "en": "hump nose"
+  },
+  "nosespine-correction-section-1.1-content-2.2": {
+    "de": "unruhigem oder unebenem Nasenrücken",
+    "en": "uneven or irregular nose bridge"
+  },
+  "nosespine-correction-section-1.1-content-2.3": {
+    "de": "eingesunkenem Nasenrücken (Sattelnase)",
+    "en": "sunken nose bridge (saddle nose)"
+  },
+  "nosespine-correction-section-1.1-content-2.4": {
+    "de": "zu breitem Nasenrücken",
+    "en": "too wide nose bridge"
+  },
+  "nosespine-correction-section-1.1-content-2.5": {
+    "de": "Voroperationen mit Dellen oder Unregelmäßigkeiten",
+    "en": "previous surgeries with dents or irregularities"
+  },
+  "nosespine-correction-section-1.1-content-3": {
+    "de": "Die Nasenrückenkorrektur kann als isolierter Eingriff oder im Rahmen einer kompletten Rhinoplastik durchgeführt werden.",
+    "en": "The nose spine correction can be performed as an isolated procedure or as part of a complete rhinoplasty."
+  },
+  "nosespine-correction-section-1.2-title": {
+    "de": "Techniken der Nasenrückenkorrektur",
+    "en": "Techniques of Nose Spine Correction"
+  },
+  "nosespine-correction-section-1.2-content-1": {
+    "de": "Je nach Befund und Wunsch setze ich bewährte und moderne Verfahren ein:",
+    "en": "Depending on the findings and wishes, I use proven and modern techniques:"
+  },
+  "nosespine-correction-section-1.2-content-2.1": {
+    "de": "Höckerabtragung (ultraschallgestützt mittels Piezo-Technologie, klassisch mit Meißel/Feile)",
+    "en": "Hump removal (ultrasound-assisted using Piezo technology, or traditionally with chisel/file)"
+  },
+  "nosespine-correction-section-1.2-content-2.2": {
+    "de": "Preservation-Rhinoplastik (nasenrückenerhaltende Techniken für besonders schonende Korrekturen)",
+    "en": "Preservation rhinoplasty (dorsal preservation techniques for particularly gentle corrections)"
+  },
+  "nosespine-correction-section-1.2-content-2.3": {
+    "de": "Aufbauplastik bei eingesunkenem Nasenrücken (z.B. mit Knorpeltransplantaten aus Nasenscheidewand, Ohr, Rippe, Faszie, PRF)",
+    "en": "Reconstructive surgery for sunken nose bridge (e.g., with cartilage grafts from the nasal septum, ear, rib, fascia, PRF)"
+  },
+  "nosespine-correction-section-1.2-content-2.4": {
+    "de": "Hybridverfahren (Kombination aus Erhalt und Modellierung für natürliche Übergänge)",
+    "en": "Hybrid procedures (combination of preservation and modeling for natural transitions)"
+  },
+  "nosespine-correction-section-1.2-content-3": {
+    "de": "Das Ziel: ein harmonisches Profil, ohne den typischen Charakter Ihrer Nase zu verlieren.",
+    "en": "The goal: a harmonious profile without losing the typical character of your nose."
+  },
+  "nosespine-correction-section-2-title": {
+    "de": "Häufige Fragen zur Nasenrückenkorrektur",
+    "en": "Frequently Asked Questions about Nose Spine Correction"
+  },
+  "nosespine-correction-section-2-question-1": {
+    "de": "Wie lange dauert die Heilung?",
+    "en": "How long does it take to heal?"
+  },
+  "nosespine-correction-section-2-answer-1": {
+    "de": "Die ersten sichtbaren Schwellungen verschwinden nach 2–3 Wochen. Das endgültige Ergebnis zeigt sich nach 6–12 Monaten, da sich das Gewebe langsam reorganisiert.",
+    "en": "Visible swelling usually subsides after 2–3 weeks. The final result often becomes apparent only after 6–12 months, as the tissue slowly reorganizes."
+  },
+  "nosespine-correction-section-2-question-2": {
+    "de": "Ist die Operation schmerzhaft?",
+    "en": "Is the operation painful?"
+  },
+  "nosespine-correction-section-2-answer-2": {
+    "de": "Die meisten Patient:innen berichten von kaum Schmerzen, eher von einem leichten Spannungsgefühl im Nasenbereich.",
+    "en": "Most patients report little to no pain, rather a slight feeling of tension in the nose area."
+  },
+  "nosespine-correction-section-2-question-3": {
+    "de": "Welche Hilfsmittel werden nach der OP verwendet?",
+    "en": "What aids are used after the operation?"
+  },
+  "nosespine-correction-section-2-answer-3": {
+    "de": "Für ca. eine Woche wird eine äußere Schiene getragen. Innen befinden sich in der Regel weiche Silikonsplints mit Atemröhrchen – keine Tamponaden.",
+    "en": "An external splint is worn for about a week. Inside, there are usually soft silicone splints with breathing tubes – no tampons."
+  },
+  "nosespine-correction-section-2-question-4": {
+    "de": "Wann bin ich wieder gesellschaftsfähig?",
+    "en": "When can I return to social activities?"
+  },
+  "nosespine-correction-section-2-answer-4": {
+    "de": "Nach etwa 10–14 Tagen, wenn die Schiene entfernt ist und die ersten Schwellungen nachlassen.",
+    "en": "After about 10–14 days, when the splint is removed and the initial swelling has subsided."
+  },
+  "nosespine-correction-section-2-question-5": {
+    "de": "Übernimmt die Krankenkasse die Kosten?",
+    "en": "Does the health insurance cover the costs?"
+  },
+  "nosespine-correction-section-2-answer-5": {
+    "de": "Funktionelle Eingriffe an der Nasenscheidewand werden in der Regel übernommen. Die ästhetische Korrektur des Nasenrückens ist eine Privatleistung.",
+    "en": "Functional procedures on the nasal septum are usually covered. The aesthetic correction of the nose bridge is a private service."
+  },
+  "nosespine-correction-section-2-question-6": {
+    "de": "Wie stark sind Blutergüsse?",
+    "en": "How severe are bruising?"
+  },
+  "nosespine-correction-section-2-answer-6": {
+    "de": "Durch den Einsatz der Piezo-Ultraschalltechnik entstehen oft nur geringe oder gar keine Blutergüsse.",
+    "en": "The use of Piezo ultrasound technology often results in only minor or no bruising."
+  },
+  "revision-surgery": {
+    "de": "Revisionsrhinoplastik",
+    "en": "Revision Rhinoplasty"
+  },
+  "revision-surgery-section-1-title": {
+    "de": "Revisionsrhinoplastik – Die größte Herausforderung der Nasenchirurgie",
+    "en": "Revision Rhinoplasty – The Greatest Challenge of Nasal Surgery"
+  },
+  "revision-surgery-section-1-content": {
+    "de": "Die Revisionsrhinoplastik ist die eigentliche Königsdisziplin der Nasenchirurgie. Nach einer oder mehreren Voroperationen sind die anatomischen Voraussetzungen oft stark verändert: Vernarbungen, eingeschränkte Hautdurchblutung, fehlende Strukturen und funktionelle Probleme machen den Eingriff besonders anspruchsvoll.\n\nOft ist das tragende Nasengerüst geschwächt oder teilweise zerstört, sodass in vielen Fällen ein Materialeinsatz erforderlich ist – meist in Form von Knorpeltransplantaten aus der Nasenscheidewand, dem Ohr oder der Rippe. Nur so können Stabilität, Funktion und ein harmonisches Aussehen wiederhergestellt werden.\n\nRevisionsoperationen erfordern eine hohe chirurgische Erfahrung, strukturorientierte Techniken und deutlich mehr Zeit als eine Primäroperation. Unser Ziel ist immer, korrigierende Eingriffe so schonend wie möglich zu gestalten – und gleichzeitig klar zu vermitteln: Jede weitere Operation erhöht die Komplexität und das Risiko.",
+    "en": "Revision rhinoplasty is the true royal discipline of nasal surgery. After one or more previous surgeries, the anatomical conditions are often significantly altered: scarring, reduced skin perfusion, missing structures, and functional problems make the procedure particularly demanding.\n\nOften, the supporting nasal framework is weakened or partially destroyed, requiring material use in many cases – usually in the form of cartilage grafts from the nasal septum, ear, or rib. Only in this way can stability, function, and a harmonious appearance be restored.\n\nRevision surgeries require extensive surgical experience, structure-oriented techniques, and significantly more time than primary surgeries. Our goal is always to make corrective procedures as gentle as possible while clearly communicating: each additional surgery increases complexity and risk."
+  },
+  "revision-surgery-section-1.1-title": {
+    "de": "Warum sollte man weitere Operationen vermeiden?",
+    "en": "Why should further surgeries be avoided?"
+  },
+  "revision-surgery-section-1.1-content-1": {
+    "de": "Mit jeder zusätzlichen Operation steigt das Risiko für:",
+    "en": "With each additional surgery, the risk of:"
+  },
+  "revision-surgery-section-1.1-content-2.1": {
+    "de": "Verstärkte Vernarbungen und eingeschränkte Hautelastizität",
+    "en": "increased scarring and reduced skin elasticity"
+  },
+  "revision-surgery-section-1.1-content-2.2": {
+    "de": "Verschlechterte Durchblutung, was die Heilung erschwert",
+    "en": "impaired blood circulation, making healing more difficult"
+  },
+  "revision-surgery-section-1.1-content-2.3": {
+    "de": "Strukturelle Instabilität, wenn tragende Elemente fehlen",
+    "en": "structural instability when supporting elements are missing"
+  },
+  "revision-surgery-section-1.1-content-2.4": {
+    "de": "Funktionelle Beeinträchtigungen (z.B. behinderte Nasenatmung)",
+    "en": "functional impairments (e.g., obstructed nasal breathing)"
+  },
+  "revision-surgery-section-1.1-content-2.5": {
+    "de": "Komplikationen wie Infektionen, Gewebeverlust oder unvorhersehbare Ergebnisse",
+    "en": "complications such as infections, tissue loss, or unpredictable results"
+  },
+  "revision-surgery-section-1.1-content-3": {
+    "de": "Daher ist eine realistische Beratung vor jeder Revision unerlässlich. Ziel ist es, das bestmögliche Ergebnis mit nur einer zusätzlichen Operation zu erreichen.",
+    "en": "Therefore, realistic counseling before any revision is essential. The goal is to achieve the best possible result with only one additional surgery."
+  },
+  "revision-surgery-section-1.2-title": {
+    "de": "Besonderheiten der Revisionsrhinoplastik",
+    "en": "Special Features of Revision Rhinoplasty"
+  },
+  "revision-surgery-section-1.2-content-2.1": {
+    "de": "Erhöhte Komplexität durch Vernarbungen und fehlende Strukturen",
+    "en": "Increased complexity due to scarring and missing structures"
+  },
+  "revision-surgery-section-1.2-content-2.2": {
+    "de": "Häufig notwendige Transplantate (Septum-, Ohr- oder Rippenknorpel)",
+    "en": "Often necessary grafts (septal, ear, or rib cartilage)"
+  },
+  "revision-surgery-section-1.2-content-2.3": {
+    "de": "Deutlich längere Operationszeit (oft mehrere Stunden)",
+    "en": "Significantly longer operation time (often several hours)"
+  },
+  "revision-surgery-section-1.2-content-2.4": {
+    "de": "Erhöhte Komplikationsrate im Vergleich zur Erstoperation",
+    "en": "Increased complication rate compared to the primary surgery"
+  },
+  "revision-surgery-section-1.2-content-2.5": {
+    "de": "Erfordert maximale chirurgische Präzision und Erfahrung",
+    "en": "Requires maximum surgical precision and experience"
+  },
+  "revision-surgery-section-2-title": {
+    "de": "Häufige Fragen zur Revisionsrhinoplastik",
+    "en": "Frequently Asked Questions about Revision Rhinoplasty"
+  },
+  "revision-surgery-section-2-question-1": {
+    "de": "Wie unterscheidet sich die Revisions- von der Primäroperation?",
+    "en": "How does revision surgery differ from primary surgery?"
+  },
+  "revision-surgery-section-2-answer-1": {
+    "de": "Revisionsoperationen sind deutlich komplexer, da die natürliche Nasenanatomie oft verändert ist. Vernarbungen, Materialmangel und Hautveränderungen machen den Eingriff anspruchsvoller.",
+    "en": "Revision surgeries are significantly more complex because the natural nasal anatomy is often altered. Scarring, material deficiency, and skin changes make the procedure more demanding."
+  },
+  "revision-surgery-section-2-question-2": {
+    "de": "Wird immer zusätzlicher Knorpel benötigt?",
+    "en": "Is additional cartilage always needed?"
+  },
+  "revision-surgery-section-2-answer-2": {
+    "de": "In vielen Fällen ja – insbesondere wenn die ursprünglichen Strukturen geschädigt oder entfernt wurden. Meist wird Knorpel aus der Nasenscheidewand, dem Ohr oder der Rippe verwendet.",
+    "en": "In many cases, yes – especially if the original structures have been damaged or removed. Cartilage is usually taken from the nasal septum, ear, or rib."
+  },
+  "revision-surgery-section-2-question-3": {
+    "de": "Wie hoch ist das Risiko im Vergleich zur ersten Operation?",
+    "en": "What is the risk compared to the first surgery?"
+  },
+  "revision-surgery-section-2-answer-3": {
+    "de": "Das Komplikationsrisiko steigt mit jeder weiteren Operation, da Gewebe und Durchblutung eingeschränkt sind. Daher ist eine sorgfältige Planung und die Wahl eines erfahrenen Spezialisten entscheidend.",
+    "en": "The risk of complications increases with each additional surgery, as tissue and blood flow are restricted. Therefore, careful planning and choosing an experienced specialist are crucial."
+  },
+  "revision-surgery-section-2-question-4": {
+    "de": "Wie lange dauert die Heilung?",
+    "en": "How long does it take to heal?"
+  },
+  "revision-surgery-section-2-answer-4": {
+    "de": "Die Schwellung kann bei Revisionen länger anhalten als bei einer Erst-OP. Erste Ergebnisse sind nach einigen Wochen sichtbar, das endgültige Resultat oft erst nach 12–18 Monaten.",
+    "en": "Swelling may last longer in revisions than in primary surgeries. Initial results are visible after a few weeks, but the final result often becomes apparent only after 12–18 months."
+  },
+  "revision-surgery-section-2-question-5": {
+    "de": "Kann das Ergebnis garantiert werden?",
+    "en": "Can the result be guaranteed?"
+  },
+  "revision-surgery-section-2-answer-5": {
+    "de": "Nein. Aufgrund der komplexen Ausgangssituation sind die Möglichkeiten manchmal begrenzt. Ziel ist ein bestmögliches, stabiles und funktionelles Ergebnis, aber nicht immer ist Perfektion realisierbar.",
+    "en": "No. Due to the complex starting situation, the possibilities are sometimes limited. The goal is to achieve the best possible, stable, and functional result, but perfection is not always achievable."
+  },
+  "revision-surgery-section-2-question-6": {
+    "de": "Übernimmt die Krankenkasse die Kosten?",
+    "en": "Does the health insurance cover the costs?"
+  },
+  "revision-surgery-section-2-answer-6": {
+    "de": "Nur wenn eine medizinisch-funktionelle Indikation vorliegt (z.B. massive Atembehinderung). Rein ästhetische Revisionen sind privat zu tragen.",
+    "en": "Only if there is a medical-functional indication (e.g., severe breathing obstruction). Purely aesthetic revisions must be paid for privately."
+  },
+  "process-title": {
+    "de": "Ablauf",
+    "en": "Process"
+  },
+  "process-section-1-title": {
+    "de": "Ablauf von Termin bis Operation",
+    "en": "Process from Appointment to Surgery"
+  },
+  "process-section-1-title-1": {
+    "de": "Vorstellung und Terminvereinbarung",
+    "en": "Introduction and Appointment Scheduling"
+  },
+  "process-section-1-content-1": {
+    "de": "Eine Vorstellung in der HNO-Ambulanz der Asklepios Klinik St. Georg ist nur nach vorheriger Terminvereinbarung möglich. Bitte planen Sie ausreichend Vorlaufzeit ein, damit wir eine individuelle und ausführliche Beratung gewährleisten können.",
+    "en": "A visit to the ENT outpatient clinic at Asklepios Klinik St. Georg is only possible by prior appointment. Please allow sufficient lead time so that we can ensure individual and thorough counseling."
+  },
+  "process-section-1-title-2": {
+    "de": "Hinweis zur Kostenübernahme:",
+    "en": "Note on Cost Coverage:"
+  },
+  "process-section-1-content-2.1": {
+    "de": "Bei Teilleistungen über die Krankenkasse (z.B. Nasenscheidewandkorrektur) benötigen wir zwingend einen Einweisungsschein von Ihrer Haus- oder Fachärztin/Ihrem Haus- oder Facharzt.",
+    "en": "For partial services covered by health insurance (e.g., nasal septum correction), we require a referral from your general practitioner or specialist."
+  },
+  "process-section-1-content-2.2": {
+    "de": "Ästhetische Anteile sind Privatleistungen und werden nicht von den Krankenkassen übernommen.",
+    "en": "Aesthetic components are private services and are not covered by health insurance."
+  },
+  "process-section-2-title": {
+    "de": "Schritte bis zur Operation",
+    "en": "Steps to Surgery"
+  },
+  "process-section-2-title-1": {
+    "de": "1. Erstvorstellung in der HNO-Ambulanz",
+    "en": "1. Initial Consultation in the ENT Outpatient Clinic"
+  },
+  "process-section-2-content-1.1": {
+    "de": "Detaillierte Untersuchung (funktionell und ästhetisch)",
+    "en": "Detailed Examination (Functional and Aesthetic)"
+  },
+  "process-section-2-content-1.2": {
+    "de": "Erstbesprechung Ihrer Wünsche und Möglichkeiten",
+    "en": "Initial Discussion of Your Wishes and Possibilities"
+  },
+  "process-section-2-content-1.3": {
+    "de": "Erstellung einer ersten Schnellsimulation (optional)",
+    "en": "Creation of an Initial Quick Simulation (Optional)"
+  },
+  "process-section-2-content-1.4": {
+    "de": "Übergabe von Informationsmaterial",
+    "en": "Handing Over of Information Material"
+  },
+  "process-section-2-title-2": {
+    "de": "2. Zweitgespräch vor der Operation",
+    "en": "2. Second Consultation Before Surgery"
+  },
+  "process-section-2-content-2.1": {
+    "de": "Präzise Besprechung der geplanten Korrekturen",
+    "en": "Precise Discussion of Planned Corrections"
+  },
+  "process-section-2-content-2.2": {
+    "de": "Präzise Besprechung der geplanten Korrekturen",
+    "en": "Precise Discussion of Planned Corrections"
+  },
+  "process-section-2-content-2.3": {
+    "de": "Verbindliche OP-Planung",
+    "en": "Binding Surgery Planning"
+  },
+  "process-section-2-content-2.4": {
+    "de": "Durchführung aller obligatorischen chirurgischen Aufklärungen",
+    "en": "Conducting All Mandatory Surgical Explanations"
+  },
+  "process-section-2-content-2.5": {
+    "de": "Anästhesieaufklärung erfolgt in der Regel telefonisch vor dem OP-Termin",
+    "en": "Anesthesia explanation is usually done by phone before the surgery date"
+  },
+  "process-section-3-title": {
+    "de": "Am Operationstag",
+    "en": "On the Day of Surgery"
+  },
+  "process-section-3-content-1": {
+    "de": "Bitte kommen Sie nüchtern in die Klinik (genaue Vorgaben erhalten Sie vorab)",
+    "en": "Please arrive at the clinic fasting (exact instructions will be provided in advance)"
+  },
+  "process-section-3-content-2": {
+    "de": "Operationsdauer:",
+    "en": "Duration of Surgery:"
+  },
+  "process-section-3-content-2.1": {
+    "de": "Primäre Rhinoplastik: ca. 1,5–2,5 Stunden",
+    "en": "Primary Rhinoplasty: approx. 1.5–2.5 hours"
+  },
+  "process-section-3-content-2.2": {
+    "de": "Revisionsrhinoplastik: deutlich länger, je nach Komplexität",
+    "en": "Revision Rhinoplasty: significantly longer, depending on complexity"
+  },
+  "process-section-3-content-3": {
+    "de": "Narkose: Vollnarkose",
+    "en": "Anesthesia: General Anesthesia"
+  },
+  "process-section-3-content-4": {
+    "de": "Stationärer Aufenthalt: in der Regel 2 Tage",
+    "en": "Inpatient Stay: usually 2 days"
+  },
+  "process-section-4-title": {
+    "de": "Nach der Operation",
+    "en": "After the Surgery"
+  },
+  "process-section-4-content-1": {
+    "de": "Entfernung der äußeren Nasenschiene und ggf. Splints nach ca. 7–10 Tagen",
+    "en": "Removal of the external nasal splint and possibly splints after about 7–10 days"
+  },
+  "process-section-4-content-2": {
+    "de": "Erster Kontrolltermin erfolgt bei Entlassung in der Klinik",
+    "en": "First follow-up appointment takes place upon discharge from the clinic"
+  },
+  "process-section-4-content-3": {
+    "de": "Weitere Nachsorgetermine bei Dr. Graefe werden direkt vereinbart",
+    "en": "Further follow-up appointments with Dr. Graefe will be scheduled directly"
+  },
+  "process-section-4-content-4": {
+    "de": "Zusätzliche Kontrollen können – je nach Erreichbarkeit – auch beim ambulanten HNO-Arzt erfolgen",
+    "en": "Additional check-ups can also take place with an outpatient ENT doctor, depending on accessibility"
+  },
+  "process-section-5-title": {
+    "de": "Heilungszeit und Endergebnis",
+    "en": "Healing Time and Final Result"
+  },
+  "process-section-5-content-1": {
+    "de": "Die ersten sichtbaren Schwellungen gehen nach 2–3 Wochen deutlich zurück.",
+    "en": "Visible swelling significantly subsides after 2–3 weeks."
+  },
+  "process-section-5-content-2": {
+    "de": "Die ersten sichtbaren Schwellungen gehen nach 2–3 Wochen deutlich zurück.",
+    "en": "Visible swelling significantly subsides after 2–3 weeks."
+  },
+  "process-section-5-content-3": {
+    "de": "Restschwellungen, insbesondere im Bereich der Nasenspitze, können mehrere Wochen bis Monate sichtbar sein.",
+    "en": "Residual swelling, especially in the area of the nose tip, can be visible for several weeks to months."
+  },
+  "process-section-5-content-4": {
+    "de": "Das endgültige Ergebnis ist meist nach 6–12 Monaten, bei Revisionen sogar erst nach 12–18 Monaten, vollständig beurteilbar.",
+    "en": "The final result is usually fully assessable after 6–12 months, and in revisions, even after 12–18 months."
   }
 }
