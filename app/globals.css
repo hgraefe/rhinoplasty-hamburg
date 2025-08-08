@@ -10,12 +10,21 @@ html {
     scroll-behavior: smooth;
 }
 
-h1, h2, h3, h4, h5, h6, p, li {
+h1, h2, h3, h4, h5, h6, p, li, a {
     font-family: 'Nunito', serif;
 }
 
 .hyphens-auto {
     hyphens: auto;
+}
+
+@layer base {
+    p, li {
+        @apply text-sm lg:text-base xl:text-lg;
+    }
+    p {
+        @apply hyphens-auto text-justify;
+    }
 }
 
 @layer base {

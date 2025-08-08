@@ -9,7 +9,7 @@ export default function QuoteBanner({locale}: { locale: string }) {
             <div className={"relative flex col-span-12 justify-center py-default"}>
                 <div className={"relative flex flex-col justify-center py-11 text-center space-y-6 w-4/5 md:space-y-12 md:w-1/2 md:-left-16 lg:left-0 z-40"}>
                     <h3 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(locale, "quote-banner-title")}</h3>
-                    <p className={"text-light-sub text-sm lg:text-base xl:text-lg"}>{getTranslation(locale, "quote-banner-text")}</p>
+                    <p className={"text-light-sub"}>{getTranslation(locale, "quote-banner-text")}</p>
                 </div>
                 <div className={"absolute hidden inset-0 h-full md:flex overflow-hidden items-end justify-end"}>
                     <Image src={"/assets/graefe-upper-body.png"} alt={"graefe-upper-body"} width={582} height={600}

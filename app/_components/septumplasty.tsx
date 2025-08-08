@@ -12,7 +12,7 @@ export default function Septumplasty({lang}: { lang: string }) {
                         {getTranslation(lang, "septumplasty-section-1-title")}
                     </h3>
                     <div>
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg lg:columns-2 lg:gap-12">
+                        <p className=" lg:columns-2 lg:gap-12">
                             {getTranslation(lang, "septumplasty-section-1-content")}
                         </p>
                     </div>
@@ -25,7 +25,7 @@ export default function Septumplasty({lang}: { lang: string }) {
                         <h4 className="text-xl lg:text-2xl">
                             {getTranslation(lang, "septumplasty-section-2-question-1")}
                         </h4>
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
+                        <p className="">
                             {getTranslation(lang, "septumplasty-section-2-answer-1")}
                         </p>
                     </div>
@@ -33,7 +33,7 @@ export default function Septumplasty({lang}: { lang: string }) {
                         <h4 className="text-xl lg:text-2xl">
                             {getTranslation(lang, "septumplasty-section-2-question-2")}
                         </h4>
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
+                        <p className="">
                             {getTranslation(lang, "septumplasty-section-2-answer-2")}
                         </p>
                     </div>
@@ -41,7 +41,7 @@ export default function Septumplasty({lang}: { lang: string }) {
                         <h4 className="text-xl lg:text-2xl">
                             {getTranslation(lang, "septumplasty-section-2-question-3")}
                         </h4>
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
+                        <p className="">
                             {getTranslation(lang, "septumplasty-section-2-answer-3")}
                         </p>
                     </div>
@@ -49,7 +49,7 @@ export default function Septumplasty({lang}: { lang: string }) {
                         <h4 className="text-xl lg:text-2xl">
                             {getTranslation(lang, "septumplasty-section-2-question-4")}
                         </h4>
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
+                        <p className="">
                             {getTranslation(lang, "septumplasty-section-2-answer-4")}
                         </p>
                     </div>

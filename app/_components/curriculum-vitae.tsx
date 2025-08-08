@@ -20,7 +20,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         {/*    width={150}*/}
                         {/*    height={124}*/}
                         {/*/>*/}
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg lg:columns-2 lg:gap-12">
+                        <p className="lg:columns-2 lg:gap-12">
                             {getTranslation(lang, "curriculum-vitae-section-1-content")}
                         </p>
                     </div>
@@ -37,7 +37,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         {/*    width={150}*/}
                         {/*    height={124}*/}
                         {/*/>*/}
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg lg:columns-2 lg:gap-12">
+                        <p className="lg:columns-2 lg:gap-12">
                             {getTranslation(lang, "curriculum-vitae-section-2-content")}
                         </p>
                     </div>
@@ -54,7 +54,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         {/*    width={150}*/}
                         {/*    height={124}*/}
                         {/*/>*/}
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
+                        <p className="">
                             {getTranslation(lang, "curriculum-vitae-section-3-content")}
                         </p>
                     </div>

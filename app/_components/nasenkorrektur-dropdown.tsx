@@ -7,7 +7,7 @@ export default function NasenkorrekturDropdown({locale}: { locale: string }) {
     return (
         <DropdownMenu modal={false}>
             <DropdownMenuTrigger asChild className={"group"}>
-                <p className={"hover:font-bold hover:underline hover:cursor-pointer flex"}>
+                <p className={"hover:font-bold hover:underline hover:cursor-pointer flex text-base"}>
                     {getTranslation(locale, "home-header-navbar-nose-correction")}
                     <ChevronDown className={"duration-500 ease-in-out group-hover:rotate-[360deg]"}/>
                 </p>

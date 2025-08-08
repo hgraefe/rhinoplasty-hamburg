@@ -8,7 +8,7 @@ export default function BlueBanner({lang}: { lang: string }) {
             <div className={"col-span-12 flex flex-col space-y-12 items-center py-default"}>
                 <div className={"space-y-2 lg:w-[90%] lg:space-y-6"}>
                     <h3 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "blue-banner-title")}</h3>
-                    <p className={"text-light-sub text-sm lg:text-base lg:columns-2 text-justify xl:text-lg hyphens-auto"}>{getTranslation(lang, "blue-banner-text")}</p>
+                    <p className={"text-light-sub lg:columns-2"}>{getTranslation(lang, "blue-banner-text")}</p>
                 </div>
                 <BlueBannerCounter lang={lang}/>
             </div>

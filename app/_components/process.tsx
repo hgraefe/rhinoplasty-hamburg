@@ -13,12 +13,12 @@ export default function Process({lang}: { lang: string }) {
                         <h3 className="text-3xl lg:text-4xl font-bold">
                             {getTranslation(lang, "process-section-1-title-1")}
                         </h3>
-                        <p className="text-sm text-justify hyphens-auto lg:text-base xl:text-lg">
+                        <p className="">
                             {getTranslation(lang, "process-section-1-content-1")}
                         </p>
                     </div>
                     <div
-                        className={"space-y-6 lg:space-y-10 w-full text-sm text-justify hyphens-auto lg:text-base xl:text-lg"}>
+                        className={"space-y-6 lg:space-y-10 w-full"}>
                         <h3 className="text-3xl lg:text-4xl font-bold">
                             {getTranslation(lang, "process-section-1-title-2")}
                         </h3>

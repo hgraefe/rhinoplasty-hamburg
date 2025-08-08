@@ -9,7 +9,7 @@ export default function Contact({lang}: { lang: string }) {
                 <div className={"lg:flex w-full"}>
                     <div className={"w-1/2"}>
                         <h3 className={"text-3xl lg:text-4xl font-bold"}>{lang === "de" ? "Adresse" : "Address"}</h3>
-                        <p className={"text-sm lg:text-base xl:text-lg"}>
+                        <p className={""}>
                             Dr. med. Hendrik Graefe<br/>
                             Asklepios Klinik St. Georg<br/>
                             Klink für HNO-Heilkunde<br/>

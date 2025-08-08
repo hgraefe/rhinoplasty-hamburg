@@ -19,14 +19,14 @@ export default function HeaderLocaleButtons({locale}: { locale: string }) {
     return (
         <div className={"flex space-x-2 lg:pb-1"}>
             {locale === 'en' ? (
-                <p className={'underline text-light-sub'}>EN</p>
+                <p className={'underline text-light-sub text-base'}>EN</p>
             ) : (
                 <Link href={replaceLocale('en')}
                       className={`hover:font-extrabold hover:underline`}>EN</Link>
             )}
-            <p className={"font-bold"}>|</p>
+            <p className={"font-bold text-base"}>|</p>
             {locale === 'de' ? (
-                <p className={'underline text-light-sub'}>DE</p>
+                <p className={'underline text-light-sub text-base'}>DE</p>
             ) : (
                 <Link href={replaceLocale('de')}
                       className={`hover:font-extrabold hover:underline`}>DE</Link>
