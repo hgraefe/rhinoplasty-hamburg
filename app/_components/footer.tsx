@@ -19,8 +19,8 @@ export default function Footer({lang}: { lang: string }) {
                     Lohmühlenstrasse 5<br/>
                     20099 Hamburg<br/>
                     <br/>
-                    Mail: <a href={"mailto:info@rhinoplastik-hamburg.de"}
-                             className={"text-blue-500 underline"}>info@rhinoplastik-hamburg.de</a><br/>
+                    Mail: <a href={"mailto:info@rhinoplasty-hamburg.de"}
+                             className={"text-blue-500 underline"}>info@rhinoplasty-hamburg.de</a><br/>
                 </p>
 
                 <div className={"flex pt-4"}>

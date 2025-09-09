@@ -26,8 +26,8 @@ export default function Contact({lang}: { lang: string }) {
                     <div className={"flex flex-col space-y-6 md:w-1/2"}>
                         <div>
                             <h3 className={"text-3xl lg:text-4xl font-bold"}>Mail</h3>
-                            <a href={"mailto:info@rhinoplastik-hamburg.de"}
-                               className={"text-blue-500 underline hover:no-underline"}>info@rhinoplastik-hamburg.de</a>
+                            <a href={"mailto:info@rhinoplasty-hamburg.de"}
+                               className={"text-blue-500 underline hover:no-underline"}>info@rhinoplasty-hamburg.de</a>
                         </div>
                         <div>
                             <h3 className={"text-3xl lg:text-4xl font-bold"}>{lang === "de" ? "Terminverinbarung über Messenger" : "Appointment through Messenger"}</h3>

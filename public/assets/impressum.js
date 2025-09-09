@@ -8,7 +8,7 @@ Lohmühlenstraße 5
 20099 Hamburg
 
 Telefon: 040 – 1818 85 4499
-E-Mail: info@rhinoplastik-hamburg.de
+E-Mail: info@rhinoplasty-hamburg.de
 
 Berufsrechtliche Angaben
 Berufsbezeichnung:
@@ -56,7 +56,7 @@ Lohmühlenstraße 5
 20099 Hamburg
 
 Telefon: 040 – 1818 85 4499
-E-Mail: info@rhinoplastik-hamburg.de
+E-Mail: info@rhinoplasty-hamburg.de
 
 Berufsrechtliche Angaben
 Berufsbezeichnung:

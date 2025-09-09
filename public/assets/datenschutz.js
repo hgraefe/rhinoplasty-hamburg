@@ -6,7 +6,7 @@ Facharzt für Hals-Nasen-Ohrenheilkunde
 Leitender Oberarzt, Asklepios Klinik St. Georg
 Lohmühlenstraße 5
 20099 Hamburg
-E-Mail: info@rhinoplastik-hamburg.de
+E-Mail: info@rhinoplasty-hamburg.de
 Telefon: 040 – 1818 85 4499
 ________________________________________
 2. Allgemeines zur Datenverarbeitung
@@ -60,7 +60,7 @@ Sie haben jederzeit das Recht auf:
 • Datenübertragbarkeit
 • Widerspruch gegen die Verarbeitung
 Zur Ausübung Ihrer Rechte wenden Sie sich bitte an:
-E-Mail: info@rhinoplastik-hamburg.de
+E-Mail: info@rhinoplasty-hamburg.de
 ________________________________________
 10. Beschwerderecht
 Sie können sich bei der zuständigen Aufsichtsbehörde beschweren:
@@ -83,7 +83,7 @@ Facharzt für Hals-Nasen-Ohrenheilkunde
 Leitender Oberarzt, Asklepios Klinik St. Georg
 Lohmühlenstraße 5
 20099 Hamburg
-E-Mail: info@rhinoplastik-hamburg.de
+E-Mail: info@rhinoplasty-hamburg.de
 Telefon: 040 – 1818 85 4499
 ________________________________________
 2. Allgemeines zur Datenverarbeitung
@@ -137,7 +137,7 @@ Sie haben jederzeit das Recht auf:
 • Datenübertragbarkeit
 • Widerspruch gegen die Verarbeitung
 Zur Ausübung Ihrer Rechte wenden Sie sich bitte an:
-E-Mail: info@rhinoplastik-hamburg.de
+E-Mail: info@rhinoplasty-hamburg.de
 ________________________________________
 10. Beschwerderecht
 Sie können sich bei der zuständigen Aufsichtsbehörde beschweren:
