@@ -32,8 +32,8 @@
     "en": "Revision Surgery"
   },
   "home-header-navbar-curriculum-vitae": {
-    "de": "Curriculum Vitae",
-    "en": "Curriculum Vitae"
+    "de": "Dr. Graefe",
+    "en": "Dr. Graefe"
   },
   "home-header-navbar-process": {
     "de": "Ablauf",
@@ -48,7 +48,7 @@
     "en": "Rhinoplasty Hamburg"
   },
   "home-hero-text": {
-    "de": "Natürlich atmen, natürlich schön – moderne Nasenchirurgie, die zu Ihnen passt.",
+    "de": "Natürlich atmen, natürlich schön\n– moderne Nasenchirurgie, die zu Ihnen passt.",
     "en": "Breathe naturally, look naturally beautiful – modern nose surgery that suits you."
   },
   "blue-banner-title": {
@@ -64,8 +64,8 @@
     "en": "Years of operative Experience"
   },
   "blue-banner-successful-operations-title": {
-    "de": "Erfolgreiche Operationen",
-    "en": "Successful Operations"
+    "de": "Erfolgreiche Nasenoperationen",
+    "en": "Successful Nose Surgeries"
   },
   "blue-banner-successful-operations-value": {
     "de": "3100",
@@ -76,8 +76,8 @@
     "en": "Rhinoplasty - What is it?"
   },
   "white-banner-text": {
-    "de": "Die Wurzeln der Rhinoplastik reichen bis ins alte Indien zurück, wo bereits vor über 2.000 Jahren erste rekonstruktive Techniken beschrieben wurden. Im Laufe der Jahrhunderte entwickelte sich das Verfahren kontinuierlich weiter – von einfachen Korrekturen hin zu präzisen, funktionell-ästhetischen Operationen.\nHeute vereint die moderne Rhinoplastik medizinische Präzision mit ästhetischem Anspruch und setzt auf fortschrittliche Methoden wie dorsal preservation und strukturelle Techniken, um natürliche und nachhaltige Ergebnisse zu erzielen.",
-    "en": "The roots of rhinoplasty date back to ancient India, where reconstructive techniques were described over 2,000 years ago. Over the centuries, the procedure has continuously evolved – from simple corrections to precise, functional-aesthetic surgeries.\nToday, modern rhinoplasty combines medical precision with aesthetic demands and relies on advanced methods such as dorsal preservation and structural techniques to achieve natural and sustainable results."
+    "de": "Die Wurzeln der Rhinoplastik reichen bis ins alte Indien zurück, wo bereits vor über 2000 Jahren erste rekonstruktive Techniken beschrieben wurden. Im Laufe der Jahrhunderte entwickelte sich das Verfahren kontinuierlich weiter – von einfachen Korrekturen hin zu präzisen, funktionell-ästhetischen Operationen.\nHeute vereint die moderne Rhinoplastik medizinische Präzision mit ästhetischem Anspruch und setzt auf fortschrittliche Methoden wie dorsal preservation und strukturelle Techniken, um natürliche und nachhaltige Ergebnisse zu erzielen.",
+    "en": "The roots of rhinoplasty date back to ancient India, where reconstructive techniques were described over 2000 years ago. Over the centuries, the procedure has continuously evolved – from simple corrections to precise, functional-aesthetic surgeries.\nToday, modern rhinoplasty combines medical precision with aesthetic demands and relies on advanced methods such as dorsal preservation and structural techniques to achieve natural and sustainable results."
   },
   "cards-title-nose-correction": {
     "de": "Nasenkorrektur",
@@ -103,6 +103,26 @@
     "de": "Revisionsoperation",
     "en": "Revision Surgery"
   },
+  "card-septumplasty-small": {
+    "de": "Septumplastik",
+    "en": "Septumplasty"
+  },
+  "card-nosetip-correction-small": {
+    "de": "Nasenspitzen\n-korrektur",
+    "en": "Nose Tip Correction"
+  },
+  "card-nosespine-correction-small": {
+    "de": "Nasenrücken\n-korrektur",
+    "en": "Nose Spine Correction"
+  },
+  "card-septorhinoplasty-small": {
+    "de": "Septorhinoplastik",
+    "en": "Septorhinoplasty"
+  },
+  "card-revisionsoperation-small": {
+    "de": "Revisions\n-operation",
+    "en": "Revision Surgery"
+  },
   "footer-legal-title": {
     "de": "Rechtliches",
     "en": "Legal"
@@ -120,11 +140,11 @@
     "en": "Terms and Conditions"
   },
   "quote-banner-title": {
-    "de": "Zufriedenheit unserer Patienten",
+    "de": "Zufriedenheit unserer Patient:innen",
     "en": "Satisfaction of our Patients"
   },
   "quote-banner-text": {
-    "de": "Die Zufriedenheit unserer Patienten ist unsere oberste Priorität. Wir legen großen Wert auf individuelle Beratung, transparente Kommunikation und eine einfühlsame Betreuung während des gesamten Behandlungsprozesses. Ihr Wohlbefinden steht für uns an erster Stelle.",
+    "de": "Die Zufriedenheit unserer Patient:innen ist unsere oberste Priorität. Wir legen großen Wert auf individuelle Beratung, transparente Kommunikation und eine einfühlsame Betreuung während des gesamten Behandlungsprozesses. Ihr Wohlbefinden steht für uns an erster Stelle.",
     "en": "The satisfaction of our patients is our top priority. We place great importance on individual consultation, transparent communication, and compassionate care throughout the entire treatment process. Your well-being is our first priority."
   },
   "coming-soon-text": {
@@ -132,19 +152,19 @@
     "en": "This page is under construction. We are working to provide you with more information soon."
   },
   "curriculum-vitae-section-1-title": {
-    "de": "Dr. Hendrik Graefe",
-    "en": "Dr. Hendrik Graefe"
+    "de": "Über Dr. Hendrik Graefe",
+    "en": "About Dr. Hendrik Graefe"
   },
   "curriculum-vitae-section-1-content": {
-    "de": "Dr. Hendrik Graefe wurde 1975 in Hamburg geboren und ist dort aufgewachsen. Er ist verheiratet und Vater von drei Kindern – einer jüngeren Tochter und zwei erwachsenen Söhnen.\n\nSein Medizinstudium absolvierte er von 1996 bis 2003 an der Medizinischen Universität zu Lübeck. Anschließend durchlief er seine Facharztausbildung in der Hals-, Nasen-, Ohrenheilkunde an der Universitätsklinik Lübeck, die er 2008 erfolgreich abschloss. Im selben Jahr wurde er dort zum Oberarzt ernannt.\n\nIm Jahr 2012 kehrte Dr. Graefe in seine Heimatstadt Hamburg zurück. Seitdem ist er an der HNO-Abteilung der Asklepios Klinik St. Georg tätig, wo er im März 2023 zum Leitenden Oberarzt berufen wurde.",
-    "en": "Dr. Hendrik Graefe was born in Hamburg in 1975 and grew up there. He is married and the father of three children – a younger daughter and two adult sons.\n\nHe studied medicine from 1996 to 2003 at the University of Lübeck. After that, he completed his residency in ENT medicine at the University Hospital Lübeck, which he successfully finished in 2008. In the same year, he was appointed senior physician there.\n\nIn 2012, Dr. Graefe returned to his hometown of Hamburg. Since then, he has been working at the ENT department of Asklepios Klinik St. Georg, where he was appointed Chief Senior Physician in March 2023."
+    "de": "Dr. Hendrik Graefe wurde 1975 in Hamburg geboren und ist dort aufgewachsen. Er ist verheiratet und Vater von drei Kindern – einer jüngeren Tochter und zwei erwachsenen Söhnen.\n\nSein Medizinstudium absolvierte er von 1996 bis 2003 an der Medizinischen Universität zu Lübeck. Anschließend durchlief er seine Facharztausbildung in der Hals-, Nasen-, Ohrenheilkunde an der Universitätsklinik Lübeck, die er 2008 erfolgreich abschloss. Im selben Jahr wurde er dort zum Oberarzt ernannt.\n\nIm Jahr 2012 kehrte Dr. Graefe in seine Heimatstadt Hamburg zurück. Seitdem ist er in der HNO-Abteilung der Asklepios Klinik St. Georg tätig, wo er im März 2023 zum Leitenden Oberarzt berufen wurde.",
+    "en": "Dr. Hendrik Graefe was born in Hamburg in 1975 and grew up there. He is married and the father of three children – a younger daughter and two adult sons.\n\nHe studied medicine from 1996 to 2003 at the University of Lübeck. After that, he completed his residency in ENT medicine at the University Hospital Lübeck, which he successfully finished in 2008. In the same year, he was appointed senior physician there.\n\nIn 2012, Dr. Graefe returned to his hometown of Hamburg. Since then, he has been working in the ENT department of Asklepios Klinik St. Georg, where he was appointed Chief Senior Physician in March 2023."
   },
   "curriculum-vitae-section-2-title": {
     "de": "Operativer Schwerpunkt: Nasenchirurgie mit Erfahrung & Präzision",
     "en": "Surgical Focus: Nasal Surgery with Experience & Precision"
   },
   "curriculum-vitae-section-2-content": {
-    "de": "Dr. Graefe konzentriert sich seit Beginn seiner Facharztausbildung auf die operative HNO-Heilkunde, um seinen Patientinnen und Patienten bestmögliche operative Ergebnisse zu bieten. Inzwischen hat er mehrere tausend Eingriffe durchgeführt. Diese umfassende Erfahrung spiegelt sich in seiner Präzision, Sicherheit und Ergebnisqualität wider.\n\nSeit 2007 liegt sein besonderer Fokus auf der funktionellen und ästhetischen Nasenchirurgie. Durch die Ausbildung bei namhaften nationalen und internationalen Experten sowie die regelmäßige Teilnahme an renommierten Fortbildungen beherrscht er sowohl moderne Techniken als auch klassische rekonstruktive Verfahren der Rhinoplastik.\n\nAls Facharzt für HNO-Heilkunde ist es ihm ein zentrales Anliegen, dass jede Nase nicht nur ästhetisch überzeugt, sondern auch dauerhaft gut atmet. Für ihn gilt: Form und Funktion gehören untrennbar zusammen.",
+    "de": "Dr. Graefe konzentriert sich seit Beginn seiner Facharztausbildung auf die operative HNO-Heilkunde, um seinen Patient:innen bestmögliche operative Ergebnisse zu bieten. Inzwischen hat er mehrere tausend Eingriffe durchgeführt. Diese umfassende Erfahrung spiegelt sich in seiner Präzision, Sicherheit und Ergebnisqualität wider.\n\nSeit 2007 liegt sein besonderer Fokus auf der funktionellen und ästhetischen Nasenchirurgie. Durch die Ausbildung bei namhaften nationalen und internationalen Experten sowie die regelmäßige Teilnahme an renommierten Fortbildungen beherrscht er sowohl moderne Techniken als auch klassische rekonstruktive Verfahren der Rhinoplastik.\n\nAls Facharzt für HNO-Heilkunde ist es ihm ein zentrales Anliegen, dass jede Nase nicht nur ästhetisch überzeugt, sondern auch dauerhaft gut atmet. Für ihn gilt: Form und Funktion gehören untrennbar zusammen.",
     "en": "Dr. Graefe has focused on operative ENT medicine since the beginning of his residency to provide his patients with the best possible surgical results. He has now performed several thousand procedures, and this extensive experience is reflected in his precision, safety, and quality of results.\n\nSince 2007, he has had a special focus on functional and aesthetic nasal surgery. Through training with renowned national and international experts and regular participation in prestigious continuing education courses, he masters both modern techniques and classical reconstructive procedures in rhinoplasty.\n\nAs an ENT specialist, it is his central concern that every nose not only looks aesthetically pleasing but also breathes well in the long term. For him, form and function are inseparable."
   },
   "curriculum-vitae-section-3-title": {
@@ -152,7 +172,7 @@
     "en": "Professional Training – National & International"
   },
   "curriculum-vitae-section-3-content": {
-    "de": "Um seinen Patientinnen und Patienten stets die bestmögliche Behandlung auf aktuellem medizinischem Stand bieten zu können, bildet sich Dr. Graefe regelmäßig fort. Eine Auswahl seiner bisherigen Weiterbildungskurse:",
+    "de": "Um seinen Patient:innen stets die bestmögliche Behandlung auf aktuellem medizinischem Stand bieten zu können, bildet sich Dr. Graefe regelmäßig fort. Eine Auswahl seiner bisherigen Weiterbildungskurse:",
     "en": "To ensure that he can always provide his patients with the best possible treatment based on the latest medical standards, Dr. Graefe regularly continues his education. Here is a selection of his previous training courses:"
   },
   "curriculum-vitae-section-3-bullet-1": {
@@ -204,11 +224,15 @@
     "en": "Septumplasty - For Free Nasal Breathing and Improved Quality of Life"
   },
   "septumplasty-section-1-content": {
-    "de": "Eine verbogene Nasenscheidewand (Septumdeviation) kann zu einer chronischen Behinderung der Nasenatmung führen – mit spürbaren Auswirkungen auf Schlaf, Konzentration, sportliche Leistungsfähigkeit und das allgemeine Wohlbefinden.\n\nDie Septumplastik, also die operative Begradigung der Nasenscheidewand, ist ein etablierter Eingriff, um die Nasenatmung nachhaltig zu verbessern. Auch wenn dieser Eingriff häufig schon früh in der chirurgischen Ausbildung erlernt wird, handelt es sich keineswegs um eine einfache Operation. Eine präzise und funktionell stabile  Korrektur erfordert Erfahrung, anatomisches Feingefühl und chirurgisches Können – Fähigkeiten, die sich nur über viele Jahre konsequenter Ausbildung und Praxis entwickeln.\n\nJe nach Ausmaß der Verkrümmung dauert der Eingriff zwischen 30 Minuten und einer Stunde. Bei komplexeren Fällen – insbesondere bei Revisionseingriffen, also wenn bereits eine Voroperation stattgefunden hat – kann es notwendig sein, zusätzliches Knorpelmaterial zu verwenden. Hier kommen z.B. Knorpel aus der Ohrmuschel oder in seltenen Fällen auch Rippenknorpel zum Einsatz, um die Stabilität und Funktion der Nasenscheidewand wiederherzustellen.\n\nEin besonderes Augenmerk lege ich auf eine schonende Technik: Ich verzichte grundsätzlich auf die Verwendung von Nasentamponaden – das bedeutet für Sie als Patient*in weniger Schmerzen und eine deutlich angenehmere Zeit nach der Operation. Das Ziel jeder Septumplastik ist eine freie Nasenatmung – und damit ein deutliches Plus an Lebensqualität.",
+    "de": "Eine verbogene Nasenscheidewand (Septumdeviation) kann zu einer chronischen Behinderung der Nasenatmung führen – mit spürbaren Auswirkungen auf Schlaf, Konzentration, sportliche Leistungsfähigkeit und das allgemeine Wohlbefinden.\n\nDie Septumplastik, also die operative Begradigung der Nasenscheidewand, ist ein etablierter Eingriff, um die Nasenatmung nachhaltig zu verbessern. Auch wenn dieser Eingriff häufig schon früh in der chirurgischen Ausbildung erlernt wird, handelt es sich keineswegs um eine einfache Operation. Eine präzise und funktionell stabile  Korrektur erfordert Erfahrung, anatomisches Feingefühl und chirurgisches Können – Fähigkeiten, die sich nur über viele Jahre konsequenter Ausbildung und Praxis entwickeln.\n\nJe nach Ausmaß der Verkrümmung dauert der Eingriff zwischen 30 Minuten und einer Stunde. Bei komplexeren Fällen – insbesondere bei Revisionseingriffen, also wenn bereits eine Voroperation stattgefunden hat – kann es notwendig sein, zusätzliches Knorpelmaterial zu verwenden. Hier kommen z.B. Knorpel aus der Ohrmuschel oder in seltenen Fällen auch Rippenknorpel zum Einsatz, um die Stabilität und Funktion der Nasenscheidewand wiederherzustellen.\n\nEin besonderes Augenmerk lege ich auf eine schonende Technik: Ich verzichte grundsätzlich auf die Verwendung von Nasentamponaden – das bedeutet für Sie als Patient:in weniger Schmerzen und eine deutlich angenehmere Zeit nach der Operation. Das Ziel jeder Septumplastik ist eine freie Nasenatmung – und damit ein deutliches Plus an Lebensqualität.",
     "en": "A deviated nasal septum (septal deviation) can lead to chronic obstruction of nasal breathing, significantly affecting sleep, concentration, athletic performance, and overall well-being.\n\nSeptumplasty, the surgical straightening of the nasal septum, is an established procedure to sustainably improve nasal breathing. Although this procedure is often learned early in surgical training, it is by no means a simple operation. A precise and functionally stable correction requires experience, anatomical sensitivity, and surgical skill – abilities that develop only through many years of consistent training and practice.\n\nDepending on the degree of curvature, the procedure takes between 30 minutes and one hour. In more complex cases – especially in revision surgeries, where a previous operation has already taken place – it may be necessary to use additional cartilage material. For example, cartilage from the ear or, in rare cases, rib cartilage may be used to restore the stability and function of the nasal septum.\n\nI pay special attention to a gentle technique: I generally avoid using nasal tampons – this means less pain for you as a patient and a significantly more comfortable recovery period after the operation. The goal of every septumplasty is free nasal breathing – and thus a significant increase in quality of life."
   },
   "septumplasty-section-2-title": {
     "de": "Häufige Fragen zur Septumplastik (Nasenscheidewandkorrektur)",
+    "en": "Frequently Asked Questions about Septumplasty (Nasal Septum Correction)"
+  },
+  "septumplasty-section-2-title-small": {
+    "de": "Häufige Fragen zur\nSeptumplastik (Nasenscheidewand\nkorrektur)",
     "en": "Frequently Asked Questions about Septumplasty (Nasal Septum Correction)"
   },
   "septumplasty-section-2-question-1": {
@@ -240,24 +264,24 @@
     "en": "Does the operation hurt?"
   },
   "septumplasty-section-2-answer-4": {
-    "de": "Die Operation wird in Vollnarkose durchgeführt. Auch danach sind die Schmerzen in der Regel sehr gering. Die meisten Patient*innen empfinden lediglich ein leichtes Druckgefühl oder eine verstopfte Nase in den ersten Tagen.",
+    "de": "Die Operation wird in Vollnarkose durchgeführt. Auch danach sind die Schmerzen in der Regel sehr gering. Die meisten Patient:innen empfinden lediglich ein leichtes Druckgefühl oder eine verstopfte Nase in den ersten Tagen.",
     "en": "The operation is performed under general anesthesia. Afterward, pain is usually minimal. Most patients only feel a slight pressure sensation or a stuffy nose in the first few days."
   },
   "rhinoplasty": {
-    "de": "Rhinoplastik",
-    "en": "Rhinoplasty"
+    "de": "Septorhinoplastik",
+    "en": "Septorhinoplasty"
   },
   "rhinoplasty-section-1-title": {
-    "de": "Rhinoplastik – Die Königsdisziplin der Nasenchirurgie",
-    "en": "Rhinoplasty – The Royal Discipline of Nasal Surgery"
+    "de": "Septorhinoplastik - Wenn Atmung und Ästhetik im Einklang stehen",
+    "en": "Septorhinoplasty - When Breathing and Aesthetics are in Harmony"
   },
   "rhinoplasty-section-1-content": {
-    "de": "Die Rhinoplastik gilt nicht ohne Grund als Königsdisziplin innerhalb der plastischen Gesichtschirurgie: Sie vereint höchste Präzision, umfassende funktionelle Kenntnisse und ein ästhetisches Feingefühl. Eine Nase muss nicht nur gut aussehen, sondern auch optimal funktionieren – beides in Einklang zu bringen, ist eine Herausforderung, der ich mich seit über 20 Jahren mit Leidenschaft widme.\n\nAls HNO-Facharzt mit operativem Schwerpunkt liegt mein besonderes Augenmerk auf der Erhaltung und Wiederherstellung der Nasenfunktion. Denn eine schöne Nase ist wenig wert, wenn sie nicht atmen kann. Deshalb verbinde ich moderne ästhetische Techniken mit fundierter funktioneller Chirurgie – individuell auf Sie und Ihre Wünsche abgestimmt.\n\nIch habe sämtliche gängigen Techniken der Rhinoplastik von Grund auf gelernt und im Laufe der Jahre weiter verfeinert. Ob strukturelle Rhinoplastik, nasenrückenerhaltende Techniken (preservation rhinoplasty) oder Hybridverfahren – ich setze stets die Methode ein, die für Ihre Anatomie und Ihr Ziel am geeignetsten ist. Dabei kommen unterschiedlichste Instrumente und Technologien zum Einsatz: klassische Meißel, fein abgestimmte Feilen, Präzisionsbohrer sowie das moderne Ultraschall-Skalpell (Piezo- Technologie) ermöglichen es, besonders schonend und exakt zu arbeiten.",
-    "en": "Rhinoplasty is rightly considered the royal discipline within plastic facial surgery: it combines the highest precision, comprehensive functional knowledge, and aesthetic sensitivity. A nose must not only look good but also function optimally – balancing both is a challenge that I have passionately embraced for over 20 years.\n\nAs an ENT specialist with a surgical focus, I pay special attention to preserving and restoring nasal function. Because a beautiful nose is of little value if it cannot breathe. Therefore, I combine modern aesthetic techniques with well-founded functional surgery – tailored individually to you and your wishes.\n\nI have learned all common techniques of rhinoplasty from the ground up and refined them over the years. Whether structural rhinoplasty, dorsal preservation techniques (preservation rhinoplasty), or hybrid procedures – I always use the method that is most suitable for your anatomy and your goals. Various instruments and technologies are employed: classic chisels, finely tuned files, precision drills, and modern ultrasonic scalpels (Piezo technology) allow for particularly gentle and precise work."
+    "de": "Die Rhinoplastik vereint höchste Präzision, umfassende funktionelle Kenntnisse und ein ästhetisches Feingefühl. Eine Nase muss nicht nur gut aussehen, sondern auch optimal funktionieren – beides in Einklang zu bringen, ist eine Herausforderung, der ich mich seit über 20 Jahren mit Leidenschaft widme.\n\nAls HNO-Facharzt mit operativem Schwerpunkt liegt mein besonderes Augenmerk auf der Erhaltung und Wiederherstellung der Nasenfunktion. Denn eine schöne Nase ist wenig wert, wenn sie nicht atmen kann. Deshalb verbinde ich moderne ästhetische Techniken mit fundierter funktioneller Chirurgie – individuell auf Sie und Ihre Wünsche abgestimmt.\n\nIch habe sämtliche gängigen Techniken der Rhinoplastik von Grund auf gelernt und im Laufe der Jahre weiter verfeinert. Ob strukturelle Rhinoplastik, nasenrückenerhaltende Techniken (Preservation Rhinoplasty) oder Hybridverfahren – ich setze stets die Methode ein, die für Ihre Anatomie und Ihr Ziel am geeignetsten ist. Dabei kommen unterschiedlichste Instrumente und Technologien zum Einsatz: klassische Meißel, fein abgestimmte Feilen, Präzisionsbohrer sowie das moderne Ultraschall-Skalpell (Piezo-Technologie) ermöglichen es, besonders schonend und exakt zu arbeiten.",
+    "en": "Rhinoplasty combines the highest precision, comprehensive functional knowledge, and aesthetic sensitivity. A nose must not only look good but also function optimally – balancing both is a challenge that I have passionately embraced for over 20 years.\n\nAs an ENT specialist with a surgical focus, I pay special attention to preserving and restoring nasal function. Because a beautiful nose is of little value if it cannot breathe. Therefore, I combine modern aesthetic techniques with well-founded functional surgery – tailored individually to you and your wishes.\n\nI have learned all common techniques of sSeptorhinoplasty from the ground up and refined them over the years. Whether structural septorhinoplasty, dorsal preservation techniques (Preservation Rhinoplasty), or hybrid procedures – I always use the method that is most suitable for your anatomy and your goals. Various instruments and technologies are employed: classic chisels, finely tuned files, precision drills, and modern ultrasonic scalpels (Piezo Technology) allow for particularly gentle and precise work."
   },
   "rhinoplasty-section-2-title": {
-    "de": "Häufige Fragen zur Rhinoplastik",
-    "en": "Frequently Asked Questions about Rhinoplasty"
+    "de": "Häufige Fragen zur Septorhinoplastik",
+    "en": "Frequently Asked Questions about Septorhinoplasty"
   },
   "rhinoplasty-section-2-question-1": {
     "de": "Wie lange dauert die Heilung nach einer Nasen-OP?",
@@ -280,8 +304,8 @@
     "en": "Will my breathing remain intact after the operation?"
   },
   "rhinoplasty-section-2-answer-3": {
-    "de": "Direkt nach der Operation befinden sich weiche Silikonsplints in der Nase, die mit integrierten Atemröhrchen ausgestattet sind. Dadurch ist in der Regel eine eingeschränkte, aber mögliche Nasenatmung vorhanden. Kompressentamponaden verwenden wir grundsätzlich nicht. Wichtig: Die Nase muss nach der Operation regelmäßig gepflegt und gespült werden. Die Splints werden in der Regel nach einer Woche entfernt – zeitgleich mit der äußeren Schiene auf der Nase. Weitere Fäden an der Nase lösen sich meist selbst auf oder werden je nach Technik ebenfalls nach etwa einer Woche entfernt.",
-    "en": "Immediately after the operation, soft silicone splints are placed in the nose, equipped with integrated breathing tubes. This usually allows for restricted but possible nasal breathing. We do not use compressive tampons. Important: The nose must be regularly cared for and rinsed after the operation. The splints are usually removed after one week, along with the external splint on the nose. Other stitches on the nose typically dissolve on their own or are also removed after about a week, depending on the technique."
+    "de": "Direkt nach der Operation befinden sich weiche Silikonsplints in der Nase, die mit integrierten Atemröhrchen ausgestattet sind. Dadurch ist in der Regel eine eingeschränkte, aber mögliche Nasenatmung vorhanden. Tamponaden verwenden wir grundsätzlich nicht. Wichtig: Die Nase muss nach der Operation regelmäßig gepflegt und gespült werden. Die Splints werden in der Regel nach einer Woche entfernt – zeitgleich mit der äußeren Schiene auf der Nase. Weitere Fäden an der Nase lösen sich meist selbst auf oder werden je nach Technik ebenfalls nach etwa einer Woche entfernt.",
+    "en": "Immediately after the operation, soft silicone splints are placed in the nose, equipped with integrated breathing tubes. This usually allows for restricted but possible nasal breathing. We do not use tampons. Important: The nose must be regularly cared for and rinsed after the operation. The splints are usually removed after one week, along with the external splint on the nose. Other stitches on the nose typically dissolve on their own or are also removed after about a week, depending on the technique."
   },
   "rhinoplasty-section-2-question-4": {
     "de": "Wann bin ich wieder gesellschaftsfähig?",
@@ -312,7 +336,7 @@
     "en": "Can the future result be simulated on a computer?"
   },
   "rhinoplasty-section-2-answer-7": {
-    "de": "Eine Computersimulation kann helfen, Vorstellungen und Wünsche zu besprechen – sie stellt jedoch kein verbindliches Ergebnis dar. Wichtig ist: Aus jeder Nase kann nicht jede gewünschte Form gemacht werden.",
+    "de": "Eine Computersimulation kann helfen, Vorstellungen und Wünsche zu besprechen – sie stellt jedoch kein verbindliches Ergebnis dar. Wichtig ist: Nicht aus jeder Nase kann jede gewünschte Form gemacht werden.",
     "en": "A computer simulation can help discuss ideas and wishes, but it does not represent a binding result. Important: Not every desired shape can be achieved from every nose."
   },
   "rhinoplasty-section-2-question-8": {
@@ -325,6 +349,10 @@
   },
   "nosetip-correction": {
     "de": "Nasenspitzenkorrektur",
+    "en": "Nose Tip Correction"
+  },
+  "nosetip-correction-small": {
+    "de": "Nasenspitzen\n-korrektur",
     "en": "Nose Tip Correction"
   },
   "nosetip-correction-section-1-title": {
@@ -372,7 +400,7 @@
     "en": "I use modern, structure-oriented techniques to achieve lasting shape and stability:"
   },
   "nosetip-correction-section-1.2-content-2.1": {
-    "de": "Knorpelmodellierung (Formen, Verschmälern, Neujustierung der Spitzenknorpel)",
+    "de": "Knorpelmodellierung (formen, verschmälern, Neujustierung der Spitzenknorpel)",
     "en": "Cartilage modeling (shaping, narrowing, realigning the tip cartilages)"
   },
   "nosetip-correction-section-1.2-content-2.2": {
@@ -396,15 +424,15 @@
     "en": "How long does it take to heal?"
   },
   "nosetip-correction-section-2-answer-1": {
-    "de": "Nach ca. 10–14 Tagen sind die Schienen entfernt und die ersten Schwellungen deutlich zurückgegangen. Das endgültige Ergebnis zeigt sich nach 6–12 Monaten, da sich das Gewebe langsam anpasst.",
-    "en": "After about 10–14 days, the splints are removed and the initial swelling has significantly subsided. The final result becomes apparent after 6–12 months, as the tissue slowly adjusts."
+    "de": "Nach ca. 10–14 Tagen sind die ersten Schwellungen deutlich zurückgegangen. Das endgültige Ergebnis zeigt sich nach 6–12 Monaten, da sich das Gewebe langsam anpasst.",
+    "en": "After about 10–14 days, the initial swelling has significantly subsided. The final result becomes apparent after 6–12 months, as the tissue slowly adjusts."
   },
   "nosetip-correction-section-2-question-2": {
     "de": "Sind die Schmerzen stark?",
     "en": "Are the pain levels high?"
   },
   "nosetip-correction-section-2-answer-2": {
-    "de": "Die meisten Patient:innen berichten von kaum Schmerzen, eher von einem leichten Spannungsgefühl in der Nasenspitze.",
+    "de": "Die meisten Patient:innen berichten von wenig Schmerzen, eher von einem leichten Spannungsgefühl in der Nasenspitze.",
     "en": "Most patients report little to no pain, rather a slight feeling of tension in the nose tip."
   },
   "nosetip-correction-section-2-question-3": {
@@ -441,6 +469,10 @@
   },
   "nosespine-correction": {
     "de": "Nasenrückenkorrektur",
+    "en": "Nose Spine Correction"
+  },
+  "nosespine-correction-small": {
+    "de": "Nasenrücken\n-korrektur",
     "en": "Nose Spine Correction"
   },
   "nosespine-correction-section-1-title": {
@@ -496,7 +528,7 @@
     "en": "Hump removal (ultrasound-assisted using Piezo technology, or traditionally with chisel/file)"
   },
   "nosespine-correction-section-1.2-content-2.2": {
-    "de": "Preservation-Rhinoplastik (nasenrückenerhaltende Techniken für besonders schonende Korrekturen)",
+    "de": "Preservation-Rhinoplastik (Nasenrücken erhaltende Techniken für besonders schonende Korrekturen)",
     "en": "Preservation rhinoplasty (dorsal preservation techniques for particularly gentle corrections)"
   },
   "nosespine-correction-section-1.2-content-2.3": {
@@ -504,12 +536,12 @@
     "en": "Reconstructive surgery for sunken nose bridge (e.g., with cartilage grafts from the nasal septum, ear, rib, fascia, PRF)"
   },
   "nosespine-correction-section-1.2-content-2.4": {
-    "de": "Hybridverfahren (Kombination aus Erhalt und Modellierung für natürliche Übergänge)",
-    "en": "Hybrid procedures (combination of preservation and modeling for natural transitions)"
+    "de": "Hybridverfahren (Kombination aus Preservation Rhinoplastik und strukturellen Verfahren)",
+    "en": "Hybrid procedures (combination of preservation rhinoplasty and structural techniques)"
   },
   "nosespine-correction-section-1.2-content-3": {
-    "de": "Das Ziel: ein harmonisches Profil, ohne den typischen Charakter Ihrer Nase zu verlieren.",
-    "en": "The goal: a harmonious profile without losing the typical character of your nose."
+    "de": "",
+    "en": ""
   },
   "nosespine-correction-section-2-title": {
     "de": "Häufige Fragen zur Nasenrückenkorrektur",
@@ -528,7 +560,7 @@
     "en": "Is the operation painful?"
   },
   "nosespine-correction-section-2-answer-2": {
-    "de": "Die meisten Patient:innen berichten von kaum Schmerzen, eher von einem leichten Spannungsgefühl im Nasenbereich.",
+    "de": "Die meisten Patient:innen berichten von wenig Schmerzen, eher von einem leichten Spannungsgefühl im Nasenbereich.",
     "en": "Most patients report little to no pain, rather a slight feeling of tension in the nose area."
   },
   "nosespine-correction-section-2-question-3": {
@@ -564,16 +596,16 @@
     "en": "The use of Piezo ultrasound technology often results in only minor or no bruising."
   },
   "revision-surgery": {
-    "de": "Revisionsrhinoplastik",
-    "en": "Revision Rhinoplasty"
+    "de": "Revisionsoperation",
+    "en": "Revision Surgery"
   },
   "revision-surgery-section-1-title": {
-    "de": "Revisionsrhinoplastik – Die größte Herausforderung der Nasenchirurgie",
-    "en": "Revision Rhinoplasty – The Greatest Challenge of Nasal Surgery"
+    "de": "Revisionsoperation – Die größte Herausforderung der Nasenchirurgie",
+    "en": "Revision Surgery – The Greatest Challenge of Nasal Surgery"
   },
   "revision-surgery-section-1-content": {
-    "de": "Die Revisionsrhinoplastik ist die eigentliche Königsdisziplin der Nasenchirurgie. Nach einer oder mehreren Voroperationen sind die anatomischen Voraussetzungen oft stark verändert: Vernarbungen, eingeschränkte Hautdurchblutung, fehlende Strukturen und funktionelle Probleme machen den Eingriff besonders anspruchsvoll.\n\nOft ist das tragende Nasengerüst geschwächt oder teilweise zerstört, sodass in vielen Fällen ein Materialeinsatz erforderlich ist – meist in Form von Knorpeltransplantaten aus der Nasenscheidewand, dem Ohr oder der Rippe. Nur so können Stabilität, Funktion und ein harmonisches Aussehen wiederhergestellt werden.\n\nRevisionsoperationen erfordern eine hohe chirurgische Erfahrung, strukturorientierte Techniken und deutlich mehr Zeit als eine Primäroperation. Unser Ziel ist immer, korrigierende Eingriffe so schonend wie möglich zu gestalten – und gleichzeitig klar zu vermitteln: Jede weitere Operation erhöht die Komplexität und das Risiko.",
-    "en": "Revision rhinoplasty is the true royal discipline of nasal surgery. After one or more previous surgeries, the anatomical conditions are often significantly altered: scarring, reduced skin perfusion, missing structures, and functional problems make the procedure particularly demanding.\n\nOften, the supporting nasal framework is weakened or partially destroyed, requiring material use in many cases – usually in the form of cartilage grafts from the nasal septum, ear, or rib. Only in this way can stability, function, and a harmonious appearance be restored.\n\nRevision surgeries require extensive surgical experience, structure-oriented techniques, and significantly more time than primary surgeries. Our goal is always to make corrective procedures as gentle as possible while clearly communicating: each additional surgery increases complexity and risk."
+    "de": "Die Revisionsoperation ist die eigentliche Königsdisziplin der Nasenchirurgie. Nach einer oder mehreren Voroperationen sind die anatomischen Voraussetzungen oft stark verändert: Vernarbungen, eingeschränkte Hautdurchblutung, fehlende Strukturen und funktionelle Probleme machen den Eingriff besonders anspruchsvoll.\n\nOft ist das tragende Nasengerüst geschwächt oder teilweise zerstört, sodass in vielen Fällen ein Materialeinsatz erforderlich ist – meist in Form von Knorpeltransplantaten aus der Nasenscheidewand, dem Ohr oder der Rippe. Nur so können Stabilität, Funktion und ein harmonisches Aussehen wiederhergestellt werden.\n\nRevisionsoperationen erfordern eine hohe chirurgische Erfahrung, strukturorientierte Techniken und deutlich mehr Zeit als eine Primäroperation. Unser Ziel ist immer, korrigierende Eingriffe so schonend wie möglich zu gestalten – und gleichzeitig klar zu vermitteln: Jede weitere Operation erhöht die Komplexität und das Risiko.",
+    "en": "Revision surgery is the true royal discipline of nasal surgery. After one or more previous surgeries, the anatomical conditions are often significantly altered: scarring, reduced skin perfusion, missing structures, and functional problems make the procedure particularly demanding.\n\nOften, the supporting nasal framework is weakened or partially destroyed, requiring material use in many cases – usually in the form of cartilage grafts from the nasal septum, ear, or rib. Only in this way can stability, function, and a harmonious appearance be restored.\n\nRevision surgeries require extensive surgical experience, structure-oriented techniques, and significantly more time than primary surgeries. Our goal is always to make corrective procedures as gentle as possible while clearly communicating: each additional surgery increases complexity and risk."
   },
   "revision-surgery-section-1.1-title": {
     "de": "Warum sollte man weitere Operationen vermeiden?",
@@ -608,8 +640,8 @@
     "en": "Therefore, realistic counseling before any revision is essential. The goal is to achieve the best possible result with only one additional surgery."
   },
   "revision-surgery-section-1.2-title": {
-    "de": "Besonderheiten der Revisionsrhinoplastik",
-    "en": "Special Features of Revision Rhinoplasty"
+    "de": "Besonderheiten der Revisionsoperation",
+    "en": "Special Features of Revision Surgery"
   },
   "revision-surgery-section-1.2-content-2.1": {
     "de": "Erhöhte Komplexität durch Vernarbungen und fehlende Strukturen",
@@ -632,8 +664,8 @@
     "en": "Requires maximum surgical precision and experience"
   },
   "revision-surgery-section-2-title": {
-    "de": "Häufige Fragen zur Revisionsrhinoplastik",
-    "en": "Frequently Asked Questions about Revision Rhinoplasty"
+    "de": "Häufige Fragen zur Revisionsoperation",
+    "en": "Frequently Asked Questions about Revision Surgery"
   },
   "revision-surgery-section-2-question-1": {
     "de": "Wie unterscheidet sich die Revisions- von der Primäroperation?",
@@ -764,8 +796,8 @@
     "en": "On the Day of Surgery"
   },
   "process-section-3-content-1": {
-    "de": "Bitte kommen Sie nüchtern in die Klinik (genaue Vorgaben erhalten Sie vorab)",
-    "en": "Please arrive at the clinic fasting (exact instructions will be provided in advance)"
+    "de": "Bitte kommen Sie nüchtern in die Klinik (genaue Informationen erhalten Sie vorab)",
+    "en": "Please arrive at the clinic fasting (exact information will be provided in advance)"
   },
   "process-section-3-content-2": {
     "de": "Operationsdauer:",
@@ -776,7 +808,7 @@
     "en": "Primary Rhinoplasty: approx. 1.5–2.5 hours"
   },
   "process-section-3-content-2.2": {
-    "de": "Revisionsrhinoplastik: deutlich länger, je nach Komplexität",
+    "de": "Revisionsoperation: deutlich länger, je nach Komplexität",
     "en": "Revision Rhinoplasty: significantly longer, depending on complexity"
   },
   "process-section-3-content-3": {
@@ -824,7 +856,7 @@
     "en": "Residual swelling, especially in the area of the nose tip, can be visible for several weeks to months."
   },
   "process-section-5-content-4": {
-    "de": "Das endgültige Ergebnis ist meist nach 6–12 Monaten, bei Revisionen sogar erst nach 12–18 Monaten, vollständig beurteilbar.",
-    "en": "The final result is usually fully assessable after 6–12 months, and in revisions, even after 12–18 months."
+    "de": "Das endgültige Ergebnis ist meist nach 6–12 Monaten, bei Revisionen sogar erst nach 12–18 Monaten vollständig beurteilbar.",
+    "en": "The final result is usually fully assessable after 6–12 months, and in revisions even after 12–18 months."
   }
 }

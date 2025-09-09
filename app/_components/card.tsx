@@ -17,8 +17,9 @@ export default function Card({lang, card}: { lang: string, card: { title: string
                 {/*    />*/}
                 {/*</div>*/}
                 <div
-                    className={"bg-primary rounded-lg flex justify-between items-center text-light h-8 px-2 md:h-10 md:px-3 xl:h-12 xl:px-4"}>
-                    <p className={"text-base md:text-lg xl:text-2xl group-hover:underline"}>{getTranslation(lang, "card-" + card.title)}</p>
+                    className={"bg-primary rounded-lg flex justify-between items-center text-light h-12 px-2 md:h-10 md:px-3 xl:h-12 xl:px-4"}>
+                    <p className={"hidden md:block text-base md:text-lg xl:text-2xl group-hover:underline"}>{getTranslation(lang, "card-" + card.title)}</p>
+                    <p className={"md:hidden text-base md:text-lg xl:text-2xl group-hover:underline"}>{getTranslation(lang, "card-" + card.title + "-small")}</p>
                     <ArrowSmall
                         className={"hidden md:inline xl:-translate-x-2 xl:duration-500 ease-in-out group-hover:translate-x-0"}/>
                 </div>

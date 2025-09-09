@@ -1,4 +1,4 @@
-export const impressumDe = `Impressum
+export const impressumDe = `
 Inhaltlich verantwortlich gemäß § 5 TMG:
 Dr. med. Hendrik Graefe
 Facharzt für Hals-Nasen-Ohrenheilkunde
@@ -47,7 +47,6 @@ Wir sind nicht bereit oder verpflichtet, an Streitbeilegungsverfahren vor einer 
 `
 
 export const impressumEn = `
-Impressum
 Inhaltlich verantwortlich gemäß § 5 TMG:
 Dr. med. Hendrik Graefe
 Facharzt für Hals-Nasen-Ohrenheilkunde

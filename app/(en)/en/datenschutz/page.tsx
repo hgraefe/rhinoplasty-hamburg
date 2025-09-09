@@ -1,7 +1,8 @@
-import ComingSoon from "@/app/_components/coming-soon";
+import DataSecurity from "@/app/_components/datenschutz";
+import {datenschutzEn} from "@/public/assets/datenschutz";
 
 export default function Nasenkorrektur() {
     return (
-        <ComingSoon lang={"en"}/>
+        <DataSecurity dataSecurity={datenschutzEn} lang={"en"}/>
     )
 }

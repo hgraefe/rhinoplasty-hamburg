@@ -18,8 +18,11 @@ export default function Septumplasty({lang}: { lang: string }) {
                     </div>
                 </div>
                 <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
-                    <h3 className="text-3xl lg:text-4xl font-bold hyphens-auto">
+                    <h3 className="hidden md:block text-3xl lg:text-4xl font-bold hyphens-auto">
                         {getTranslation(lang, "septumplasty-section-2-title")}
+                    </h3>
+                    <h3 className="md:hidden text-3xl lg:text-4xl font-bold hyphens-auto">
+                        {getTranslation(lang, "septumplasty-section-2-title-small")}
                     </h3>
                     <div>
                         <h4 className="text-xl lg:text-2xl">
