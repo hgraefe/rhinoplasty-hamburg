@@ -1,36 +1,41 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# Rhinoplastik Hamburg
 
-## Getting Started
+Website von Dr. med. Hendrik Graefe (Nasenchirurgie, Asklepios Klinik St. Georg) – https://rhinoplasty-hamburg.de
 
-First, run the development server:
+Next.js 15 (App Router) · React 19 · TypeScript · Tailwind CSS · shadcn/ui
+
+## Entwicklung
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+npm install
+npm run dev      # http://localhost:3000
+npm run lint
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Static Export
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+```bash
+npm run build
+```
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+`next.config.ts` ist auf `output: 'export'` gestellt. Der fertige Export liegt danach in `out/` und kann auf jeden
+statischen Webserver hochgeladen werden.
 
-## Learn More
+## Struktur
 
-To learn more about Next.js, take a look at the following resources:
+| Pfad | Inhalt |
+|---|---|
+| `app/(de)/…`, `app/(en)/…` | Seiten je Sprache, jede Gruppe mit eigenem Root-Layout (`<html lang>`) |
+| `app/_components/` | Seitenbausteine (Header, Footer, Banner, Inhaltsseiten) |
+| `components/ui/` | shadcn/ui-Komponenten |
+| `dictionary.json` | Alle Texte, je Schlüssel ein `de`- und ein `en`-Wert (`getTranslation` in `app/util.tsx`) |
+| `lib/legal/` | Texte für Impressum und Datenschutz |
+| `app/metadata.ts` | Seitentitel, Canonical- und hreflang-Links |
+| `app/fonts.ts` | Selbst gehostete Schriften über `next/font` |
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+## Hinweise
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- **Neue Seite:** Seite in beiden Sprachgruppen anlegen und `export const metadata = pageMetadata(...)` setzen.
+- **Medflex:** Das Terminwidget wird erst nach einem Klick der Besucher*innen geladen (Zwei-Klick-Lösung,
+  `app/_components/medflex.tsx`).
+- `/` zeigt die deutsche Startseite. Die Canonical-URL zeigt auf `/de/`.

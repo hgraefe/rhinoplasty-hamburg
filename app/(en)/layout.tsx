@@ -1,19 +1,14 @@
-import type {Metadata} from "next";
-import {Afacad} from "next/font/google";
 import "../globals.css";
 import Header from "@/app/_components/header";
 import Footer from "@/app/_components/footer";
+import {afacad, nunito} from "@/app/fonts";
+import {layoutMetadata} from "@/app/metadata";
 
-const afacad = Afacad({subsets: ["latin"],});
+export const metadata = layoutMetadata("en");
 
-export const metadata: Metadata = {
-    title: "Rhinoplasty Hamburg",
-    description: "Your Rhinoplasty Surgeon in Hamburg. Dr. Graefe specializes in nose corrections and offers personalized consultations and treatments.",
-};
 export const viewport = {
     width: 'device-width',
     initialScale: 1,
-    maximumScale: 1,
 }
 
 export default function RootLayout(
@@ -23,10 +18,9 @@ export default function RootLayout(
         children: React.ReactNode;
     }>) {
     return (
-        <html lang={"en"}>
+        <html lang={"en"} className={nunito.variable}>
         <body
-            className={`${afacad.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}
-        >
+            className={`${afacad.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}>
         <Header locale={"en"}/>
         {children}
         <Footer lang={"en"}/>

@@ -6,8 +6,8 @@ export default function NoseTipCorrection({lang}: { lang: string }) {
             className={"grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center"}>
             <div className={"col-span-12 flex flex-col space-y-12 items-center py-default"}>
                 <div className={"space-y-2 lg:w-[90%] lg:space-y-6"}>
-                    <h3 className={"hidden md:block text-4xl lg:text-5xl font-bold hyphens-auto"}>{getTranslation(lang, "nosetip-correction")}</h3>
-                    <h3 className={"md:hidden text-4xl lg:text-5xl font-bold hyphens-auto text-center"}>{getTranslation(lang, "nosetip-correction-small")}</h3>
+                    <h1 className={"hidden md:block text-4xl lg:text-5xl font-bold hyphens-auto"}>{getTranslation(lang, "nosetip-correction")}</h1>
+                    <h1 className={"md:hidden text-4xl lg:text-5xl font-bold hyphens-auto text-center"}>{getTranslation(lang, "nosetip-correction-small")}</h1>
                 </div>
                 <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
                     <h3 className="text-3xl lg:text-4xl font-bold">

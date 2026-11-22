@@ -15,7 +15,7 @@ export default function Header({locale}: { locale: string }) {
                         <div className="relative aspect-[3376/1213] min-w-32 lg:min-w-44 h-full">
                             <Image
                                 src="/assets/Logo.PNG"
-                                alt="logo-small"
+                                alt="Dr. Graefe – Rhinoplastik Hamburg"
                                 fill
                                 className="object-contain"
                             />
@@ -44,11 +44,9 @@ export default function Header({locale}: { locale: string }) {
                         </div>
                         <div className={"flex flex-col items-center"}>
                             <HeaderLocaleButtons locale={locale}/>
-                            <Link href={`/${locale}/kontakt`} hrefLang={locale} as={`/${locale}/kontakt`}>
-                                <button
-                                    className={"lg:px-4 lg:py-1 text-primary bg-light rounded-2xl hover:bg-[#CECDCD]"}>
-                                    {getTranslation(locale, "home-header-navbar-contact")}
-                                </button>
+                            <Link href={`/${locale}/kontakt`} hrefLang={locale}
+                                  className={"lg:px-4 lg:py-1 text-primary bg-light rounded-2xl hover:bg-[#CECDCD]"}>
+                                {getTranslation(locale, "home-header-navbar-contact")}
                             </Link>
                         </div>
                     </nav>

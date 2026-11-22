@@ -9,8 +9,18 @@ type Dictionary = {
 
 const typedDictionary: Dictionary = dictionary;
 
+function lookup(locale: string, location: string): string {
+    const entry = typedDictionary[location];
+    const value = entry?.[locale] ?? entry?.["de"];
+    if (value === undefined) {
+        console.warn(`Missing translation: "${location}" (${locale})`);
+        return location;
+    }
+    return value;
+}
+
 export function getTranslation(locale: string, location: string) {
-    const text = typedDictionary[location][locale].split('\n');
+    const text = lookup(locale, location).split('\n');
     return (
         <>
             {text.map((line, index) => (
@@ -24,7 +34,7 @@ export function getTranslation(locale: string, location: string) {
 }
 
 export function getDictionaryNumber(locale: string, location: string) {
-    return parseInt(typedDictionary[location][locale]);
+    return parseInt(lookup(locale, location)) || 0;
 }
 
 export function ArrowSmall({className}: { className?: string }) {

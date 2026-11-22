@@ -23,8 +23,8 @@ export default function HeaderNavSheet({locale}: { locale: string }) {
     return (
         <Sheet open={open} onOpenChange={setOpen}>
             <SheetTrigger asChild>
-                <button className={"h-[1.375rem]"}>
-                    <Menu/>
+                <button className={"h-[1.375rem]"} aria-label={locale === "de" ? "Menü öffnen" : "Open menu"}>
+                    <Menu aria-hidden/>
                 </button>
             </SheetTrigger>
             <SheetContent className={"flex flex-col m-0 text-primary"}>

@@ -858,5 +858,45 @@
   "process-section-5-content-4": {
     "de": "Das endgültige Ergebnis ist meist nach 6–12 Monaten, bei Revisionen sogar erst nach 12–18 Monaten vollständig beurteilbar.",
     "en": "The final result is usually fully assessable after 6–12 months, and in revisions even after 12–18 months."
+  },
+  "home-header-navbar-nose-correction-overview": {
+    "de": "Übersicht",
+    "en": "Overview"
+  },
+  "footer-contact": {
+    "de": "Kontakt",
+    "en": "Contact"
+  },
+  "address-department": {
+    "de": "Klinik für HNO-Heilkunde",
+    "en": "Department of Otorhinolaryngology (ENT)"
+  },
+  "contact-address-title": {
+    "de": "Adresse",
+    "en": "Address"
+  },
+  "contact-directions": {
+    "de": "Anfahrt über Google Maps",
+    "en": "Directions via Google Maps"
+  },
+  "contact-messenger-title": {
+    "de": "Terminvereinbarung über Messenger",
+    "en": "Appointment via Messenger"
+  },
+  "contact-phone-title": {
+    "de": "Oder telefonisch:",
+    "en": "Or by phone:"
+  },
+  "contact-phone-text": {
+    "de": "Terminvereinbarung in der HNO-Ambulanz:",
+    "en": "Appointments at the ENT outpatient clinic:"
+  },
+  "medflex-consent-text": {
+    "de": "Für die Online-Terminvereinbarung nutzen wir den Dienst Medflex. Erst wenn Sie auf den Button klicken, wird das Medflex-Widget geladen und dabei werden Daten (u. a. Ihre IP-Adresse) an Medflex übertragen. Mehr dazu in der",
+    "en": "We use the Medflex service for online appointments. The Medflex widget is only loaded once you click the button; data such as your IP address is then transmitted to Medflex. More information in our"
+  },
+  "medflex-consent-button": {
+    "de": "Medflex-Terminvereinbarung laden",
+    "en": "Load Medflex appointment booking"
   }
 }

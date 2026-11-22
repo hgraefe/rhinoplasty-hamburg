@@ -1,4 +1,7 @@
 import Cards from "@/app/_components/cards";
+import {pageMetadata} from "@/app/metadata";
+
+export const metadata = pageMetadata("en", "/nasenkorrektur", "home-header-navbar-nose-correction");
 
 export default function Nasenkorrektur() {
     return (
@@ -9,7 +12,7 @@ export default function Nasenkorrektur() {
                 {title: "nosetip-correction", path: "/en/nasenkorrektur/nasenspitzenkorrektur"},
                 {title: "nosespine-correction", path: "/en/nasenkorrektur/nasenrueckenkorrektur"},
                 {title: "revisionsoperation", path: `/en/nasenkorrektur/revisionsoperation`}
-            ]} title={"nose-correction"}/>
+            ]} title={"nose-correction"} asPageTitle/>
         </main>
     )
 }

@@ -6,7 +6,7 @@ export default function HeroSection({lang}: { lang: string }) {
                  className={"bg-primary grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center h-[calc(100vh-3.5rem)] lg:h-[calc(100vh-5rem)] relative overflow-hidden text-light"}>
             <div
                 className={"relative z-30 size-full flex flex-col col-span-12 md:col-span-8 md:justify-center lg:col-start-2 xl:col-span-6 mt-[4.5rem] px-2 space-y-8 xl:space-y-6 md:-top-1/4 lg:-top-[12.5%] xl:-top-[20%]"}>
-                <h2 className={"text-4xl leading-[3rem] xl:text-5xl font-bold"}>{getTranslation(lang, "home-hero-title")}</h2>
+                <h1 className={"text-4xl leading-[3rem] xl:text-5xl font-bold"}>{getTranslation(lang, "home-hero-title")}</h1>
                 <p className={"text-light-sub md:w-[60%] xl:w-[90%]"}>{getTranslation(lang, "home-hero-text")}</p>
             </div>
             <div className={"absolute inset-0 z-20 bg-gradient-to-t from-primary to-20% to-transparent"}/>
