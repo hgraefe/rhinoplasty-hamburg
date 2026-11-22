@@ -67,6 +67,17 @@ export default {
                     '5': 'hsl(var(--chart-5))'
                 }
             },
+            keyframes: {
+                float: {
+                    "0%, 100%": {transform: "translateY(0)"},
+                    "50%": {transform: "translateY(-10px)"},
+                },
+            },
+            animation: {
+                float: "float 6s ease-in-out infinite",
+                "spin-slow": "spin 60s linear infinite",
+                "spin-slower": "spin 90s linear infinite reverse",
+            },
             borderRadius: {
                 lg: 'var(--radius)',
                 md: 'calc(var(--radius) - 2px)',

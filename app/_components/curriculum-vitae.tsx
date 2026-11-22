@@ -1,113 +1,199 @@
-import {getTranslation} from "@/app/util";
+import Link from "next/link";
+import {ArrowSmall, getTranslation} from "@/app/util";
+import Reveal from "@/app/_components/reveal";
+import Kicker from "@/app/_components/kicker";
+import Stats from "@/app/_components/dr-graefe/stats";
+import Timeline, {TimelineEntry} from "@/app/_components/dr-graefe/timeline";
+
+const GRID = "grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center";
+
+const TRAINING: { year: string, bullets: number[] }[] = [
+    {year: "2011", bullets: [1]},
+    {year: "2012", bullets: [2]},
+    {year: "2016", bullets: [3]},
+    {year: "2017", bullets: [4]},
+    {year: "2018", bullets: [5]},
+    {year: "2019", bullets: [6]},
+    {year: "2022", bullets: [7, 8]},
+    {year: "2024", bullets: [9, 10]},
+    {year: "2025", bullets: [11]},
+    {year: "2026", bullets: [12]},
+];
+
+const CAREER: { year: string, key: string }[] = [
+    {year: "1975", key: "1975"},
+    {year: "1996–2003", key: "1996"},
+    {year: "2007", key: "2007"},
+    {year: "2008", key: "2008"},
+    {year: "2012", key: "2012"},
+    {year: "2023", key: "2023"},
+];
+
+function Monogram({lang}: { lang: string }) {
+    const chips = [
+        {key: "home-header-navbar-nose-correction-septorhinoplasty", pos: "top-[6%] -left-[4%]", delay: "0s"},
+        {key: "home-header-navbar-nose-correction-septumplasty", pos: "top-[44%] -right-[8%]", delay: "-2s"},
+        {key: "home-header-navbar-nose-correction-revisionsoperation", pos: "bottom-[4%] left-[8%]", delay: "-4s"},
+    ];
+    return (
+        <div aria-hidden className={"relative aspect-square w-full max-w-[26rem] mx-auto select-none"}>
+            <div className={"absolute inset-0 rounded-full border border-light/10"}/>
+            <div className={"absolute inset-[7%] rounded-full border border-dashed border-light/25 motion-safe:animate-spin-slow"}/>
+            <div className={"absolute inset-[7%] motion-safe:animate-spin-slower"}>
+                <span className={"absolute -top-1.5 left-1/2 size-3 -translate-x-1/2 rounded-full bg-light shadow-[0_0_20px_4px_rgba(242,240,239,0.5)]"}/>
+            </div>
+            <div className={"absolute inset-[19%] rounded-full border border-light/20 bg-[radial-gradient(circle_at_30%_25%,rgba(15,35,192,0.55),rgba(4,8,39,0.2)_70%)] flex flex-col items-center justify-center"}>
+                <span className={"text-7xl xl:text-8xl font-bold tracking-tight leading-none"}>HG</span>
+                <span className={"mt-2 text-xs xl:text-sm uppercase tracking-[0.3em] text-light-sub"}>{lang === "de" ? "Rhinoplastik" : "Rhinoplasty"}</span>
+            </div>
+            {chips.map(chip => (
+                <span key={chip.key} style={{animationDelay: chip.delay}}
+                      className={`absolute ${chip.pos} motion-safe:animate-float rounded-full border border-light/20 bg-primary/80 backdrop-blur px-4 py-1.5 text-sm xl:text-base whitespace-nowrap shadow-lg`}>
+                    {getTranslation(lang, chip.key)}
+                </span>
+            ))}
+        </div>
+    )
+}
 
 export default function CurriculumVitae({lang}: { lang: string }) {
+    const trainingEntries: TimelineEntry[] = TRAINING.map(t => ({
+        year: t.year,
+        items: t.bullets.map(b => getTranslation(lang, `curriculum-vitae-section-3-bullet-${b}`)),
+    }));
+    const careerEntries: TimelineEntry[] = CAREER.map(c => ({
+        year: c.year,
+        items: [getTranslation(lang, `dr-graefe-milestone-${c.key}`)],
+    }));
+    const courseCount = TRAINING.reduce((sum, t) => sum + t.bullets.length, 0);
+
     return (
-        <main
-            className={"grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center"}>
-            <div className={"col-span-12 flex flex-col space-y-12 items-center py-default"}>
-                <div className={"space-y-2 lg:w-[90%] lg:space-y-6"}>
-                    <h1 className={"text-4xl lg:text-5xl font-bold"}>{getTranslation(lang, "home-header-navbar-curriculum-vitae")}</h1>
-                </div>
-                <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
-                    <h3 className="text-3xl lg:text-4xl font-bold">
-                        {getTranslation(lang, "curriculum-vitae-section-1-title")}
-                    </h3>
-                    <div>
-                        {/*<Image*/}
-                        {/*    className={"float-right ml-4 mb-2 md:ml-6 lg:ml-10 w-[150px] md:w-52 lg:w-80 h-auto rounded"}*/}
-                        {/*    src="/assets/logo-small.png"*/}
-                        {/*    alt="img"*/}
-                        {/*    width={150}*/}
-                        {/*    height={124}*/}
-                        {/*/>*/}
-                        <p className="lg:columns-2 lg:gap-12">
-                            {getTranslation(lang, "curriculum-vitae-section-1-content")}
-                        </p>
+        <main className={"flex flex-col overflow-x-clip"}>
+            {/* ---------- Hero ---------- */}
+            <section className={"relative overflow-hidden bg-primary text-light"}>
+                <div aria-hidden
+                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_75%_35%,rgba(15,35,192,0.45),transparent_55%),radial-gradient(ellipse_at_10%_100%,rgba(15,35,192,0.25),transparent_50%)]"}/>
+                <div className={`${GRID} relative`}>
+                    <div className={"col-span-12 grid lg:grid-cols-12 gap-10 items-center pt-12 pb-12 md:pt-16 lg:pt-20 lg:pb-16 px-2"}>
+                        <div className={"lg:col-span-7 space-y-6"}>
+                            <Reveal immediate><Kicker dark>{getTranslation(lang, "dr-graefe-hero-eyebrow")}</Kicker></Reveal>
+                            <Reveal immediate delay={100}>
+                                <h1 className={"text-5xl md:text-6xl xl:text-7xl font-bold leading-[1.05]"}>
+                                    Dr. med.<br/>Hendrik Graefe
+                                </h1>
+                            </Reveal>
+                            <Reveal immediate delay={200}>
+                                <p className={"!text-left text-light-sub !text-base lg:!text-lg"}>
+                                    {getTranslation(lang, "dr-graefe-hero-role")}
+                                </p>
+                            </Reveal>
+                            <Reveal immediate delay={300}>
+                                <blockquote className={"border-l-2 border-light/40 pl-4 text-xl lg:text-2xl italic max-w-xl"}>
+                                    {getTranslation(lang, "dr-graefe-hero-quote")}
+                                </blockquote>
+                            </Reveal>
+                            <Reveal immediate delay={400} className={"flex flex-wrap gap-3 pt-2"}>
+                                <Link href={`/${lang}/kontakt`}
+                                      className={"group inline-flex items-center gap-3 rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#CECDCD] transition-colors"}>
+                                    {getTranslation(lang, "dr-graefe-cta-contact")}
+                                    <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
+                                </Link>
+                                <a href={"#fortbildungen"}
+                                   className={"inline-flex items-center rounded-full border border-light/40 px-6 py-2.5 hover:bg-light/10 transition-colors"}>
+                                    {getTranslation(lang, "dr-graefe-cta-training")}
+                                </a>
+                            </Reveal>
+                        </div>
+                        <Reveal immediate delay={200} className={"hidden md:block lg:col-span-5 px-8 lg:px-0"}>
+                            <Monogram lang={lang}/>
+                        </Reveal>
+                    </div>
+                    <div className={"col-span-12 pb-12 lg:pb-16 px-2"}>
+                        <Reveal immediate delay={300}><Stats lang={lang} courses={courseCount}/></Reveal>
                     </div>
                 </div>
-                <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
-                    <h3 className="text-3xl lg:text-4xl font-bold">
-                        {getTranslation(lang, "curriculum-vitae-section-2-title")}
-                    </h3>
-                    <div>
-                        {/*<Image*/}
-                        {/*    className={"float-right ml-4 mb-2 md:ml-6 lg:ml-10 w-[150px] md:w-52 lg:w-80 h-auto rounded"}*/}
-                        {/*    src="/assets/logo-small.png"*/}
-                        {/*    alt="img"*/}
-                        {/*    width={150}*/}
-                        {/*    height={124}*/}
-                        {/*/>*/}
-                        <p className="lg:columns-2 lg:gap-12">
-                            {getTranslation(lang, "curriculum-vitae-section-2-content")}
-                        </p>
+            </section>
+
+            {/* ---------- Über & Werdegang ---------- */}
+            <section className={`${GRID} py-default lg:py-24`}>
+                <div className={"col-span-12 grid lg:grid-cols-12 gap-10 lg:gap-12 px-2"}>
+                    <div className={"lg:col-span-5 space-y-4 lg:sticky lg:top-28 self-start"}>
+                        <Reveal><Kicker>{getTranslation(lang, "dr-graefe-career-kicker")}</Kicker></Reveal>
+                        <Reveal delay={100}>
+                            <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "curriculum-vitae-section-1-title")}</h2>
+                        </Reveal>
+                        <Reveal delay={200}><p>{getTranslation(lang, "curriculum-vitae-section-1-content")}</p></Reveal>
+                    </div>
+                    <div className={"lg:col-span-7 lg:pt-10"}>
+                        <Timeline entries={careerEntries}/>
                     </div>
                 </div>
-                <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
-                    <h3 className="text-3xl lg:text-4xl font-bold">
-                        {getTranslation(lang, "curriculum-vitae-section-3-title")}
-                    </h3>
-                    <div>
-                        {/*<Image*/}
-                        {/*    className={"float-right ml-4 mb-2 md:ml-6 lg:ml-10 w-[150px] md:w-52 lg:w-80 h-auto rounded"}*/}
-                        {/*    src="/assets/logo-small.png"*/}
-                        {/*    alt="img"*/}
-                        {/*    width={150}*/}
-                        {/*    height={124}*/}
-                        {/*/>*/}
-                        <p className="">
-                            {getTranslation(lang, "curriculum-vitae-section-3-content")}
-                        </p>
+            </section>
+
+            {/* ---------- Schwerpunkt ---------- */}
+            <section className={`${GRID} bg-light-sub/60 py-default lg:py-24`}>
+                <div className={"col-span-12 space-y-10 px-2"}>
+                    <div className={"space-y-4 max-w-4xl"}>
+                        <Reveal><Kicker>{getTranslation(lang, "dr-graefe-focus-kicker")}</Kicker></Reveal>
+                        <Reveal delay={100}>
+                            <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "curriculum-vitae-section-2-title")}</h2>
+                        </Reveal>
                     </div>
-                    <div className={"flex justify-center"}>
-                        <ol className={"flex flex-col space-y-2"}>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2011</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-1")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2012</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-2")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2016</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-3")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2017</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-4")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2018</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-5")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2019</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-6")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2022</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-7")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2022</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-8")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2024</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-9")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2024</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-10")}
-                            </li>
-                            <li className={""}>
-                                <span
-                                    className={"text-xl lg:text-2xl font-bold"}>2025</span> - {getTranslation(lang, "curriculum-vitae-section-3-bullet-11")}
-                            </li>
-                        </ol>
+                    <Reveal delay={150}>
+                        <p className={"lg:columns-2 lg:gap-12"}>{getTranslation(lang, "curriculum-vitae-section-2-content")}</p>
+                    </Reveal>
+                    <div className={"grid md:grid-cols-3 gap-4 lg:gap-6"}>
+                        {[1, 2, 3].map((n, i) => (
+                            <Reveal key={n} delay={i * 150} className={"h-full"}>
+                                <article className={"group relative h-full overflow-hidden rounded-2xl bg-primary text-light p-6 lg:p-8 motion-safe:transition-transform motion-safe:duration-500 hover:-translate-y-1.5 hover:shadow-2xl"}>
+                                    <div aria-hidden
+                                         className={"absolute -right-10 -top-10 size-40 rounded-full bg-[#0F23C0]/40 blur-2xl motion-safe:transition-transform motion-safe:duration-700 group-hover:scale-150"}/>
+                                    <span className={"relative block text-5xl lg:text-6xl font-bold text-light/20"}>0{n}</span>
+                                    <h3 className={"relative mt-4 text-2xl lg:text-3xl font-bold"}>{getTranslation(lang, `dr-graefe-focus-${n}-title`)}</h3>
+                                    <p className={"relative mt-2 text-light-sub !text-left"}>{getTranslation(lang, `dr-graefe-focus-${n}-text`)}</p>
+                                </article>
+                            </Reveal>
+                        ))}
                     </div>
                 </div>
-            </div>
+            </section>
+
+            {/* ---------- Fortbildungen ---------- */}
+            <section id={"fortbildungen"} className={"relative overflow-hidden bg-primary text-light scroll-mt-14 lg:scroll-mt-20"}>
+                <div aria-hidden
+                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_15%_20%,rgba(15,35,192,0.35),transparent_50%),radial-gradient(ellipse_at_90%_90%,rgba(15,35,192,0.3),transparent_50%)]"}/>
+                <div className={`${GRID} relative py-default lg:py-24`}>
+                    <div className={"col-span-12 space-y-12 px-2"}>
+                        <div className={"space-y-4 max-w-3xl md:mx-auto md:text-center"}>
+                            <Reveal className={"md:flex md:justify-center"}><Kicker dark>{getTranslation(lang, "dr-graefe-training-kicker")}</Kicker></Reveal>
+                            <Reveal delay={100}>
+                                <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "curriculum-vitae-section-3-title")}</h2>
+                            </Reveal>
+                            <Reveal delay={200}>
+                                <p className={"text-light-sub md:!text-center"}>{getTranslation(lang, "curriculum-vitae-section-3-content")}</p>
+                            </Reveal>
+                        </div>
+                        <Timeline entries={trainingEntries} tone={"dark"}/>
+                    </div>
+                </div>
+            </section>
+
+            {/* ---------- CTA ---------- */}
+            <section className={`${GRID} py-default lg:py-24`}>
+                <Reveal className={"col-span-12 px-2"}>
+                    <div className={"relative overflow-hidden rounded-3xl border border-primary/10 bg-light-sub/60 px-6 py-10 lg:px-16 lg:py-14 flex flex-col lg:flex-row lg:items-center lg:justify-between gap-6"}>
+                        <div className={"space-y-2 max-w-2xl"}>
+                            <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "dr-graefe-cta-title")}</h2>
+                            <p className={"!text-left"}>{getTranslation(lang, "dr-graefe-cta-text")}</p>
+                        </div>
+                        <Link href={`/${lang}/kontakt`}
+                              className={"group shrink-0 inline-flex items-center gap-3 self-start lg:self-auto rounded-full bg-primary text-light px-7 py-3 font-bold hover:bg-primary/90 transition-colors"}>
+                            {getTranslation(lang, "dr-graefe-cta-contact")}
+                            <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
+                        </Link>
+                    </div>
+                </Reveal>
+            </section>
         </main>
     )
 }
