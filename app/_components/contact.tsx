@@ -30,7 +30,7 @@ export default function Contact({lang}: { lang: string }) {
             {/* ---------- Kopfbereich ---------- */}
             <section className={"relative overflow-hidden bg-primary text-light"}>
                 <div aria-hidden
-                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,rgba(15,35,192,0.45),transparent_55%)]"}/>
+                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_80%_20%,rgba(0,194,224,0.45),transparent_55%)]"}/>
                 <div className={`${GRID} relative`}>
                     <div className={"col-span-12 px-2 py-10 lg:py-14 space-y-4 max-w-3xl"}>
                         <Reveal immediate><Kicker dark>Dr. med. Hendrik Graefe</Kicker></Reveal>
@@ -84,7 +84,7 @@ export default function Contact({lang}: { lang: string }) {
                 <Reveal className={"col-span-12 px-2 mt-4 lg:mt-6"}>
                     <div className={"relative overflow-hidden rounded-2xl bg-primary text-light p-6 lg:p-8 grid lg:grid-cols-2 gap-6 items-center"}>
                         <div aria-hidden
-                             className={"absolute -left-16 -bottom-20 size-64 rounded-full bg-[#0F23C0]/40 blur-3xl"}/>
+                             className={"absolute -left-16 -bottom-20 size-64 rounded-full bg-[#00C2E0]/40 blur-3xl"}/>
                         <div className={"relative space-y-2"}>
                             <div className={"flex items-center gap-3"}>
                                 <span className={"grid size-10 place-items-center rounded-full bg-light text-primary"}>

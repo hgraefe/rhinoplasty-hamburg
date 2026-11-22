@@ -10,6 +10,347 @@ h1, h2, h3, h4, h5, h6, p, li, a {
     font-family: var(--font-nunito), sans-serif;
 }
 
+/* =====================================================================
+   Unterwasser-Thema
+   ===================================================================== */
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: var(--font-fun), var(--font-nunito), sans-serif;
+    letter-spacing: 0.01em;
+}
+
+h1 {
+    text-shadow: 3px 3px 0 rgba(255, 216, 74, 0.55);
+}
+
+/* Sandboden mit feinen Körnern */
+body {
+    background-image: radial-gradient(rgba(214, 170, 70, 0.22) 1px, transparent 1.5px),
+    radial-gradient(rgba(214, 170, 70, 0.14) 1px, transparent 1.5px);
+    background-size: 22px 22px, 31px 31px;
+    background-position: 0 0, 11px 15px;
+}
+
+/* Blumenwolken auf allen großen blauen Flächen */
+header.bg-primary, footer, section.bg-primary {
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='180' height='180'%3E%3Cg opacity='0.22'%3E%3Cg transform='translate(40 40)' fill='%237FE3FF'%3E%3Ccircle cx='0' cy='-11' r='9'/%3E%3Ccircle cx='10.5' cy='-3.4' r='9'/%3E%3Ccircle cx='6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-10.5' cy='-3.4' r='9'/%3E%3Ccircle r='6' fill='%23FFFFFF'/%3E%3C/g%3E%3Cg transform='translate(130 122) scale(1.3)' fill='%23FF9AD5'%3E%3Ccircle cx='0' cy='-11' r='9'/%3E%3Ccircle cx='10.5' cy='-3.4' r='9'/%3E%3Ccircle cx='6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-10.5' cy='-3.4' r='9'/%3E%3Ccircle r='6' fill='%23FFE79A'/%3E%3C/g%3E%3Cg transform='translate(145 35) scale(0.7)' fill='%23C9F27A'%3E%3Ccircle cx='0' cy='-11' r='9'/%3E%3Ccircle cx='10.5' cy='-3.4' r='9'/%3E%3Ccircle cx='6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-10.5' cy='-3.4' r='9'/%3E%3Ccircle r='6' fill='%23FFFFFF'/%3E%3C/g%3E%3Cg transform='translate(50 140) scale(0.85)' fill='%23FFD84A'%3E%3Ccircle cx='0' cy='-11' r='9'/%3E%3Ccircle cx='10.5' cy='-3.4' r='9'/%3E%3Ccircle cx='6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-6.5' cy='8.9' r='9'/%3E%3Ccircle cx='-10.5' cy='-3.4' r='9'/%3E%3Ccircle r='6' fill='%23FF9AD5'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+    background-size: 180px 180px;
+}
+
+/* Blasen */
+.ocean-bubble {
+    position: absolute;
+    bottom: -40px;
+    border-radius: 9999px;
+    border: 2px solid rgba(255, 255, 255, 0.75);
+    background: radial-gradient(circle at 30% 30%, rgba(255, 255, 255, 0.9) 0 18%, rgba(127, 227, 255, 0.25) 40%, rgba(127, 227, 255, 0.08) 70%);
+    box-shadow: 0 0 6px rgba(127, 227, 255, 0.5);
+    animation: bubble-rise var(--dur) linear var(--delay) infinite;
+}
+
+@keyframes bubble-rise {
+    0% { transform: translate(0, 0); opacity: 0; }
+    10% { opacity: 1; }
+    25% { transform: translate(var(--sway), -28vh); }
+    50% { transform: translate(calc(var(--sway) * -1), -58vh); }
+    75% { transform: translate(var(--sway), -88vh); }
+    100% { transform: translate(0, -115vh); opacity: 0.2; }
+}
+
+/* Fliegende Elektroquallen */
+.jelly-flight {
+    position: absolute;
+    left: 0;
+    top: 0;
+    animation: jelly-fly var(--dur) ease-in-out var(--delay) infinite alternate;
+    will-change: transform;
+}
+
+@keyframes jelly-fly {
+    0% { transform: translate(var(--x0), var(--y0)) rotate(var(--r0)); }
+    50% { transform: translate(var(--xm), var(--ym)) rotate(0deg); }
+    100% { transform: translate(var(--x1), var(--y1)) rotate(var(--r1)); }
+}
+
+.jelly-bob {
+    pointer-events: auto;
+    cursor: pointer;
+    opacity: 0.92;
+    filter: drop-shadow(0 0 10px rgba(255, 126, 219, 0.75)) drop-shadow(0 0 22px rgba(255, 243, 92, 0.35));
+    animation: jelly-bob var(--pulse) ease-in-out infinite;
+    transition: filter 0.2s, opacity 0.6s, scale 0.6s;
+}
+
+.jelly-bob:hover {
+    filter: drop-shadow(0 0 14px rgba(255, 243, 92, 0.95)) drop-shadow(0 0 30px rgba(255, 126, 219, 0.9));
+}
+
+@keyframes jelly-bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+}
+
+.jelly-bell {
+    transform-box: fill-box;
+    transform-origin: 50% 100%;
+    animation: jelly-pulse var(--pulse) ease-in-out infinite;
+}
+
+@keyframes jelly-pulse {
+    0%, 100% { transform: scale(1, 1); }
+    50% { transform: scale(1.07, 0.86); }
+}
+
+.jelly-tentacles {
+    transform-box: fill-box;
+    transform-origin: 50% 0%;
+    animation: jelly-wiggle calc(var(--pulse) * 1.3) ease-in-out infinite;
+}
+
+@keyframes jelly-wiggle {
+    0%, 100% { transform: skewX(-7deg); }
+    50% { transform: skewX(7deg); }
+}
+
+.jelly-zap {
+    opacity: 0;
+    filter: drop-shadow(0 0 4px #FFF35C);
+}
+
+/* Zufällige Zuckung (per JavaScript gesteuert, zeitgleich mit dem Brzz) */
+.jelly-zapping {
+    filter: brightness(1.35) drop-shadow(0 0 12px rgba(255, 243, 92, 0.9)) drop-shadow(0 0 26px rgba(255, 126, 219, 0.8));
+}
+
+.jelly-zapping .jelly-zap {
+    animation: jelly-zap-burst 0.09s steps(1, end) infinite;
+}
+
+/* Stromschlag beim Anklicken */
+.jelly-shocked {
+    animation: jelly-shock 0.9s ease-out;
+    filter: brightness(2.2) drop-shadow(0 0 18px #FFF35C) drop-shadow(0 0 40px #FFF35C);
+}
+
+.jelly-shocked .jelly-zap {
+    animation: jelly-zap-burst 0.12s steps(1, end) infinite;
+}
+
+@keyframes jelly-zap-burst {
+    0% { opacity: 1; }
+    50% { opacity: 0.2; }
+}
+
+@keyframes jelly-shock {
+    0%, 100% { transform: translate(0, 0) scale(1); }
+    10% { transform: translate(-6px, 2px) scale(1.25); }
+    20% { transform: translate(6px, -2px) scale(1.2); }
+    30% { transform: translate(-5px, -3px) scale(1.25); }
+    40% { transform: translate(5px, 3px) scale(1.15); }
+    60% { transform: translate(-2px, 0) scale(1.08); }
+}
+
+/* Langes Drücken: Qualle lädt sich auf */
+.jelly-bob {
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+    -webkit-touch-callout: none;
+}
+
+.jelly-charging {
+    animation: jelly-charge var(--charge) ease-in forwards, jelly-tremble 0.06s linear infinite;
+    filter: brightness(1.6) drop-shadow(0 0 16px #FFF35C) drop-shadow(0 0 34px rgba(255, 126, 219, 1));
+}
+
+.jelly-charging .jelly-zap {
+    animation: jelly-zap-burst 0.07s steps(1, end) infinite;
+}
+
+@keyframes jelly-charge {
+    from { scale: 1; }
+    to { scale: 1.6; }
+}
+
+@keyframes jelly-tremble {
+    0% { translate: -2px 1px; }
+    25% { translate: 2px -1px; }
+    50% { translate: -1px -2px; }
+    75% { translate: 1px 2px; }
+    100% { translate: 0 0; }
+}
+
+/* explodiert: verschwinden, später sanft wieder auftauchen */
+.jelly-gone {
+    opacity: 0 !important;
+    pointer-events: none;
+    scale: 0.2;
+    transition: opacity 0.6s, scale 0.6s;
+}
+
+.jelly-burst {
+    position: absolute;
+    translate: -50% -50%;
+    pointer-events: none;
+}
+
+.jelly-burst::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: 9999px;
+    background: radial-gradient(circle, #FFFFFF 0 12%, #FFF35C 22%, var(--c1) 45%, transparent 70%);
+    animation: burst-flash 0.5s ease-out forwards;
+}
+
+@keyframes burst-flash {
+    0% { transform: scale(0.2); opacity: 1; }
+    100% { transform: scale(1.4); opacity: 0; }
+}
+
+.jelly-burst-drop {
+    position: absolute;
+    left: 50%;
+    top: 50%;
+    width: 14px;
+    height: 14px;
+    margin: -7px 0 0 -7px;
+    border-radius: 9999px;
+    background: radial-gradient(circle at 35% 30%, #FFFFFF 0 15%, var(--c1) 40%, var(--c2) 100%);
+    box-shadow: 0 0 8px var(--c1);
+    animation: burst-drop 0.8s cubic-bezier(0.2, 0.7, 0.3, 1) forwards;
+}
+
+@keyframes burst-drop {
+    0% { transform: rotate(var(--a)) translateX(0) scale(1.2); opacity: 1; }
+    100% { transform: rotate(var(--a)) translateX(var(--d)) translateY(30px) scale(0.4); opacity: 0; }
+}
+
+/* Glibber-Kleckse auf dem Gesicht */
+.goo-flyer {
+    position: fixed;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    z-index: 45;
+    border-radius: 50% 50% 45% 55%;
+    background: radial-gradient(circle at 35% 30%, #FFFFFF 0 12%, var(--c1) 40%, var(--c2) 100%);
+    box-shadow: 0 0 10px var(--c1);
+}
+
+.goo-splat {
+    position: absolute;
+    pointer-events: none;
+    translate: -50% -50%;
+    animation: goo-land 0.25s cubic-bezier(0.3, 1.6, 0.5, 1) both, goo-fade 1.6s ease-in forwards;
+    animation-delay: 0s, var(--life);
+    filter: drop-shadow(0 2px 2px rgba(80, 0, 60, 0.35));
+}
+
+.goo-splat .goo-drip {
+    transform-origin: top center;
+    animation: goo-drip var(--drip) ease-in forwards;
+}
+
+@keyframes goo-land {
+    0% { scale: 0.2 0.2; }
+    60% { scale: 1.15 0.85; }
+    100% { scale: 1 1; }
+}
+
+@keyframes goo-drip {
+    from { transform: scaleY(0.3); }
+    to { transform: scaleY(1); }
+}
+
+@keyframes goo-fade {
+    to { opacity: 0; translate: -50% -40%; }
+}
+
+/* Hai */
+.shark {
+    position: absolute;
+    left: 0;
+    top: 0;
+    pointer-events: none;
+    transform-origin: 50% 25%;
+    will-change: transform;
+    filter: drop-shadow(0 6px 8px rgba(0, 30, 60, 0.35));
+}
+
+.shark-swim {
+    animation: shark-swim 0.5s ease-in-out infinite;
+}
+
+/* leichtes Schlängeln beim Schwimmen */
+@keyframes shark-swim {
+    0%, 100% { transform: rotate(-2deg); }
+    50% { transform: rotate(2deg); }
+}
+
+.shark .shark-tail {
+    transform-box: fill-box;
+    transform-origin: 100% 50%;
+    animation: shark-tail 0.25s ease-in-out infinite alternate;
+}
+
+@keyframes shark-tail {
+    from { transform: scaleY(0.8) skewY(-6deg); }
+    to { transform: scaleY(1) skewY(6deg); }
+}
+
+.shark .shark-jaw {
+    transform-box: view-box;
+    transform-origin: 146px 60px;
+    transition: transform 0.12s ease-out;
+}
+
+.shark .shark-mouth {
+    opacity: 0;
+    transition: opacity 0.1s;
+}
+
+.shark-open .shark-jaw {
+    transform: rotate(24deg);
+}
+
+.shark-open .shark-mouth {
+    opacity: 1;
+}
+
+.shark .shark-zap {
+    opacity: 0;
+}
+
+/* Stromschlag nach dem Biss */
+.shark-shocked {
+    filter: brightness(1.8) drop-shadow(0 0 14px #FFF35C) drop-shadow(0 0 30px rgba(255, 126, 219, 0.9));
+}
+
+.shark-shocked .shark-swim {
+    animation: jelly-shock 0.7s ease-out;
+}
+
+.shark-shocked .shark-zap {
+    animation: jelly-zap-burst 0.08s steps(1, end) infinite;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .jelly-charging { animation: none; }
+    .goo-splat, .goo-splat .goo-drip { animation-duration: 0.01s; }
+    .ocean-bubble { display: none; }
+    .jelly-flight { animation: none; transform: translate(var(--xm), var(--ym)); }
+    .jelly-bob, .jelly-bell, .jelly-tentacles, .jelly-zap, .jelly-shocked { animation: none; }
+}
+
+/* Hero-Porträt: weich auslaufender Umriss und leichtes Gegenlicht,
+   damit die Freistellung natürlich in den Hintergrund übergeht */
+.hero-portrait {
+    -webkit-mask-image: linear-gradient(to bottom, #000 78%, transparent 99%);
+    mask-image: linear-gradient(to bottom, #000 78%, transparent 99%);
+    filter: drop-shadow(0 0 1px rgba(255, 236, 200, 0.35)) drop-shadow(0 0 18px rgba(127, 227, 255, 0.18));
+}
+
 .hyphens-auto {
     hyphens: auto;
 }

@@ -1,7 +1,8 @@
 import "../globals.css";
 import Header from "@/app/_components/header";
 import Footer from "@/app/_components/footer";
-import {afacad, nunito} from "@/app/fonts";
+import {afacad, fredoka, nunito} from "@/app/fonts";
+import OceanLayer from "@/app/_components/ocean/ocean-layer";
 import {layoutMetadata} from "@/app/metadata";
 
 export const metadata = layoutMetadata("de");
@@ -18,12 +19,13 @@ export default function RootLayout(
         children: React.ReactNode;
     }>) {
     return (
-        <html lang={"de"} className={nunito.variable}>
+        <html lang={"de"} className={`${nunito.variable} ${fredoka.variable}`}>
         <body
             className={`${afacad.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}>
         <Header locale={"de"}/>
         {children}
         <Footer lang={"de"}/>
+        <OceanLayer/>
         </body>
         </html>
     );

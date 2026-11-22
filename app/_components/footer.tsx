@@ -10,7 +10,7 @@ export default function Footer({lang}: { lang: string }) {
     return (
         <footer className={"relative overflow-hidden bg-primary text-light"}>
             <div aria-hidden
-                 className={"absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(15,35,192,0.35),transparent_50%),radial-gradient(ellipse_at_100%_100%,rgba(15,35,192,0.25),transparent_45%)]"}/>
+                 className={"absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(0,194,224,0.35),transparent_50%),radial-gradient(ellipse_at_100%_100%,rgba(0,194,224,0.25),transparent_45%)]"}/>
             <div className={"relative grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center"}>
                 {/* Kopfzeile */}
                 <div className={"col-span-12 px-2 pt-10 pb-8 md:pt-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6 border-b border-light/10"}>
@@ -22,7 +22,7 @@ export default function Footer({lang}: { lang: string }) {
                         <p className={"text-light-sub !text-left"}>{getTranslation(lang, "footer-tagline")}</p>
                     </div>
                     <Link href={`/${lang}/kontakt`}
-                          className={"group inline-flex items-center gap-3 self-start md:self-auto rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#CECDCD] transition-colors"}>
+                          className={"group inline-flex items-center gap-3 self-start md:self-auto rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#FFD84A] transition-colors"}>
                         {getTranslation(lang, "dr-graefe-cta-contact")}
                         <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
                     </Link>

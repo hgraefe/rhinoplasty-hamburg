@@ -45,7 +45,7 @@ export default function Header({locale}: { locale: string }) {
                         <div className={"flex flex-col items-center"}>
                             <HeaderLocaleButtons locale={locale}/>
                             <Link href={`/${locale}/kontakt`} hrefLang={locale}
-                                  className={"lg:px-4 lg:py-1 text-primary bg-light rounded-2xl hover:bg-[#CECDCD]"}>
+                                  className={"lg:px-4 lg:py-1 text-primary bg-light rounded-2xl hover:bg-[#FFD84A]"}>
                                 {getTranslation(locale, "home-header-navbar-contact")}
                             </Link>
                         </div>
