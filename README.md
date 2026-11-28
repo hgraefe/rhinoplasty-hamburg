@@ -21,6 +21,19 @@ npm run build
 `next.config.ts` ist auf `output: 'export'` gestellt. Der fertige Export liegt danach in `out/` und kann auf jeden
 statischen Webserver hochgeladen werden.
 
+## Veröffentlichen auf ALL-INKL
+
+Einmalig: `.env.example` nach `.env.local` kopieren und die FTP-Daten aus dem KAS eintragen.
+`.env.local` wird nie committet.
+
+```bash
+npm run deploy:check   # bauen und anzeigen, was hochgeladen würde
+npm run deploy         # bauen und per FTPS hochladen
+```
+
+Das Skript `scripts/deploy.mjs` lädt den Inhalt von `out/` (inklusive `.htaccess`) in `FTP_REMOTE_DIR` hoch.
+Vorhandene Dateien werden überschrieben, alte Dateien auf dem Server werden nicht gelöscht.
+
 ## Struktur
 
 | Pfad | Inhalt |
