@@ -896,12 +896,12 @@
     "en": "Appointments at the ENT outpatient clinic:"
   },
   "medflex-consent-text": {
-    "de": "Für die Online-Terminvereinbarung nutzen wir den Dienst Medflex. Erst wenn Sie auf den Button klicken, wird das Medflex-Widget geladen und dabei werden Daten (u. a. Ihre IP-Adresse) an Medflex übertragen. Mehr dazu in der",
-    "en": "We use the Medflex service for online appointments. The Medflex widget is only loaded once you click the button; data such as your IP address is then transmitted to Medflex. More information in our"
+    "de": "Termine vereinbaren Sie bequem online über Medflex. Das Formular wird erst nach Ihrem Klick geladen – dabei werden Daten wie Ihre IP-Adresse an Medflex übertragen.",
+    "en": "Book your appointment conveniently online via Medflex. The form only loads after you click – data such as your IP address is then sent to Medflex."
   },
   "medflex-consent-button": {
-    "de": "Medflex-Terminvereinbarung laden",
-    "en": "Load Medflex appointment booking"
+    "de": "Online-Termin anfragen",
+    "en": "Request an appointment online"
   },
   "dr-graefe-hero-eyebrow": {
     "de": "Facharzt für Hals-Nasen-Ohren-Heilkunde",
@@ -1022,6 +1022,10 @@
   "footer-memberships": {
     "de": "Mitgliedschaften",
     "en": "Memberships"
+  },
+  "medflex-privacy-link": {
+    "de": "Hinweise zum Datenschutz",
+    "en": "Privacy information"
   },
   "footer-appointment": {
     "de": "Online-Termin",

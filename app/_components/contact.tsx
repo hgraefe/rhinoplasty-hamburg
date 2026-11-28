@@ -1,5 +1,6 @@
 import {ReactNode} from "react";
-import {Mail, MapPin, MessageCircle, Phone} from "lucide-react";
+import {Instagram, Mail, MapPin, MessageCircle, Phone} from "lucide-react";
+import {INSTAGRAM_ACCOUNTS} from "@/app/_components/footer";
 import MedflexWidget from "@/app/_components/medflex";
 import Reveal from "@/app/_components/reveal";
 import Kicker from "@/app/_components/kicker";
@@ -76,6 +77,13 @@ export default function Contact({lang}: { lang: string }) {
                             <a href={"mailto:info@rhinoplasty-hamburg.de"} className={`${linkClass} break-all`}>
                                 info@rhinoplasty-hamburg.de
                             </a>
+                            {INSTAGRAM_ACCOUNTS.map(account => (
+                                <a key={account.handle} href={account.url} target={"_blank"} rel={"noopener noreferrer"}
+                                   className={`${linkClass} mt-1 break-all`}>
+                                    <Instagram aria-hidden className={"size-5 shrink-0"}/>
+                                    @{account.handle}
+                                </a>
+                            ))}
                         </ContactCard>
                     </Reveal>
                 </div>

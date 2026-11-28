@@ -20,7 +20,7 @@ export default function RootLayout(
     return (
         <html lang={"en"} className={`${headingFont.variable} ${bodyFont.variable}`}>
         <body
-            className={`${bodyFont.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}>
+            className={`${bodyFont.className} antialiased min-h-[100vh] flex flex-col text-primary bg-sand`}>
         <Header locale={"en"}/>
         {children}
         <Footer lang={"en"}/>

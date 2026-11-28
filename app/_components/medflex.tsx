@@ -2,6 +2,7 @@
 
 import {useEffect, useRef, useSyncExternalStore} from "react";
 import Link from "next/link";
+import {CalendarDays} from "lucide-react";
 import {getTranslation} from "@/app/util";
 
 const SCRIPT_SRC = "https://arzt.medflex.de/kontakt/widget/v2.js";
@@ -116,17 +117,20 @@ export default function MedflexWidget({type, lang}: { type: "small" | "medium", 
         <div>
             <div ref={containerRef}/>
             {!consent && (
-                <div className={"space-y-2 max-w-md"}>
-                    <p className={"!text-sm !text-left"}>
-                        {getTranslation(lang, "medflex-consent-text")}{" "}
-                        <Link href={`/${lang}/datenschutz`} className={"underline hover:no-underline"}>
-                            {getTranslation(lang, "footer-legal-data-security")}
-                        </Link>
+                <div className={"space-y-4 max-w-sm"}>
+                    <p className={"!text-sm !text-left !leading-relaxed opacity-80"}>
+                        {getTranslation(lang, "medflex-consent-text")}
                     </p>
-                    <button type={"button"} onClick={giveConsent}
-                            className={"btn btn-sm btn-outline-current"}>
-                        {getTranslation(lang, "medflex-consent-button")}
-                    </button>
+                    <div className={"flex flex-wrap items-center gap-x-5 gap-y-3"}>
+                        <button type={"button"} onClick={giveConsent} className={"btn btn-light btn-sm !py-2"}>
+                            <CalendarDays aria-hidden className={"size-4"}/>
+                            {getTranslation(lang, "medflex-consent-button")}
+                        </button>
+                        <Link href={`/${lang}/datenschutz`}
+                              className={"text-xs lg:text-sm opacity-70 underline decoration-current/30 underline-offset-4 hover:opacity-100 transition-opacity"}>
+                            {getTranslation(lang, "medflex-privacy-link")}
+                        </Link>
+                    </div>
                 </div>
             )}
         </div>

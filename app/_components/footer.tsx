@@ -2,8 +2,15 @@ import MedflexWidget from "@/app/_components/medflex";
 import {ArrowSmall, getTranslation} from "@/app/util";
 import Link from "next/link";
 import Image from "next/image";
+import {Instagram} from "lucide-react";
 
-const headingClass = "text-xs lg:text-sm uppercase tracking-[0.25em] font-bold text-light-sub mb-3";
+export const INSTAGRAM_ACCOUNTS = [
+    {handle: "dr.hendrikgraefe", url: "https://www.instagram.com/dr.hendrikgraefe/"},
+    {handle: "asklepiosklinikstgeorg", url: "https://www.instagram.com/asklepiosklinikstgeorg/"},
+];
+
+// Kleine Spaltenüberschriften: moderne Schrift in Gold, damit die Sperrschrift gleichmäßig wirkt
+const headingClass = "text-xs lg:text-sm uppercase tracking-[0.2em] font-semibold text-gold mb-4 [font-family:var(--font-body)]";
 const linkClass = "underline decoration-light/30 underline-offset-4 hover:decoration-light transition-colors";
 
 export default function Footer({lang}: { lang: string }) {
@@ -44,6 +51,18 @@ export default function Footer({lang}: { lang: string }) {
                                 info@rhinoplasty-hamburg.de
                             </a>
                         </p>
+                        <div className={"mt-4 flex flex-col items-start gap-2"}>
+                            {INSTAGRAM_ACCOUNTS.map(account => (
+                                <a key={account.handle} href={account.url} target={"_blank"} rel={"noopener noreferrer"}
+                                   aria-label={`Instagram: @${account.handle}`}
+                                   className={"group inline-flex items-center gap-3 rounded-full border border-gold/40 py-1.5 pl-1.5 pr-4 text-sm lg:text-base break-all hover:border-gold hover:bg-gold/10 motion-safe:transition-[border-color,background-color,transform] motion-safe:duration-300 motion-safe:hover:-translate-y-0.5"}>
+                                    <span className={"grid size-8 shrink-0 place-items-center rounded-full bg-gold text-primary motion-safe:transition-transform motion-safe:duration-300 group-hover:scale-110"}>
+                                        <Instagram aria-hidden className={"size-4"}/>
+                                    </span>
+                                    @{account.handle}
+                                </a>
+                            ))}
+                        </div>
                     </div>
                     <div className={"lg:col-span-4"}>
                         <h2 className={headingClass}>{getTranslation(lang, "footer-appointment")}</h2>

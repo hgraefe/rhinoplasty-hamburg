@@ -27,7 +27,9 @@ export default {
                 'light': '#F1EEE3',
                 "light-sub": "#D8D0BC",
                   'gold': '#D1BC98',
-                  'gold-dark': '#8C7148',
+                  'gold-dark': '#9A7148',
+                  // Champagner/Sand: Grundfarbe der hellen Bereiche
+                  'sand': '#E7DDCD',
                 background: 'hsl(var(--background))',
                 foreground: 'hsl(var(--foreground))',
                 card: {
