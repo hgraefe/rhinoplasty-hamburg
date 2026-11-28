@@ -2,7 +2,7 @@
 
 import {useEffect, useRef, useSyncExternalStore} from "react";
 import Link from "next/link";
-import {CalendarDays} from "lucide-react";
+import {MessageCircle} from "lucide-react";
 import {getTranslation} from "@/app/util";
 
 const SCRIPT_SRC = "https://arzt.medflex.de/kontakt/widget/v2.js";
@@ -96,7 +96,7 @@ function ensureScriptLoaded() {
  * ausdrücklicher Einwilligung geladen. Das Widget wird bei jedem Mounten neu
  * eingefügt, funktioniert also auch nach clientseitiger Navigation.
  */
-export default function MedflexWidget({type, lang}: { type: "small" | "medium", lang: string }) {
+export default function MedflexWidget({type, lang, tone = "dark"}: { type: "small" | "medium", lang: string, tone?: "dark" | "light" }) {
     const containerRef = useRef<HTMLDivElement>(null);
     const consent = useSyncExternalStore(subscribe, readConsent, () => false);
 
@@ -122,8 +122,8 @@ export default function MedflexWidget({type, lang}: { type: "small" | "medium", 
                         {getTranslation(lang, "medflex-consent-text")}
                     </p>
                     <div className={"flex flex-wrap items-center gap-x-5 gap-y-3"}>
-                        <button type={"button"} onClick={giveConsent} className={"btn btn-light btn-sm !py-2"}>
-                            <CalendarDays aria-hidden className={"size-4"}/>
+                        <button type={"button"} onClick={giveConsent} className={`btn btn-sm !py-2 ${tone === "light" ? "btn-dark" : "btn-light"}`}>
+                            <MessageCircle aria-hidden className={"size-4"}/>
                             {getTranslation(lang, "medflex-consent-button")}
                         </button>
                         <Link href={`/${lang}/datenschutz`}

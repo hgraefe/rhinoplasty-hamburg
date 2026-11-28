@@ -8,13 +8,13 @@ import Image from "next/image";
 export default function Header({locale}: { locale: string }) {
     return (
         <header
-            className={"sticky top-0 z-50 text-light bg-primary justify-center w-full items-center grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl h-14 lg:h-20 xl:p-2"}>
+            className={"sticky top-0 z-50 text-primary bg-light/95 backdrop-blur border-b border-primary/10 shadow-[0_1px_12px_-6px_rgba(12,36,29,0.25)] justify-center w-full items-center grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl h-14 lg:h-20 xl:p-2"}>
             <div className={"flex col-span-12 justify-between"}>
                 <div className={"flex items-center"}>
                     <Link href={`/${locale}`} hrefLang={locale} className={"flex items-center space-x-2 xl:space-x-4"} as={`/${locale}`}>
                         <div className="relative aspect-[1200/462] min-w-32 lg:min-w-44 h-full">
                             <Image
-                                src="/assets/logo-graefe.webp"
+                                src="/assets/logo-graefe-dark.webp"
                                 alt="Dr. Graefe – Rhinoplastik Hamburg"
                                 fill
                                 className="object-contain"
@@ -45,7 +45,7 @@ export default function Header({locale}: { locale: string }) {
                         <div className={"flex flex-col items-center"}>
                             <HeaderLocaleButtons locale={locale}/>
                             <Link href={`/${locale}/kontakt`} hrefLang={locale}
-                                  className={"btn btn-light btn-sm"}>
+                                  className={"btn btn-dark btn-sm"}>
                                 {getTranslation(locale, "home-header-navbar-contact")}
                             </Link>
                         </div>

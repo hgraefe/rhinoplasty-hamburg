@@ -90,20 +90,20 @@ export default function Contact({lang}: { lang: string }) {
 
                 {/* ---------- Messenger ---------- */}
                 <Reveal className={"col-span-12 px-2 mt-4 lg:mt-6"}>
-                    <div className={"relative overflow-hidden rounded-2xl bg-primary text-light p-6 lg:p-8 grid lg:grid-cols-2 gap-6 items-center"}>
+                    <div className={"relative overflow-hidden rounded-2xl border border-primary/10 bg-light text-primary p-6 lg:p-8 grid lg:grid-cols-2 gap-6 items-center"}>
                         <div aria-hidden
                              className={"absolute -left-16 -bottom-20 size-64 rounded-full bg-gold/10 blur-3xl"}/>
                         <div className={"relative space-y-2"}>
                             <div className={"flex items-center gap-3"}>
-                                <span className={"grid size-10 place-items-center rounded-full bg-light text-primary"}>
+                                <span className={"grid size-10 place-items-center rounded-full bg-primary text-light"}>
                                     <MessageCircle aria-hidden className={"size-5"}/>
                                 </span>
                                 <h2 className={"text-2xl lg:text-3xl font-bold"}>{getTranslation(lang, "contact-messenger-title")}</h2>
                             </div>
-                            <p className={"text-light-sub !text-left"}>{getTranslation(lang, "contact-messenger-text")}</p>
+                            <p className={"text-primary/75 !text-left"}>{getTranslation(lang, "contact-messenger-text")}</p>
                         </div>
                         <div className={"relative lg:justify-self-end"}>
-                            <MedflexWidget type={"small"} lang={lang}/>
+                            <MedflexWidget type={"small"} lang={lang} tone={"light"}/>
                         </div>
                     </div>
                 </Reveal>

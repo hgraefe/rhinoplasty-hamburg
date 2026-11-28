@@ -17,11 +17,11 @@ export default function Card({lang, card}: { lang: string, card: { title: string
                 {/*    />*/}
                 {/*</div>*/}
                 <div
-                    className={"bg-primary rounded-xl flex justify-between items-center text-light h-12 px-3 md:h-12 md:px-4 xl:h-14 xl:px-5 shadow-sm motion-safe:transition-[transform,box-shadow,background-color] motion-safe:duration-300 group-hover:bg-[#143a2f] motion-safe:group-hover:-translate-y-1 group-hover:shadow-[0_12px_28px_-12px_rgba(12,36,29,0.55)]"}>
+                    className={"bg-light border border-primary/10 rounded-xl flex justify-between items-center text-primary h-12 px-3 md:h-12 md:px-4 xl:h-14 xl:px-5 shadow-sm motion-safe:transition-[transform,box-shadow,background-color] motion-safe:duration-300 group-hover:bg-white motion-safe:group-hover:-translate-y-1 group-hover:shadow-[0_12px_28px_-12px_rgba(12,36,29,0.3)]"}>
                     <p className={"hidden md:block text-base md:text-lg xl:text-2xl"}>{getTranslation(lang, "card-" + card.title)}</p>
                     <p className={"md:hidden text-base md:text-lg xl:text-2xl"}>{getTranslation(lang, "card-" + card.title + "-small")}</p>
                     <ArrowSmall
-                        className={"hidden md:inline text-gold motion-safe:transition-transform motion-safe:duration-300 -translate-x-1 group-hover:translate-x-1"}/>
+                        className={"hidden md:inline text-gold-dark motion-safe:transition-transform motion-safe:duration-300 -translate-x-1 group-hover:translate-x-1"}/>
                 </div>
             </Link>
         </div>

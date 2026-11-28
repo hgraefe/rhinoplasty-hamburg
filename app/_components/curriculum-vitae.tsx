@@ -1,4 +1,5 @@
 import Link from "next/link";
+import Image from "next/image";
 import {ArrowSmall, getTranslation} from "@/app/util";
 import Reveal from "@/app/_components/reveal";
 import Kicker from "@/app/_components/kicker";
@@ -123,6 +124,11 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "curriculum-vitae-section-1-title")}</h2>
                         </Reveal>
                         <Reveal delay={200}><p>{getTranslation(lang, "curriculum-vitae-section-1-content")}</p></Reveal>
+                        <Reveal delay={300}>
+                            {/* Gestaltete Signatur (bewusst nicht die echte Unterschrift) */}
+                            <Image src={"/assets/signature.webp"} alt={""} aria-hidden width={900} height={611}
+                                   className={"w-52 lg:w-60 h-auto mt-4"}/>
+                        </Reveal>
                     </div>
                     <div className={"lg:col-span-7 lg:pt-10"}>
                         <Timeline entries={careerEntries}/>
@@ -145,12 +151,12 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                     <div className={"grid md:grid-cols-3 gap-4 lg:gap-6"}>
                         {[1, 2, 3].map((n, i) => (
                             <Reveal key={n} delay={i * 150} className={"h-full"}>
-                                <article className={"group relative h-full overflow-hidden rounded-2xl bg-primary text-light p-6 lg:p-8 motion-safe:transition-transform motion-safe:duration-500 hover:-translate-y-1.5 hover:shadow-2xl"}>
+                                <article className={"group relative h-full overflow-hidden rounded-2xl border border-primary/10 bg-light text-primary p-6 lg:p-8 motion-safe:transition-transform motion-safe:duration-500 hover:-translate-y-1.5 hover:shadow-xl"}>
                                     <div aria-hidden
                                          className={"absolute -right-10 -top-10 size-40 rounded-full bg-gold/10 blur-2xl motion-safe:transition-transform motion-safe:duration-700 group-hover:scale-150"}/>
-                                    <span className={"relative block text-5xl lg:text-6xl font-bold text-light/20"}>0{n}</span>
+                                    <span className={"relative block text-5xl lg:text-6xl font-bold text-gold-dark/30"}>0{n}</span>
                                     <h3 className={"relative mt-4 text-2xl lg:text-3xl font-bold"}>{getTranslation(lang, `dr-graefe-focus-${n}-title`)}</h3>
-                                    <p className={"relative mt-2 text-light-sub !text-left"}>{getTranslation(lang, `dr-graefe-focus-${n}-text`)}</p>
+                                    <p className={"relative mt-2 text-primary/75 !text-left"}>{getTranslation(lang, `dr-graefe-focus-${n}-text`)}</p>
                                 </article>
                             </Reveal>
                         ))}
@@ -159,21 +165,21 @@ export default function CurriculumVitae({lang}: { lang: string }) {
             </section>
 
             {/* ---------- Fortbildungen ---------- */}
-            <section id={"fortbildungen"} className={"relative overflow-hidden bg-primary text-light scroll-mt-14 lg:scroll-mt-20"}>
+            <section id={"fortbildungen"} className={"relative overflow-hidden bg-light text-primary scroll-mt-14 lg:scroll-mt-20"}>
                 <div aria-hidden
                      className={"absolute inset-0 bg-[radial-gradient(ellipse_at_15%_20%,rgba(209,188,152,0.07),transparent_50%),radial-gradient(ellipse_at_90%_90%,rgba(209,188,152,0.06),transparent_50%)]"}/>
                 <div className={`${GRID} relative py-default lg:py-24`}>
                     <div className={"col-span-12 space-y-12 px-2"}>
                         <div className={"space-y-4 max-w-3xl md:mx-auto md:text-center"}>
-                            <Reveal className={"md:flex md:justify-center"}><Kicker dark>{getTranslation(lang, "dr-graefe-training-kicker")}</Kicker></Reveal>
+                            <Reveal className={"md:flex md:justify-center"}><Kicker>{getTranslation(lang, "dr-graefe-training-kicker")}</Kicker></Reveal>
                             <Reveal delay={100}>
                                 <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "curriculum-vitae-section-3-title")}</h2>
                             </Reveal>
                             <Reveal delay={200}>
-                                <p className={"text-light-sub md:!text-center"}>{getTranslation(lang, "curriculum-vitae-section-3-content")}</p>
+                                <p className={"text-primary/75 md:!text-center"}>{getTranslation(lang, "curriculum-vitae-section-3-content")}</p>
                             </Reveal>
                         </div>
-                        <Timeline entries={trainingEntries} tone={"dark"}/>
+                        <Timeline entries={trainingEntries}/>
                     </div>
                 </div>
             </section>

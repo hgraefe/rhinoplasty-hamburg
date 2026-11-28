@@ -43,13 +43,21 @@
     "de": "Kontakt",
     "en": "Contact"
   },
+  "home-hero-kicker": {
+    "de": "Dr. med. Hendrik Graefe",
+    "en": "Dr. med. Hendrik Graefe"
+  },
   "home-hero-title": {
-    "de": "Rhinoplastik Hamburg",
-    "en": "Rhinoplasty Hamburg"
+    "de": "Rhinoplastik in Hamburg",
+    "en": "Rhinoplasty in Hamburg"
   },
   "home-hero-text": {
-    "de": "Natürlich atmen, natürlich schön\n– moderne Nasenchirurgie, die zu Ihnen passt.",
-    "en": "Breathe naturally, look naturally beautiful – modern nose surgery that suits you."
+    "de": "Natürlich atmen, natürlich schön. Funktionelle und ästhetische Nasenchirurgie – mit {years} Jahren operativer Erfahrung, persönlich und mitten in Hamburg.",
+    "en": "Breathe naturally, look naturally beautiful. Functional and aesthetic nose surgery – with {years} years of surgical experience, personal and right in the heart of Hamburg."
+  },
+  "home-hero-cta-about": {
+    "de": "Über Dr. Graefe",
+    "en": "About Dr. Graefe"
   },
   "blue-banner-title": {
     "de": "Ihr HNO-Arzt mit langjähriger Erfahrung – Spezialist für Nasenoperationen",
@@ -280,8 +288,8 @@
     "en": "Septorhinoplasty - When Breathing and Aesthetics are in Harmony"
   },
   "rhinoplasty-section-1-content": {
-    "de": "Die Rhinoplastik vereint höchste Präzision, umfassende funktionelle Kenntnisse und ein ästhetisches Feingefühl. Eine Nase muss nicht nur gut aussehen, sondern auch optimal funktionieren – beides in Einklang zu bringen, ist eine Herausforderung, der ich mich seit über 20 Jahren mit Leidenschaft widme.\n\nAls HNO-Facharzt mit operativem Schwerpunkt liegt mein besonderes Augenmerk auf der Erhaltung und Wiederherstellung der Nasenfunktion. Denn eine schöne Nase ist wenig wert, wenn sie nicht atmen kann. Deshalb verbinde ich moderne ästhetische Techniken mit fundierter funktioneller Chirurgie – individuell auf Sie und Ihre Wünsche abgestimmt.\n\nIch habe sämtliche gängigen Techniken der Rhinoplastik von Grund auf gelernt und im Laufe der Jahre weiter verfeinert. Ob strukturelle Rhinoplastik, nasenrückenerhaltende Techniken (Preservation Rhinoplasty) oder Hybridverfahren – ich setze stets die Methode ein, die für Ihre Anatomie und Ihr Ziel am geeignetsten ist. Dabei kommen unterschiedlichste Instrumente und Technologien zum Einsatz: klassische Meißel, fein abgestimmte Feilen, Präzisionsbohrer sowie das moderne Ultraschall-Skalpell (Piezo-Technologie) ermöglichen es, besonders schonend und exakt zu arbeiten.",
-    "en": "Rhinoplasty combines the highest precision, comprehensive functional knowledge, and aesthetic sensitivity. A nose must not only look good but also function optimally – balancing both is a challenge that I have passionately embraced for over 20 years.\n\nAs an ENT specialist with a surgical focus, I pay special attention to preserving and restoring nasal function. Because a beautiful nose is of little value if it cannot breathe. Therefore, I combine modern aesthetic techniques with well-founded functional surgery – tailored individually to you and your wishes.\n\nI have learned all common techniques of sSeptorhinoplasty from the ground up and refined them over the years. Whether structural septorhinoplasty, dorsal preservation techniques (Preservation Rhinoplasty), or hybrid procedures – I always use the method that is most suitable for your anatomy and your goals. Various instruments and technologies are employed: classic chisels, finely tuned files, precision drills, and modern ultrasonic scalpels (Piezo Technology) allow for particularly gentle and precise work."
+    "de": "Die Rhinoplastik vereint höchste Präzision, umfassende funktionelle Kenntnisse und ein ästhetisches Feingefühl. Eine Nase muss nicht nur gut aussehen, sondern auch optimal funktionieren – beides in Einklang zu bringen, ist eine Herausforderung, der ich mich seit {years} Jahren mit Leidenschaft widme.\n\nAls HNO-Facharzt mit operativem Schwerpunkt liegt mein besonderes Augenmerk auf der Erhaltung und Wiederherstellung der Nasenfunktion. Denn eine schöne Nase ist wenig wert, wenn sie nicht atmen kann. Deshalb verbinde ich moderne ästhetische Techniken mit fundierter funktioneller Chirurgie – individuell auf Sie und Ihre Wünsche abgestimmt.\n\nIch habe sämtliche gängigen Techniken der Rhinoplastik von Grund auf gelernt und im Laufe der Jahre weiter verfeinert. Ob strukturelle Rhinoplastik, nasenrückenerhaltende Techniken (Preservation Rhinoplasty) oder Hybridverfahren – ich setze stets die Methode ein, die für Ihre Anatomie und Ihr Ziel am geeignetsten ist. Dabei kommen unterschiedlichste Instrumente und Technologien zum Einsatz: klassische Meißel, fein abgestimmte Feilen, Präzisionsbohrer sowie das moderne Ultraschall-Skalpell (Piezo-Technologie) ermöglichen es, besonders schonend und exakt zu arbeiten.",
+    "en": "Rhinoplasty combines the highest precision, comprehensive functional knowledge, and aesthetic sensitivity. A nose must not only look good but also function optimally – balancing both is a challenge that I have passionately embraced for {years} years.\n\nAs an ENT specialist with a surgical focus, I pay special attention to preserving and restoring nasal function. Because a beautiful nose is of little value if it cannot breathe. Therefore, I combine modern aesthetic techniques with well-founded functional surgery – tailored individually to you and your wishes.\n\nI have learned all common techniques of sSeptorhinoplasty from the ground up and refined them over the years. Whether structural septorhinoplasty, dorsal preservation techniques (Preservation Rhinoplasty), or hybrid procedures – I always use the method that is most suitable for your anatomy and your goals. Various instruments and technologies are employed: classic chisels, finely tuned files, precision drills, and modern ultrasonic scalpels (Piezo Technology) allow for particularly gentle and precise work."
   },
   "rhinoplasty-section-2-title": {
     "de": "Häufige Fragen zur Septorhinoplastik",
@@ -884,8 +892,8 @@
     "en": "Directions via Google Maps"
   },
   "contact-messenger-title": {
-    "de": "Terminvereinbarung über Messenger",
-    "en": "Appointment via Messenger"
+    "de": "Kontakt über Messenger",
+    "en": "Contact via Messenger"
   },
   "contact-phone-title": {
     "de": "Oder telefonisch:",
@@ -896,12 +904,12 @@
     "en": "Appointments at the ENT outpatient clinic:"
   },
   "medflex-consent-text": {
-    "de": "Termine vereinbaren Sie bequem online über Medflex. Das Formular wird erst nach Ihrem Klick geladen – dabei werden Daten wie Ihre IP-Adresse an Medflex übertragen.",
-    "en": "Book your appointment conveniently online via Medflex. The form only loads after you click – data such as your IP address is then sent to Medflex."
+    "de": "Schreiben Sie uns bequem online über den Medflex-Messenger. Das Formular wird erst nach Ihrem Klick geladen – dabei werden Daten wie Ihre IP-Adresse an Medflex übertragen.",
+    "en": "Write to us conveniently online via the Medflex messenger. The form only loads after you click – data such as your IP address is then sent to Medflex."
   },
   "medflex-consent-button": {
-    "de": "Online-Termin anfragen",
-    "en": "Request an appointment online"
+    "de": "Nachricht schreiben",
+    "en": "Send a message"
   },
   "dr-graefe-hero-eyebrow": {
     "de": "Facharzt für Hals-Nasen-Ohren-Heilkunde",
@@ -1012,8 +1020,8 @@
     "en": "Write to us – we will get back to you promptly."
   },
   "contact-messenger-text": {
-    "de": "Bequem online: Kontakt und Terminanfrage über den sicheren Praxis-Messenger von Medflex.",
-    "en": "Conveniently online: contact and appointment requests via the secure Medflex practice messenger."
+    "de": "Bequem online: Schreiben Sie uns über den sicheren Praxis-Messenger von Medflex.",
+    "en": "Conveniently online: write to us via the secure Medflex practice messenger."
   },
   "footer-tagline": {
     "de": "Funktionelle und ästhetische Nasenchirurgie in Hamburg.",
@@ -1028,7 +1036,7 @@
     "en": "Privacy information"
   },
   "footer-appointment": {
-    "de": "Online-Termin",
-    "en": "Online appointment"
+    "de": "Online-Kontakt",
+    "en": "Contact online"
   }
 }

@@ -19,14 +19,14 @@ export default function HeaderLocaleButtons({locale}: { locale: string }) {
     return (
         <div className={"flex space-x-2 lg:pb-1"}>
             {locale === 'en' ? (
-                <p className={'underline text-light-sub text-base'}>EN</p>
+                <p aria-current={"true"} className={"font-semibold underline decoration-gold-dark underline-offset-4 text-base"}>EN</p>
             ) : (
                 <Link href={replaceLocale('en')} hrefLang={"en"}
                       className={"nav-link"}>EN</Link>
             )}
-            <p className={"font-bold text-base"}>|</p>
+            <p aria-hidden className={"text-base opacity-40"}>|</p>
             {locale === 'de' ? (
-                <p className={'underline text-light-sub text-base'}>DE</p>
+                <p aria-current={"true"} className={"font-semibold underline decoration-gold-dark underline-offset-4 text-base"}>DE</p>
             ) : (
                 <Link href={replaceLocale('de')} hrefLang={"de"}
                       className={"nav-link"}>DE</Link>

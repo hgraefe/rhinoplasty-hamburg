@@ -1,4 +1,5 @@
-import {getTranslation} from "@/app/util";
+import {getText, getTranslation} from "@/app/util";
+import WithExperienceYears from "@/app/_components/experience-years";
 
 export default function Rhinoplasty({lang}: { lang: string }) {
     return (
@@ -13,7 +14,7 @@ export default function Rhinoplasty({lang}: { lang: string }) {
                     </h3>
                     <div>
                         <p className="lg:columns-2 lg:gap-12">
-                            {getTranslation(lang, "rhinoplasty-section-1-content")}
+                            <WithExperienceYears text={getText(lang, "rhinoplasty-section-1-content")}/>
                         </p>
                     </div>
                 </div>

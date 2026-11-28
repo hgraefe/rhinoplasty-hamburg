@@ -19,6 +19,11 @@ function lookup(locale: string, location: string): string {
     return value;
 }
 
+/** Übersetzung als reiner Text (ohne Zeilenumbruch-Elemente). */
+export function getText(locale: string, location: string): string {
+    return lookup(locale, location);
+}
+
 export function getTranslation(locale: string, location: string) {
     const text = lookup(locale, location).split('\n');
     return (

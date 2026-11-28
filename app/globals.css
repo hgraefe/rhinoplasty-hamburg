@@ -62,7 +62,7 @@ p, li, a {
     }
     .nav-link::after {
         content: "";
-        @apply absolute left-0 -bottom-1 h-px w-full bg-gold;
+        @apply absolute left-0 -bottom-1 h-px w-full bg-gold-dark;
         transform: scaleX(0);
         transform-origin: right;
         transition: transform 350ms cubic-bezier(.2, .7, .3, 1);
