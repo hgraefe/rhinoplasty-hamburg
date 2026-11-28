@@ -64,8 +64,8 @@
     "en": "Years of operative Experience"
   },
   "blue-banner-successful-operations-title": {
-    "de": "Erfolgreiche Nasenoperationen",
-    "en": "Successful Nose Surgeries"
+    "de": "Durchgeführte Nasenoperationen",
+    "en": "Nose Surgeries Performed"
   },
   "blue-banner-successful-operations-value": {
     "de": "3100",
@@ -218,6 +218,10 @@
   "curriculum-vitae-section-3-bullet-11": {
     "de": "European Rhinoplasty Course, Brüssel",
     "en": "European Rhinoplasty Course, Brussels"
+  },
+  "curriculum-vitae-section-3-bullet-12": {
+    "de": "Rhinoplastik-Kongress, Istanbul",
+    "en": "Rhinoplasty Congress, Istanbul"
   },
   "septumplasty-section-1-title": {
     "de": "Septumplastik - Für freie Nasenatmung und mehr Lebensqualität",
@@ -898,5 +902,129 @@
   "medflex-consent-button": {
     "de": "Medflex-Terminvereinbarung laden",
     "en": "Load Medflex appointment booking"
+  },
+  "dr-graefe-hero-eyebrow": {
+    "de": "Facharzt für Hals-Nasen-Ohren-Heilkunde",
+    "en": "Specialist in Otorhinolaryngology (ENT)"
+  },
+  "dr-graefe-hero-role": {
+    "de": "Leitender Oberarzt · Asklepios Klinik St. Georg, Hamburg",
+    "en": "Senior Consultant · Asklepios Klinik St. Georg, Hamburg"
+  },
+  "dr-graefe-hero-quote": {
+    "de": "„Jede Nase soll nicht nur ästhetisch überzeugen, sondern auch dauerhaft gut atmen.“",
+    "en": "“Every nose should not only look convincing, but also breathe well for a lifetime.”"
+  },
+  "dr-graefe-cta-contact": {
+    "de": "Beratung vereinbaren",
+    "en": "Book a consultation"
+  },
+  "dr-graefe-cta-training": {
+    "de": "Fortbildungen ansehen",
+    "en": "View training"
+  },
+  "dr-graefe-stat-focus": {
+    "de": "Jahre Schwerpunkt Nasenchirurgie",
+    "en": "Years focused on nasal surgery"
+  },
+  "dr-graefe-stat-courses": {
+    "de": "Ausgewählte Fortbildungen",
+    "en": "Selected training courses"
+  },
+  "dr-graefe-career-kicker": {
+    "de": "Werdegang",
+    "en": "Career"
+  },
+  "dr-graefe-milestone-1975": {
+    "de": "Geboren und aufgewachsen in Hamburg",
+    "en": "Born and raised in Hamburg"
+  },
+  "dr-graefe-milestone-1996": {
+    "de": "Medizinstudium an der Universität zu Lübeck",
+    "en": "Medical studies at the University of Lübeck"
+  },
+  "dr-graefe-milestone-2007": {
+    "de": "Beginn des Schwerpunkts funktionelle & ästhetische Nasenchirurgie",
+    "en": "Start of his focus on functional & aesthetic nasal surgery"
+  },
+  "dr-graefe-milestone-2008": {
+    "de": "Facharzt für HNO-Heilkunde und Oberarzt an der Universitätsklinik Lübeck",
+    "en": "ENT specialist and consultant at the University Hospital Lübeck"
+  },
+  "dr-graefe-milestone-2012": {
+    "de": "Rückkehr nach Hamburg – HNO-Abteilung der Asklepios Klinik St. Georg",
+    "en": "Return to Hamburg – ENT department of Asklepios Klinik St. Georg"
+  },
+  "dr-graefe-milestone-2023": {
+    "de": "Berufung zum Leitenden Oberarzt",
+    "en": "Appointed Senior Consultant"
+  },
+  "dr-graefe-focus-kicker": {
+    "de": "Schwerpunkt",
+    "en": "Focus"
+  },
+  "dr-graefe-focus-1-title": {
+    "de": "Funktion",
+    "en": "Function"
+  },
+  "dr-graefe-focus-1-text": {
+    "de": "Freie Nasenatmung ist die Grundlage – jede Korrektur soll dauerhaft gut funktionieren.",
+    "en": "Free nasal breathing comes first – every correction should work well in the long term."
+  },
+  "dr-graefe-focus-2-title": {
+    "de": "Ästhetik",
+    "en": "Aesthetics"
+  },
+  "dr-graefe-focus-2-text": {
+    "de": "Moderne Techniken der Rhinoplastik für ein natürliches, harmonisches Ergebnis.",
+    "en": "Modern rhinoplasty techniques for a natural, harmonious result."
+  },
+  "dr-graefe-focus-3-title": {
+    "de": "Rekonstruktion",
+    "en": "Reconstruction"
+  },
+  "dr-graefe-focus-3-text": {
+    "de": "Klassische rekonstruktive Verfahren, etwa bei Revisionen nach Voroperationen.",
+    "en": "Classic reconstructive procedures, for example in revisions after previous surgery."
+  },
+  "dr-graefe-training-kicker": {
+    "de": "Fortbildung",
+    "en": "Training"
+  },
+  "dr-graefe-cta-title": {
+    "de": "Lernen Sie Dr. Graefe persönlich kennen",
+    "en": "Meet Dr. Graefe in person"
+  },
+  "dr-graefe-cta-text": {
+    "de": "In einem ausführlichen Beratungsgespräch klären wir gemeinsam, welche Behandlung zu Ihnen passt.",
+    "en": "In a detailed consultation we will work out together which treatment is right for you."
+  },
+  "contact-hero-text": {
+    "de": "Sie haben Fragen zu einer Nasenkorrektur oder möchten einen Beratungstermin vereinbaren? Wir freuen uns auf Ihre Nachricht.",
+    "en": "Do you have questions about nose correction or would you like to book a consultation? We look forward to hearing from you."
+  },
+  "contact-phone-card-title": {
+    "de": "Telefon",
+    "en": "Phone"
+  },
+  "contact-mail-text": {
+    "de": "Schreiben Sie uns – wir melden uns zeitnah bei Ihnen.",
+    "en": "Write to us – we will get back to you promptly."
+  },
+  "contact-messenger-text": {
+    "de": "Bequem online: Kontakt und Terminanfrage über den sicheren Praxis-Messenger von Medflex.",
+    "en": "Conveniently online: contact and appointment requests via the secure Medflex practice messenger."
+  },
+  "footer-tagline": {
+    "de": "Funktionelle und ästhetische Nasenchirurgie in Hamburg.",
+    "en": "Functional and aesthetic nasal surgery in Hamburg."
+  },
+  "footer-memberships": {
+    "de": "Mitgliedschaften",
+    "en": "Memberships"
+  },
+  "footer-appointment": {
+    "de": "Online-Termin",
+    "en": "Online appointment"
   }
 }

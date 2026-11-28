@@ -23,9 +23,11 @@ export default {
                 "xl": "repeat(12, 82px)",
             },
             colors: {
-                'primary': '#040827',
-                'light': '#F2F0EF',
-                "light-sub": "#E3E3E3",
+                'primary': '#0C241D',
+                'light': '#F1EEE3',
+                "light-sub": "#D8D0BC",
+                  'gold': '#D1BC98',
+                  'gold-dark': '#8C7148',
                 background: 'hsl(var(--background))',
                 foreground: 'hsl(var(--foreground))',
                 card: {
@@ -66,6 +68,17 @@ export default {
                     '4': 'hsl(var(--chart-4))',
                     '5': 'hsl(var(--chart-5))'
                 }
+            },
+            keyframes: {
+                float: {
+                    "0%, 100%": {transform: "translateY(0)"},
+                    "50%": {transform: "translateY(-10px)"},
+                },
+            },
+            animation: {
+                float: "float 6s ease-in-out infinite",
+                "spin-slow": "spin 60s linear infinite",
+                "spin-slower": "spin 90s linear infinite reverse",
             },
             borderRadius: {
                 lg: 'var(--radius)',

@@ -12,9 +12,9 @@ export default function Header({locale}: { locale: string }) {
             <div className={"flex col-span-12 justify-between"}>
                 <div className={"flex items-center"}>
                     <Link href={`/${locale}`} hrefLang={locale} className={"flex items-center space-x-2 xl:space-x-4"} as={`/${locale}`}>
-                        <div className="relative aspect-[3376/1213] min-w-32 lg:min-w-44 h-full">
+                        <div className="relative aspect-[1200/462] min-w-32 lg:min-w-44 h-full">
                             <Image
-                                src="/assets/Logo.PNG"
+                                src="/assets/logo-graefe.webp"
                                 alt="Dr. Graefe – Rhinoplastik Hamburg"
                                 fill
                                 className="object-contain"
@@ -29,15 +29,15 @@ export default function Header({locale}: { locale: string }) {
                     </div>
                     <nav className={"hidden lg:flex lg:space-x-6 items-end"}>
                         <div className={"flex lg:space-x-6 lg:pb-1"}>
-                            <Link href={`/${locale}`} hrefLang={locale} className={"hover:font-bold hover:underline"} as={`/${locale}`}>
+                            <Link href={`/${locale}`} hrefLang={locale} className={"nav-link"} as={`/${locale}`}>
                                 {getTranslation(locale, "home-header-navbar-home")}
                             </Link>
                             <NasenkorrekturDropdown locale={locale}/>
-                            <Link href={`/${locale}/dr-graefe`} hrefLang={locale} className={"hover:font-bold hover:underline"}
+                            <Link href={`/${locale}/dr-graefe`} hrefLang={locale} className={"nav-link"}
                                   as={`/${locale}/dr-graefe`}>
                                 {getTranslation(locale, "home-header-navbar-curriculum-vitae")}
                             </Link>
-                            <Link href={`/${locale}/ablauf`} hrefLang={locale} className={"hover:font-bold hover:underline"}
+                            <Link href={`/${locale}/ablauf`} hrefLang={locale} className={"nav-link"}
                                   as={`/${locale}/ablauf`}>
                                 {getTranslation(locale, "home-header-navbar-process")}
                             </Link>
@@ -45,7 +45,7 @@ export default function Header({locale}: { locale: string }) {
                         <div className={"flex flex-col items-center"}>
                             <HeaderLocaleButtons locale={locale}/>
                             <Link href={`/${locale}/kontakt`} hrefLang={locale}
-                                  className={"lg:px-4 lg:py-1 text-primary bg-light rounded-2xl hover:bg-[#CECDCD]"}>
+                                  className={"btn btn-light btn-sm"}>
                                 {getTranslation(locale, "home-header-navbar-contact")}
                             </Link>
                         </div>
