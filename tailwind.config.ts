@@ -23,9 +23,11 @@ export default {
                 "xl": "repeat(12, 82px)",
             },
             colors: {
-                'primary': '#040827',
-                'light': '#F2F0EF',
-                "light-sub": "#E3E3E3",
+                'primary': '#0C241D',
+                'light': '#F1EEE3',
+                "light-sub": "#D8D0BC",
+                  'gold': '#D1BC98',
+                  'gold-dark': '#8C7148',
                 background: 'hsl(var(--background))',
                 foreground: 'hsl(var(--foreground))',
                 card: {

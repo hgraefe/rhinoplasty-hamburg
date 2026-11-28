@@ -40,9 +40,9 @@ function Monogram({lang}: { lang: string }) {
             <div className={"absolute inset-0 rounded-full border border-light/10"}/>
             <div className={"absolute inset-[7%] rounded-full border border-dashed border-light/25 motion-safe:animate-spin-slow"}/>
             <div className={"absolute inset-[7%] motion-safe:animate-spin-slower"}>
-                <span className={"absolute -top-1.5 left-1/2 size-3 -translate-x-1/2 rounded-full bg-light shadow-[0_0_20px_4px_rgba(242,240,239,0.5)]"}/>
+                <span className={"absolute -top-1.5 left-1/2 size-3 -translate-x-1/2 rounded-full bg-light shadow-[0_0_20px_4px_rgba(241,238,227,0.5)]"}/>
             </div>
-            <div className={"absolute inset-[19%] rounded-full border border-light/20 bg-[radial-gradient(circle_at_30%_25%,rgba(15,35,192,0.55),rgba(4,8,39,0.2)_70%)] flex flex-col items-center justify-center"}>
+            <div className={"absolute inset-[19%] rounded-full border border-light/20 bg-[radial-gradient(circle_at_30%_25%,rgba(209,188,152,0.12),rgba(12,36,29,0.2)_70%)] flex flex-col items-center justify-center"}>
                 <span className={"text-7xl xl:text-8xl font-bold tracking-tight leading-none"}>HG</span>
                 <span className={"mt-2 text-xs xl:text-sm uppercase tracking-[0.3em] text-light-sub"}>{lang === "de" ? "Rhinoplastik" : "Rhinoplasty"}</span>
             </div>
@@ -72,7 +72,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
             {/* ---------- Hero ---------- */}
             <section className={"relative overflow-hidden bg-primary text-light"}>
                 <div aria-hidden
-                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_75%_35%,rgba(15,35,192,0.45),transparent_55%),radial-gradient(ellipse_at_10%_100%,rgba(15,35,192,0.25),transparent_50%)]"}/>
+                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_75%_35%,rgba(209,188,152,0.08),transparent_55%),radial-gradient(ellipse_at_10%_100%,rgba(209,188,152,0.05),transparent_50%)]"}/>
                 <div className={`${GRID} relative`}>
                     <div className={"col-span-12 grid lg:grid-cols-12 gap-10 items-center pt-12 pb-12 md:pt-16 lg:pt-20 lg:pb-16 px-2"}>
                         <div className={"lg:col-span-7 space-y-6"}>
@@ -94,7 +94,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             </Reveal>
                             <Reveal immediate delay={400} className={"flex flex-wrap gap-3 pt-2"}>
                                 <Link href={`/${lang}/kontakt`}
-                                      className={"group inline-flex items-center gap-3 rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#CECDCD] transition-colors"}>
+                                      className={"group inline-flex items-center gap-3 rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#E3DCC8] transition-colors"}>
                                     {getTranslation(lang, "dr-graefe-cta-contact")}
                                     <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
                                 </Link>
@@ -147,7 +147,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             <Reveal key={n} delay={i * 150} className={"h-full"}>
                                 <article className={"group relative h-full overflow-hidden rounded-2xl bg-primary text-light p-6 lg:p-8 motion-safe:transition-transform motion-safe:duration-500 hover:-translate-y-1.5 hover:shadow-2xl"}>
                                     <div aria-hidden
-                                         className={"absolute -right-10 -top-10 size-40 rounded-full bg-[#0F23C0]/40 blur-2xl motion-safe:transition-transform motion-safe:duration-700 group-hover:scale-150"}/>
+                                         className={"absolute -right-10 -top-10 size-40 rounded-full bg-gold/10 blur-2xl motion-safe:transition-transform motion-safe:duration-700 group-hover:scale-150"}/>
                                     <span className={"relative block text-5xl lg:text-6xl font-bold text-light/20"}>0{n}</span>
                                     <h3 className={"relative mt-4 text-2xl lg:text-3xl font-bold"}>{getTranslation(lang, `dr-graefe-focus-${n}-title`)}</h3>
                                     <p className={"relative mt-2 text-light-sub !text-left"}>{getTranslation(lang, `dr-graefe-focus-${n}-text`)}</p>
@@ -161,7 +161,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
             {/* ---------- Fortbildungen ---------- */}
             <section id={"fortbildungen"} className={"relative overflow-hidden bg-primary text-light scroll-mt-14 lg:scroll-mt-20"}>
                 <div aria-hidden
-                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_15%_20%,rgba(15,35,192,0.35),transparent_50%),radial-gradient(ellipse_at_90%_90%,rgba(15,35,192,0.3),transparent_50%)]"}/>
+                     className={"absolute inset-0 bg-[radial-gradient(ellipse_at_15%_20%,rgba(209,188,152,0.07),transparent_50%),radial-gradient(ellipse_at_90%_90%,rgba(209,188,152,0.06),transparent_50%)]"}/>
                 <div className={`${GRID} relative py-default lg:py-24`}>
                     <div className={"col-span-12 space-y-12 px-2"}>
                         <div className={"space-y-4 max-w-3xl md:mx-auto md:text-center"}>

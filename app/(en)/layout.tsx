@@ -1,7 +1,7 @@
 import "../globals.css";
 import Header from "@/app/_components/header";
 import Footer from "@/app/_components/footer";
-import {afacad, nunito} from "@/app/fonts";
+import {bodyFont, headingFont} from "@/app/fonts";
 import {layoutMetadata} from "@/app/metadata";
 
 export const metadata = layoutMetadata("en");
@@ -18,9 +18,9 @@ export default function RootLayout(
         children: React.ReactNode;
     }>) {
     return (
-        <html lang={"en"} className={nunito.variable}>
+        <html lang={"en"} className={`${headingFont.variable} ${bodyFont.variable}`}>
         <body
-            className={`${afacad.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}>
+            className={`${bodyFont.className} antialiased min-h-[100vh] flex flex-col text-primary bg-light`}>
         <Header locale={"en"}/>
         {children}
         <Footer lang={"en"}/>

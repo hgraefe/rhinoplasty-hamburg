@@ -10,19 +10,19 @@ export default function Footer({lang}: { lang: string }) {
     return (
         <footer className={"relative overflow-hidden bg-primary text-light"}>
             <div aria-hidden
-                 className={"absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(15,35,192,0.35),transparent_50%),radial-gradient(ellipse_at_100%_100%,rgba(15,35,192,0.25),transparent_45%)]"}/>
+                 className={"absolute inset-0 bg-[radial-gradient(ellipse_at_10%_0%,rgba(209,188,152,0.07),transparent_50%),radial-gradient(ellipse_at_100%_100%,rgba(209,188,152,0.05),transparent_45%)]"}/>
             <div className={"relative grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center"}>
                 {/* Kopfzeile */}
                 <div className={"col-span-12 px-2 pt-10 pb-8 md:pt-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6 border-b border-light/10"}>
                     <div className={"space-y-3"}>
-                        <div className={"relative aspect-[3376/1213] w-40 lg:w-52"}>
-                            <Image src={"/assets/Logo.PNG"} alt={"Dr. Graefe – Rhinoplastik Hamburg"} fill
+                        <div className={"relative aspect-[1200/462] w-40 lg:w-52"}>
+                            <Image src={"/assets/logo-graefe.webp"} alt={"Dr. Graefe – Rhinoplastik Hamburg"} fill
                                    className={"object-contain object-left"}/>
                         </div>
                         <p className={"text-light-sub !text-left"}>{getTranslation(lang, "footer-tagline")}</p>
                     </div>
                     <Link href={`/${lang}/kontakt`}
-                          className={"group inline-flex items-center gap-3 self-start md:self-auto rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#CECDCD] transition-colors"}>
+                          className={"group inline-flex items-center gap-3 self-start md:self-auto rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#E3DCC8] transition-colors"}>
                         {getTranslation(lang, "dr-graefe-cta-contact")}
                         <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
                     </Link>
