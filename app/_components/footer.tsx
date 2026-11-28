@@ -22,7 +22,7 @@ export default function Footer({lang}: { lang: string }) {
                         <p className={"text-light-sub !text-left"}>{getTranslation(lang, "footer-tagline")}</p>
                     </div>
                     <Link href={`/${lang}/kontakt`}
-                          className={"group inline-flex items-center gap-3 self-start md:self-auto rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#E3DCC8] transition-colors"}>
+                          className={"group self-start md:self-auto btn btn-light"}>
                         {getTranslation(lang, "dr-graefe-cta-contact")}
                         <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
                     </Link>

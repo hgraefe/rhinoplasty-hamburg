@@ -1,5 +1,5 @@
 import {getTranslation} from "@/app/util";
-import BlueBannerCounter from "@/app/_components/bue-banner-counter";
+import Stats from "@/app/_components/dr-graefe/stats";
 
 export default function BlueBanner({lang}: { lang: string }) {
     return (
@@ -10,7 +10,7 @@ export default function BlueBanner({lang}: { lang: string }) {
                     <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "blue-banner-title")}</h2>
                     <p className={"text-light-sub lg:columns-2"}>{getTranslation(lang, "blue-banner-text")}</p>
                 </div>
-                <BlueBannerCounter lang={lang}/>
+                <Stats lang={lang} className={"w-full lg:w-[90%]"}/>
             </div>
         </section>
     )

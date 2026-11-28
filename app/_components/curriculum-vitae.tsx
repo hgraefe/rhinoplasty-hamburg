@@ -94,12 +94,12 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             </Reveal>
                             <Reveal immediate delay={400} className={"flex flex-wrap gap-3 pt-2"}>
                                 <Link href={`/${lang}/kontakt`}
-                                      className={"group inline-flex items-center gap-3 rounded-full bg-light text-primary px-6 py-2.5 font-bold hover:bg-[#E3DCC8] transition-colors"}>
+                                      className={"group btn btn-light"}>
                                     {getTranslation(lang, "dr-graefe-cta-contact")}
                                     <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
                                 </Link>
                                 <a href={"#fortbildungen"}
-                                   className={"inline-flex items-center rounded-full border border-light/40 px-6 py-2.5 hover:bg-light/10 transition-colors"}>
+                                   className={"btn btn-outline"}>
                                     {getTranslation(lang, "dr-graefe-cta-training")}
                                 </a>
                             </Reveal>
@@ -187,7 +187,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             <p className={"!text-left"}>{getTranslation(lang, "dr-graefe-cta-text")}</p>
                         </div>
                         <Link href={`/${lang}/kontakt`}
-                              className={"group shrink-0 inline-flex items-center gap-3 self-start lg:self-auto rounded-full bg-primary text-light px-7 py-3 font-bold hover:bg-primary/90 transition-colors"}>
+                              className={"group shrink-0 self-start lg:self-auto btn btn-dark !px-7 !py-3"}>
                             {getTranslation(lang, "dr-graefe-cta-contact")}
                             <ArrowSmall className={"w-6 motion-safe:transition-transform group-hover:translate-x-1"}/>
                         </Link>

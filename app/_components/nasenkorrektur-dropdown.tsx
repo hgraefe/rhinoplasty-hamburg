@@ -21,9 +21,9 @@ export default function NasenkorrekturDropdown({locale}: { locale: string }) {
     return (
         <DropdownMenu modal={false}>
             <DropdownMenuTrigger
-                className={"group hover:font-bold hover:underline flex items-center text-base outline-none focus-visible:ring-2 focus-visible:ring-light rounded-sm"}>
+                className={"group nav-link flex items-center text-base"}>
                 {getTranslation(locale, "home-header-navbar-nose-correction")}
-                <ChevronDown aria-hidden className={"duration-500 ease-in-out group-hover:rotate-[360deg]"}/>
+                <ChevronDown aria-hidden className={"motion-safe:transition-transform duration-300 ease-out group-hover:rotate-180 group-data-[state=open]:rotate-180"}/>
             </DropdownMenuTrigger>
             <DropdownMenuContent>
                 <DropdownMenuItem asChild className={"hover:cursor-pointer"}>

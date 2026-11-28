@@ -18,6 +18,100 @@ p, li, a {
     hyphens: auto;
 }
 
+/* ---------- Buttons ----------
+   .btn + Variante: .btn-light (heller Grund auf Grün), .btn-dark (grün auf hellem Grund),
+   .btn-outline (Rahmen auf Grün), .btn-outline-current (Rahmen in Textfarbe).
+   Leicht anheben, weicher Goldschimmer, kurzer Glanz beim Darüberfahren, Druckeffekt beim Klicken. */
+@layer components {
+    .btn {
+        @apply relative isolate inline-flex items-center justify-center gap-3 overflow-hidden rounded-full
+        px-6 py-2.5 font-semibold tracking-wide outline-none
+        focus-visible:ring-2 focus-visible:ring-gold focus-visible:ring-offset-2 focus-visible:ring-offset-primary;
+        font-family: var(--font-body), sans-serif;
+        transition: transform 300ms cubic-bezier(.2, .7, .3, 1), box-shadow 300ms ease,
+        background-color 300ms ease, border-color 300ms ease, color 300ms ease;
+    }
+    .btn::after {
+        content: "";
+        position: absolute;
+        inset: 0;
+        z-index: -1;
+        background: linear-gradient(110deg, transparent 35%, rgba(255, 255, 255, 0.35) 50%, transparent 65%);
+        transform: translateX(-120%);
+        pointer-events: none;
+    }
+    .btn-sm {
+        @apply px-4 py-1 gap-2 text-sm lg:text-base;
+    }
+    .btn-light {
+        @apply bg-light text-primary hover:bg-white;
+    }
+    .btn-dark {
+        @apply bg-primary text-light hover:bg-[#143a2f];
+    }
+    .btn-outline {
+        @apply border border-gold/50 text-light hover:border-gold hover:bg-gold/10;
+    }
+    .btn-outline-current {
+        @apply border border-current hover:bg-black/5;
+    }
+
+    /* Menülinks: goldene Linie wächst von links, statt fett zu werden (verhindert Springen) */
+    .nav-link {
+        @apply relative outline-none focus-visible:ring-2 focus-visible:ring-gold rounded-sm;
+    }
+    .nav-link::after {
+        content: "";
+        @apply absolute left-0 -bottom-1 h-px w-full bg-gold;
+        transform: scaleX(0);
+        transform-origin: right;
+        transition: transform 350ms cubic-bezier(.2, .7, .3, 1);
+    }
+    .nav-link:hover::after, .nav-link:focus-visible::after, .nav-link[aria-current="page"]::after {
+        transform: scaleX(1);
+        transform-origin: left;
+    }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+    .btn:hover {
+        transform: translateY(-2px);
+        box-shadow: 0 10px 28px -10px rgba(209, 188, 152, 0.55);
+    }
+    .btn-dark:hover {
+        box-shadow: 0 10px 28px -10px rgba(12, 36, 29, 0.6);
+    }
+    .btn:hover::after {
+        transform: translateX(120%);
+        transition: transform 800ms ease;
+    }
+    .btn:active {
+        transform: translateY(0) scale(0.98);
+        transition-duration: 100ms;
+    }
+
+    /* Inhalte blenden beim Scrollen sanft ein (nur Browser mit Scroll-Animationen;
+       andere zeigen alles sofort). Bereiche mit eigener Reveal-Animation sind ausgenommen. */
+    @supports (animation-timeline: view()) {
+        main :is(h2, h3, h4, p, ul, ol, blockquote, img):not([data-reveal] *):not(#hero *) {
+            animation: soft-rise linear both;
+            animation-timeline: view();
+            animation-range: entry 0% entry 55%;
+        }
+    }
+}
+
+@keyframes soft-rise {
+    from {
+        opacity: 0;
+        transform: translateY(18px);
+    }
+    to {
+        opacity: 1;
+        transform: none;
+    }
+}
+
 @layer base {
     p, li {
         @apply text-sm lg:text-base xl:text-lg;

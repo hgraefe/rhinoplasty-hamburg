@@ -82,7 +82,7 @@ export default function MedflexWidget({type, lang}: { type: "small" | "medium", 
                         </Link>
                     </p>
                     <button type={"button"} onClick={giveConsent}
-                            className={"px-4 py-1 rounded-2xl border border-current hover:opacity-80"}>
+                            className={"btn btn-sm btn-outline-current"}>
                         {getTranslation(lang, "medflex-consent-button")}
                     </button>
                 </div>

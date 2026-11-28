@@ -17,7 +17,7 @@ export default function Reveal({children, className, delay = 0, from = "bottom",
 }) {
     if (immediate) {
         return (
-            <div style={{animationDelay: `${delay}ms`}}
+            <div data-reveal style={{animationDelay: `${delay}ms`}}
                  className={cn("motion-safe:animate-in motion-safe:fade-in motion-safe:slide-in-from-bottom-8 motion-safe:duration-700 motion-safe:fill-mode-both", className)}>
                 {children}
             </div>
@@ -55,7 +55,7 @@ function ScrollReveal({children, className, delay, from}: {
     }[from];
 
     return (
-        <div ref={ref} style={{transitionDelay: `${delay}ms`}}
+        <div ref={ref} data-reveal style={{transitionDelay: `${delay}ms`}}
              className={cn(
                  "motion-safe:transition-[opacity,transform] motion-safe:duration-700 motion-safe:ease-out",
                  visible ? "opacity-100 translate-x-0 translate-y-0" : cn("motion-safe:opacity-0", hidden),

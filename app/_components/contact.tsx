@@ -22,7 +22,7 @@ function ContactCard({icon, title, children}: { icon: ReactNode, title: ReactNod
     )
 }
 
-const linkClass = "group/link inline-flex items-center gap-2 font-bold underline decoration-primary/30 underline-offset-4 hover:decoration-primary";
+const linkClass = "group/link inline-flex items-center gap-2 font-bold underline decoration-primary/30 underline-offset-4 hover:decoration-gold-dark transition-colors duration-300";
 
 export default function Contact({lang}: { lang: string }) {
     return (

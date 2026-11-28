@@ -8,7 +8,8 @@ function fullYearsSince(month: number, year: number): number {
     return now.getFullYear() - year - (now.getMonth() + 1 < month ? 1 : 0);
 }
 
-export default function Stats({lang, courses}: { lang: string, courses: number }) {
+/** Kennzahlen mit hochzählender Animation. Ohne "courses" (z. B. auf der Startseite) werden drei Kacheln gezeigt. */
+export default function Stats({lang, courses, className = ""}: { lang: string, courses?: number, className?: string }) {
     const stats = [
         {value: fullYearsSince(8, 2003), suffix: "", label: getTranslation(lang, "blue-banner-operative-experience-title")},
         {
@@ -17,11 +18,11 @@ export default function Stats({lang, courses}: { lang: string, courses: number }
             label: getTranslation(lang, "blue-banner-successful-operations-title")
         },
         {value: fullYearsSince(1, 2007), suffix: "", label: getTranslation(lang, "dr-graefe-stat-focus")},
-        {value: courses, suffix: "", label: getTranslation(lang, "dr-graefe-stat-courses")},
+        ...(courses === undefined ? [] : [{value: courses, suffix: "", label: getTranslation(lang, "dr-graefe-stat-courses")}]),
     ];
 
     return (
-        <dl className={"grid grid-cols-2 lg:grid-cols-4 gap-px bg-light/15 rounded-2xl overflow-hidden"}>
+        <dl className={`grid gap-px bg-light/15 rounded-2xl overflow-hidden ${stats.length === 4 ? "grid-cols-2 lg:grid-cols-4" : "grid-cols-1 sm:grid-cols-3"} ${className}`}>
             {stats.map((stat, i) => (
                 <div key={i} className={"bg-primary px-4 py-6 lg:px-6 lg:py-8 flex flex-col gap-1"}>
                     <dt className={"text-light-sub text-sm lg:text-base leading-snug"}>{stat.label}</dt>
