@@ -40,6 +40,48 @@ function giveConsent() {
     window.dispatchEvent(new Event(CONSENT_EVENT));
 }
 
+function revokeConsent() {
+    consentInMemory = false;
+    try {
+        localStorage.removeItem(CONSENT_KEY);
+    } catch {
+        // ignorieren
+    }
+    window.dispatchEvent(new Event(CONSENT_EVENT));
+}
+
+/**
+ * Zeigt auf der Datenschutzseite, ob der Medflex-Einwilligung zugestimmt wurde,
+ * und erlaubt den Widerruf mit einem Klick (Art. 7 Abs. 3 DSGVO).
+ */
+export function MedflexConsentStatus({lang}: { lang: string }) {
+    const consent = useSyncExternalStore(subscribe, readConsent, () => false);
+    const de = lang === "de";
+    return (
+        <div className={"rounded-2xl border border-primary/15 bg-white/60 p-5 lg:p-6 space-y-3 max-w-2xl"}>
+            <h2 className={"text-xl lg:text-2xl font-bold"}>
+                {de ? "Ihre Einwilligung für Medflex" : "Your consent for Medflex"}
+            </h2>
+            <p className={"!text-left"} aria-live={"polite"}>
+                {consent
+                    ? (de ? "Sie haben dem Laden des Medflex-Widgets zugestimmt. Sie können diese Einwilligung hier jederzeit widerrufen."
+                        : "You have consented to loading the Medflex widget. You can withdraw this consent here at any time.")
+                    : (de ? "Sie haben dem Laden des Medflex-Widgets derzeit nicht zugestimmt. Es werden keine Daten an Medflex übertragen."
+                        : "You have not currently consented to loading the Medflex widget. No data is sent to Medflex.")}
+            </p>
+            {consent && (
+                <button type={"button"} onClick={() => {
+                    revokeConsent();
+                    // Bereits geladenes Medflex-Script vollständig entfernen
+                    window.location.reload();
+                }} className={"btn btn-sm btn-dark"}>
+                    {de ? "Einwilligung widerrufen" : "Withdraw consent"}
+                </button>
+            )}
+        </div>
+    );
+}
+
 function ensureScriptLoaded() {
     if (document.querySelector(`script[src="${SCRIPT_SRC}"]`)) return;
     const script = document.createElement("script");
