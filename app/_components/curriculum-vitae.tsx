@@ -5,6 +5,7 @@ import Reveal from "@/app/_components/reveal";
 import Kicker from "@/app/_components/kicker";
 import Stats from "@/app/_components/dr-graefe/stats";
 import Timeline, {TimelineEntry} from "@/app/_components/dr-graefe/timeline";
+import TrainingGrid from "@/app/_components/dr-graefe/training-grid";
 
 const GRID = "grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center";
 
@@ -30,29 +31,16 @@ const CAREER: { year: string, key: string }[] = [
     {year: "2023", key: "2023"},
 ];
 
-function Monogram({lang}: { lang: string }) {
-    const chips = [
-        {key: "home-header-navbar-nose-correction-septorhinoplasty", pos: "top-[6%] -left-[4%]", delay: "0s"},
-        {key: "home-header-navbar-nose-correction-septumplasty", pos: "top-[44%] -right-[8%]", delay: "-2s"},
-        {key: "home-header-navbar-nose-correction-revisionsoperation", pos: "bottom-[4%] left-[8%]", delay: "-4s"},
-    ];
+/** Porträt mit versetztem Goldrahmen dahinter. */
+function Portrait() {
     return (
-        <div aria-hidden className={"relative aspect-square w-full max-w-[26rem] mx-auto select-none"}>
-            <div className={"absolute inset-0 rounded-full border border-light/10"}/>
-            <div className={"absolute inset-[7%] rounded-full border border-dashed border-light/25 motion-safe:animate-spin-slow"}/>
-            <div className={"absolute inset-[7%] motion-safe:animate-spin-slower"}>
-                <span className={"absolute -top-1.5 left-1/2 size-3 -translate-x-1/2 rounded-full bg-light shadow-[0_0_20px_4px_rgba(241,238,227,0.5)]"}/>
+        <div className={"relative w-full max-w-[24rem] mx-auto"}>
+            <div aria-hidden className={"absolute inset-0 translate-x-4 translate-y-4 rounded-[2rem] border border-gold/50"}/>
+            <div className={"relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-2xl"}>
+                <Image src={"/assets/graefe-portrait.webp"} alt={"Dr. med. Hendrik Graefe"} fill priority
+                       sizes={"(min-width: 1024px) 24rem, 80vw"}
+                       className={"object-cover object-[50%_20%]"}/>
             </div>
-            <div className={"absolute inset-[19%] rounded-full border border-light/20 bg-[radial-gradient(circle_at_30%_25%,rgba(209,188,152,0.12),rgba(12,36,29,0.2)_70%)] flex flex-col items-center justify-center"}>
-                <span className={"text-7xl xl:text-8xl font-bold tracking-tight leading-none"}>HG</span>
-                <span className={"mt-2 text-xs xl:text-sm uppercase tracking-[0.3em] text-light-sub"}>{lang === "de" ? "Rhinoplastik" : "Rhinoplasty"}</span>
-            </div>
-            {chips.map(chip => (
-                <span key={chip.key} style={{animationDelay: chip.delay}}
-                      className={`absolute ${chip.pos} motion-safe:animate-float rounded-full border border-light/20 bg-primary/80 backdrop-blur px-4 py-1.5 text-sm xl:text-base whitespace-nowrap shadow-lg`}>
-                    {getTranslation(lang, chip.key)}
-                </span>
-            ))}
         </div>
     )
 }
@@ -105,8 +93,8 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                                 </a>
                             </Reveal>
                         </div>
-                        <Reveal immediate delay={200} className={"hidden md:block lg:col-span-5 px-8 lg:px-0"}>
-                            <Monogram lang={lang}/>
+                        <Reveal immediate delay={200} className={"lg:col-span-5 px-6 lg:px-0 pb-4"}>
+                            <Portrait/>
                         </Reveal>
                     </div>
                     <div className={"col-span-12 pb-12 lg:pb-16 px-2"}>
@@ -179,7 +167,7 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                                 <p className={"text-primary/75 md:!text-center"}>{getTranslation(lang, "curriculum-vitae-section-3-content")}</p>
                             </Reveal>
                         </div>
-                        <Timeline entries={trainingEntries}/>
+                        <TrainingGrid entries={trainingEntries}/>
                     </div>
                 </div>
             </section>

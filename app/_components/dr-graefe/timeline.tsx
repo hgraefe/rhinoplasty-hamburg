@@ -7,10 +7,10 @@ import {cn} from "@/lib/utils";
 export type TimelineEntry = { year: string, items: ReactNode[] };
 
 /**
- * Vertikale Zeitleiste. Die Linie füllt sich beim Scrollen,
- * Einträge wechseln ab md links/rechts.
+ * Kompakte vertikale Zeitleiste: Linie links, Jahr und Text nebeneinander.
+ * Die Linie füllt sich beim Scrollen.
  */
-export default function Timeline({entries, tone = "light"}: { entries: TimelineEntry[], tone?: "light" | "dark" }) {
+export default function Timeline({entries}: { entries: TimelineEntry[] }) {
     const ref = useRef<HTMLOListElement>(null);
     const [progress, setProgress] = useState(0);
 
@@ -38,40 +38,29 @@ export default function Timeline({entries, tone = "light"}: { entries: TimelineE
         };
     }, []);
 
-    const dark = tone === "dark";
-
     return (
         <ol ref={ref} className={"relative"}>
             {/* Linie */}
-            <div aria-hidden
-                 className={cn("absolute top-0 bottom-0 left-[1.1rem] md:left-1/2 w-0.5 -translate-x-1/2 rounded-full",
-                     dark ? "bg-light/15" : "bg-primary/10")}>
-                <div className={cn("w-full rounded-full origin-top", dark ? "bg-light" : "bg-primary")}
-                     style={{height: `${progress * 100}%`}}/>
+            <div aria-hidden className={"absolute top-1 bottom-1 left-[0.4rem] w-px -translate-x-1/2 bg-primary/15"}>
+                <div className={"w-full origin-top bg-gold-dark"} style={{height: `${progress * 100}%`}}/>
             </div>
 
             {entries.map((entry, i) => {
-                const right = i % 2 === 1;
                 const reached = progress * entries.length > i + 0.3;
                 return (
-                    <li key={entry.year + i} className={"relative pl-12 md:pl-0 pb-10 last:pb-0 md:grid md:grid-cols-2 md:gap-16"}>
+                    <li key={entry.year + i} className={"relative pl-8 pb-6 last:pb-0"}>
                         {/* Punkt */}
                         <span aria-hidden className={cn(
-                            "absolute left-[1.1rem] md:left-1/2 top-1.5 size-4 -translate-x-1/2 rounded-full border-2 transition-colors duration-500",
-                            dark
-                                ? (reached ? "bg-light border-light" : "bg-primary border-light/40")
-                                : (reached ? "bg-primary border-primary" : "bg-light border-primary/30"),
+                            "absolute left-[0.4rem] top-[0.45rem] size-2.5 -translate-x-1/2 rounded-full border transition-colors duration-500",
+                            reached ? "bg-gold-dark border-gold-dark" : "bg-sand border-primary/30",
                         )}/>
-                        <Reveal from={right ? "right" : "left"}
-                                className={cn(right ? "md:col-start-2" : "md:text-right")}>
-                            <p className={cn("!text-3xl lg:!text-4xl font-bold leading-none !text-left",
-                                !right && "md:!text-right",
-                                dark ? "text-light" : "text-primary")}>
+                        <Reveal from={"left"} className={"sm:grid sm:grid-cols-[6.5rem_1fr] sm:gap-4 items-baseline"}>
+                            <p className={"!text-lg lg:!text-xl font-bold !text-left text-gold-dark [font-family:var(--font-heading)] leading-tight"}>
                                 {entry.year}
                             </p>
-                            <ul className={"mt-2 space-y-1"}>
+                            <ul className={"space-y-1"}>
                                 {entry.items.map((item, j) => (
-                                    <li key={j} className={cn(dark ? "text-light-sub" : "text-primary/80")}>{item}</li>
+                                    <li key={j} className={"text-primary/80 !text-sm lg:!text-base"}>{item}</li>
                                 ))}
                             </ul>
                         </Reveal>
