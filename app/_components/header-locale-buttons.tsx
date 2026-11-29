@@ -17,7 +17,7 @@ export default function HeaderLocaleButtons({locale}: { locale: string }) {
     };
 
     return (
-        <div className={"flex space-x-2 lg:pb-1"}>
+        <div className={"flex items-center space-x-2"}>
             {locale === 'en' ? (
                 <p aria-current={"true"} className={"font-semibold underline decoration-gold-dark underline-offset-4 text-base"}>EN</p>
             ) : (

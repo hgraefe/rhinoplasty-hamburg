@@ -22,7 +22,7 @@ export default function Footer({lang}: { lang: string }) {
                 {/* Kopfzeile */}
                 <div className={"col-span-12 px-2 pt-10 pb-8 md:pt-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6 border-b border-light/10"}>
                     <div className={"space-y-3"}>
-                        <div className={"relative aspect-[1200/462] w-40 lg:w-52"}>
+                        <div className={"relative aspect-[1013/462] w-40 lg:w-52"}>
                             <Image src={"/assets/logo-graefe.webp"} alt={"Dr. Graefe – Rhinoplastik Hamburg"} fill
                                    className={"object-contain object-left"}/>
                         </div>
