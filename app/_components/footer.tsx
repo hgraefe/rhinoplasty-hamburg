@@ -23,7 +23,7 @@ export default function Footer({lang}: { lang: string }) {
                 <div className={"col-span-12 px-2 pt-10 pb-8 md:pt-12 flex flex-col md:flex-row md:items-end md:justify-between gap-6 border-b border-light/10"}>
                     <div className={"space-y-3"}>
                         <div className={"relative aspect-[1013/462] w-40 lg:w-52"}>
-                            <Image src={"/assets/logo-graefe.webp"} alt={"Dr. Graefe – Rhinoplastik Hamburg"} fill
+                            <Image src={"/assets/logo-graefe-v2.webp"} alt={"Dr. Graefe – Rhinoplastik Hamburg"} fill
                                    className={"object-contain object-left"}/>
                         </div>
                         <p className={"text-light-sub !text-left"}>{getTranslation(lang, "footer-tagline")}</p>
@@ -99,7 +99,6 @@ export default function Footer({lang}: { lang: string }) {
                 {/* Fußzeile */}
                 <div className={"col-span-12 px-2 py-5 border-t border-light/10 flex flex-col sm:flex-row justify-between gap-2 text-sm text-light-sub"}>
                     <span>© {new Date().getFullYear()} Dr. med. Hendrik Graefe</span>
-                    <span>Asklepios Klinik St. Georg · Hamburg</span>
                 </div>
             </div>
         </footer>

@@ -15,10 +15,32 @@ import {Menu} from "lucide-react";
 import {usePathname} from "next/navigation";
 import {useState} from "react";
 import HeaderLocaleButtons from "@/app/_components/header-locale-buttons";
+import {normalizePath} from "@/app/_components/nav-link";
+
+const SUB_PAGES: [string, string][] = [
+    ["septumplastik", "home-header-navbar-nose-correction-septumplasty"],
+    ["septorhinoplastik", "home-header-navbar-nose-correction-septorhinoplasty"],
+    ["nasenspitzenkorrektur", "home-header-navbar-nose-correction-nosetip-correction"],
+    ["nasenrueckenkorrektur", "home-header-navbar-nose-correction-nosespine-correction"],
+    ["revisionsoperation", "home-header-navbar-nose-correction-revisionsoperation"],
+];
 
 export default function HeaderNavSheet({locale}: { locale: string }) {
-    const path = usePathname();
+    const path = normalizePath(usePathname() ?? "");
     const [open, setOpen] = useState(false);
+
+    // Aktuelle Seite: goldener Balken links, halbfett. Mit section auch auf allen Unterseiten.
+    const link = (sub: string, key: string, section = false) => {
+        const href = `/${locale}${sub}`;
+        const active = path === href || (section && path.startsWith(href + "/"));
+        return (
+            <Link key={href} href={href} hrefLang={locale} onClick={() => setOpen(false)}
+                  aria-current={active ? "page" : undefined}
+                  className={`${active ? "font-semibold border-l-2 border-l-gold-dark bg-gold/15 pl-2" : ""} w-full border-b py-0.5`}>
+                {getTranslation(locale, key)}
+            </Link>
+        );
+    };
 
     return (
         <Sheet open={open} onOpenChange={setOpen}>
@@ -35,54 +57,14 @@ export default function HeaderNavSheet({locale}: { locale: string }) {
                     </SheetDescription>
                 </SheetHeader>
                 <nav className={"flex flex-col flex-grow w-full px-2 pt-6 space-y-2"}>
-                    <Link href={`/${locale}`} hrefLang={locale} onClick={() => setOpen(false)} as={`/${locale}`}
-                          className={`${path === "/de" || path === "/en" ? "font-bold" : ""} w-full border-b`}>
-                        {getTranslation(locale, "home-header-navbar-home")}
-                    </Link>
-                    <Link href={`/${locale}/nasenkorrektur`} hrefLang={locale} onClick={() => setOpen(false)}
-                          as={`/${locale}/nasenkorrektur`}
-                          className={`${path.startsWith("/de/nasenkorrektur") || path.startsWith("/en/nasenkorrektur") ? "font-bold" : ""} w-full border-b`}>
-                        {getTranslation(locale, "home-header-navbar-nose-correction")}
-                    </Link>
+                    {link("", "home-header-navbar-home")}
+                    {link("/nasenkorrektur", "home-header-navbar-nose-correction", true)}
                     <div className={"flex flex-col pl-4 space-y-2"}>
-                        <Link href={`/${locale}/nasenkorrektur/septumplastik`} hrefLang={locale} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/septumplastik`}
-                              className={`${path === "/de/nasenkorrektur/septumplastik" || path === "/en/nasenkorrektur/septumplastik" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-septumplasty")}
-                        </Link>
-                        <Link href={`/${locale}/nasenkorrektur/septorhinoplastik`} hrefLang={locale} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/septorhinoplastik`}
-                              className={`${path === "/de/nasenkorrektur/septorhinoplastik" || path === "/en/nasenkorrektur/septorhinoplastik" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-septorhinoplasty")}
-                        </Link>
-                        <Link href={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`} hrefLang={locale} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/nasenspitzenkorrektur`}
-                              className={`${path === "/de/nasenkorrektur/nasenspitzenkorrektur" || path === "/en/nasenkorrektur/nasenspitzenkorrektur" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-nosetip-correction")}
-                        </Link>
-                        <Link href={`/${locale}/nasenkorrektur/nasenrueckenkorrektur`} hrefLang={locale} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/nasenrueckenkorrektur`}
-                              className={`${path === "/de/nasenkorrektur/nasenrueckenkorrektur" || path === "/en/nasenkorrektur/nasenrueckenkorrektur" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-nosespine-correction")}
-                        </Link>
-                        <Link href={`/${locale}/nasenkorrektur/revisionsoperation`} hrefLang={locale} onClick={() => setOpen(false)}
-                              as={`/${locale}/nasenkorrektur/revisionsoperation`}
-                              className={`${path === "/de/nasenkorrektur/revisionsoperation" || path === "/en/nasenkorrektur/revisionsoperation" ? "font-bold" : ""} w-full border-b`}>
-                            {getTranslation(locale, "home-header-navbar-nose-correction-revisionsoperation")}
-                        </Link>
+                        {SUB_PAGES.map(([slug, key]) => link(`/nasenkorrektur/${slug}`, key))}
                     </div>
-                    <Link href={`/${locale}/dr-graefe`} hrefLang={locale} onClick={() => setOpen(false)} as={`/${locale}/dr-graefe`}
-                          className={`${path === "/de/dr-graefe" || path === "/en/dr-graefe" ? "font-bold" : ""} w-full border-b`}>
-                        {getTranslation(locale, "home-header-navbar-curriculum-vitae")}
-                    </Link>
-                    <Link href={`/${locale}/ablauf`} hrefLang={locale} onClick={() => setOpen(false)} as={`/${locale}/ablauf`}
-                          className={`${path === "/de/ablauf" || path === "/en/ablauf" ? "font-bold" : ""} w-full border-b`}>
-                        {getTranslation(locale, "home-header-navbar-process")}
-                    </Link>
-                    <Link href={`/${locale}/kontakt`} hrefLang={locale} onClick={() => setOpen(false)} as={`/${locale}/kontakt`}
-                          className={`${path === "/de/kontakt" || path === "/en/kontakt" ? "font-bold" : ""} w-full border-b`}>
-                        {getTranslation(locale, "home-header-navbar-contact")}
-                    </Link>
+                    {link("/dr-graefe", "home-header-navbar-curriculum-vitae")}
+                    {link("/ablauf", "home-header-navbar-process")}
+                    {link("/kontakt", "home-header-navbar-contact")}
                 </nav>
                 <SheetFooter className={"flex flex-row w-full justify-end"}>
                     <HeaderLocaleButtons locale={locale}/>

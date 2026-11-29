@@ -4,6 +4,8 @@ import {getTranslation} from "@/app/util";
 import NasenkorrekturDropdown from "@/app/_components/nasenkorrektur-dropdown";
 import HeaderNavSheet from "@/app/_components/header-nav-sheet";
 import Image from "next/image";
+import NavLink from "@/app/_components/nav-link";
+import HeaderDecoration from "@/app/_components/header-decoration";
 
 export default function Header({locale}: { locale: string }) {
     return (
@@ -12,9 +14,9 @@ export default function Header({locale}: { locale: string }) {
             <div className={"flex col-span-12 justify-between"}>
                 <div className={"flex items-center"}>
                     <Link href={`/${locale}`} hrefLang={locale} className={"flex items-center space-x-2 xl:space-x-4"} as={`/${locale}`}>
-                        <div className="relative aspect-[1013/462] h-10 lg:h-14">
+                        <div className="relative aspect-[1013/462] h-12 lg:h-[4.25rem]">
                             <Image
-                                src="/assets/logo-graefe-dark.webp"
+                                src="/assets/logo-graefe-dark-v2.webp"
                                 alt="Dr. Graefe – Rhinoplastik Hamburg"
                                 fill
                                 className="object-contain"
@@ -23,6 +25,8 @@ export default function Header({locale}: { locale: string }) {
                         {/*<h1 className={"text-2xl lg:text-4xl font-bold"}>Dr. Graefe</h1>*/}
                     </Link>
                 </div>
+                {/* Saisonale Deko zwischen Logo und Menü: Weihnachten, Silvester (siehe header-decoration.tsx) */}
+                <HeaderDecoration/>
                 <div className={"flex items-center justify-end"}>
                     <div className={"lg:hidden"}>
                         <HeaderNavSheet locale={locale}/>
@@ -30,25 +34,23 @@ export default function Header({locale}: { locale: string }) {
                     {/* Alles auf einer Linie, vertikal mittig zum Logo */}
                     <nav className={"hidden lg:flex lg:space-x-8 items-center"}>
                         <div className={"flex items-center lg:space-x-6"}>
-                            <Link href={`/${locale}`} hrefLang={locale} className={"nav-link"} as={`/${locale}`}>
+                            <NavLink href={`/${locale}`} hrefLang={locale} className={"nav-link"}>
                                 {getTranslation(locale, "home-header-navbar-home")}
-                            </Link>
+                            </NavLink>
                             <NasenkorrekturDropdown locale={locale}/>
-                            <Link href={`/${locale}/dr-graefe`} hrefLang={locale} className={"nav-link"}
-                                  as={`/${locale}/dr-graefe`}>
+                            <NavLink href={`/${locale}/dr-graefe`} hrefLang={locale} className={"nav-link"}>
                                 {getTranslation(locale, "home-header-navbar-curriculum-vitae")}
-                            </Link>
-                            <Link href={`/${locale}/ablauf`} hrefLang={locale} className={"nav-link"}
-                                  as={`/${locale}/ablauf`}>
+                            </NavLink>
+                            <NavLink href={`/${locale}/ablauf`} hrefLang={locale} className={"nav-link"}>
                                 {getTranslation(locale, "home-header-navbar-process")}
-                            </Link>
+                            </NavLink>
                         </div>
                         <div className={"flex items-center space-x-6"}>
                             <HeaderLocaleButtons locale={locale}/>
-                            <Link href={`/${locale}/kontakt`} hrefLang={locale}
+                            <NavLink href={`/${locale}/kontakt`} hrefLang={locale}
                                   className={"btn btn-dark btn-sm"}>
                                 {getTranslation(locale, "home-header-navbar-contact")}
-                            </Link>
+                            </NavLink>
                         </div>
                     </nav>
                 </div>

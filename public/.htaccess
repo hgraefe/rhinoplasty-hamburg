@@ -23,6 +23,11 @@ Options -Indexes
     <If "%{REQUEST_URI} =~ m#^/_next/static/#">
         Header set Cache-Control "public, max-age=31536000, immutable"
     </If>
+    # Bilder unter /assets/ haben keinen Hash im Namen: beim Server nachfragen,
+    # damit ausgetauschte Dateien (z. B. das Logo) sofort sichtbar sind
+    <If "%{REQUEST_URI} =~ m#^/assets/#">
+        Header set Cache-Control "no-cache"
+    </If>
     # HTML immer frisch prüfen, damit Änderungen sofort sichtbar sind
     <FilesMatch "\.html$">
         Header set Cache-Control "no-cache"

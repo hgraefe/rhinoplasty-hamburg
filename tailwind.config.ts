@@ -16,8 +16,9 @@ export default {
                 "xs": "375px",
             },
             gridTemplateColumns: {
-                "xs": "repeat(12, 20px)",
-                "s": "repeat(12, 25px)",
+                // minmax: auf Handys schmaler als 355 px schrumpfen die Spalten, statt über den Rand zu ragen
+                "xs": "repeat(12, minmax(0, 20px))",
+                "s": "repeat(12, minmax(0, 25px))",
                 "md": "repeat(12, 45px)",
                 "lg": "repeat(12, 64px)",
                 "xl": "repeat(12, 82px)",

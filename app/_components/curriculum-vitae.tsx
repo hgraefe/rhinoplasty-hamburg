@@ -6,6 +6,8 @@ import Kicker from "@/app/_components/kicker";
 import Stats from "@/app/_components/dr-graefe/stats";
 import Timeline, {TimelineEntry} from "@/app/_components/dr-graefe/timeline";
 import TrainingGrid from "@/app/_components/dr-graefe/training-grid";
+// Symbole: Funktion = schiefe Nase, Ästhetik = Profil, Rekonstruktion = Nase mit Rippen- und Ohrknorpel
+const FOCUS_ICONS = {1: "funktion", 2: "aesthetik", 3: "rekonstruktion"} as const;
 
 const GRID = "grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center";
 
@@ -37,7 +39,7 @@ function Portrait() {
         <div className={"relative w-full max-w-[24rem] mx-auto"}>
             <div aria-hidden className={"absolute inset-0 translate-x-4 translate-y-4 rounded-[2rem] border border-gold/50"}/>
             <div className={"relative aspect-[4/5] overflow-hidden rounded-[2rem] shadow-2xl"}>
-                <Image src={"/assets/graefe-portrait.webp"} alt={"Dr. med. Hendrik Graefe"} fill priority
+                <Image src={"/assets/graefe-portrait-v2.webp"} alt={"Dr. med. Hendrik Graefe"} fill priority
                        sizes={"(min-width: 1024px) 24rem, 80vw"}
                        className={"object-cover object-[50%_20%]"}/>
             </div>
@@ -67,8 +69,9 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         <div className={"lg:col-span-7 space-y-6"}>
                             <Reveal immediate><Kicker dark>{getTranslation(lang, "dr-graefe-hero-eyebrow")}</Kicker></Reveal>
                             <Reveal immediate delay={100}>
-                                <h1 className={"text-5xl md:text-6xl xl:text-7xl font-bold leading-[1.05]"}>
-                                    Dr. med.<br/>Hendrik Graefe
+                                {/* Immer zwei Zeilen: „Dr. med.“ / „Hendrik Graefe“ – Name bricht nie um, Schrift passt sich auf dem Handy der Breite an */}
+                                <h1 className={"text-[clamp(2rem,10.5vw,3rem)] md:text-6xl xl:text-7xl font-bold leading-[1.05]"}>
+                                    Dr. med.<br/><span className={"whitespace-nowrap"}>Hendrik Graefe</span>
                                 </h1>
                             </Reveal>
                             <Reveal immediate delay={200}>
@@ -132,17 +135,22 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                         <p className={"lg:columns-2 lg:gap-12"}>{getTranslation(lang, "curriculum-vitae-section-2-content")}</p>
                     </Reveal>
                     <div className={"grid md:grid-cols-3 gap-4 lg:gap-6"}>
-                        {[1, 2, 3].map((n, i) => (
+                        {([1, 2, 3] as const).map((n, i) => {
+                            const icon = FOCUS_ICONS[n];
+                            return (
                             <Reveal key={n} delay={i * 150} className={"h-full"}>
-                                <article className={"group relative h-full overflow-hidden rounded-2xl border border-primary/10 bg-light text-primary p-6 lg:p-8 motion-safe:transition-transform motion-safe:duration-500 hover:-translate-y-1.5 hover:shadow-xl"}>
+                                {/* Reine Info-Kachel: kein Hover-Effekt, damit sie nicht klickbar wirkt */}
+                                <article className={"relative h-full overflow-hidden rounded-2xl border border-primary/10 bg-light text-primary p-6 lg:p-8"}>
                                     <div aria-hidden
-                                         className={"absolute -right-10 -top-10 size-40 rounded-full bg-gold/10 blur-2xl motion-safe:transition-transform motion-safe:duration-700 group-hover:scale-150"}/>
-                                    <span className={"relative block text-5xl lg:text-6xl font-bold text-gold-dark/30"}>0{n}</span>
+                                         className={"absolute -right-10 -top-10 size-40 rounded-full bg-gold/10 blur-2xl"}/>
+                                    <Image src={`/assets/focus-${icon}.webp`} alt={""} aria-hidden width={400} height={400}
+                                           className={"relative size-24 lg:size-28"}/>
                                     <h3 className={"relative mt-4 text-2xl lg:text-3xl font-bold"}>{getTranslation(lang, `dr-graefe-focus-${n}-title`)}</h3>
                                     <p className={"relative mt-2 text-primary/75 !text-left"}>{getTranslation(lang, `dr-graefe-focus-${n}-text`)}</p>
                                 </article>
                             </Reveal>
-                        ))}
+                            );
+                        })}
                     </div>
                 </div>
             </section>

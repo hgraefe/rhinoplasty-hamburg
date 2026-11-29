@@ -3,6 +3,7 @@ import Header from "@/app/_components/header";
 import Footer from "@/app/_components/footer";
 import {bodyFont, headingFont} from "@/app/fonts";
 import {layoutMetadata} from "@/app/metadata";
+import {SiteJsonLd} from "@/app/_components/json-ld";
 
 export const metadata = layoutMetadata("de");
 
@@ -21,6 +22,7 @@ export default function RootLayout(
         <html lang={"de"} className={`${headingFont.variable} ${bodyFont.variable}`}>
         <body
             className={`${bodyFont.className} antialiased min-h-[100vh] flex flex-col text-primary bg-sand`}>
+        <SiteJsonLd lang={"de"}/>
         <Header locale={"de"}/>
         {children}
         <Footer lang={"de"}/>

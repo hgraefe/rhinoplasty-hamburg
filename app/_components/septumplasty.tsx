@@ -1,14 +1,15 @@
-import {getTranslation} from "@/app/util";
+import PageTitle, {SECTION_TITLE, TitleWithAddition} from "@/app/_components/page-title";
+import {FaqJsonLd} from "@/app/_components/json-ld";
+import {getText, getTranslation} from "@/app/util";
 
 export default function Septumplasty({lang}: { lang: string }) {
     return (
         <main className={"grid grid-cols-s gap-[5px] md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center"}>
+            <FaqJsonLd lang={lang} prefix={"septumplasty-section-2"} count={4}/>
             <div className={"col-span-12 flex flex-col space-y-12 items-center py-default"}>
-                <div className={"space-y-2 lg:w-[90%] lg:space-y-6"}>
-                    <h1 className={"text-4xl lg:text-5xl font-bold"}>{getTranslation(lang, "card-septumplasty")}</h1>
-                </div>
+                <PageTitle>{getTranslation(lang, "card-septumplasty")}</PageTitle>
                 <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
-                    <h3 className="text-3xl lg:text-4xl font-bold">
+                    <h3 className={SECTION_TITLE}>
                         {getTranslation(lang, "septumplasty-section-1-title")}
                     </h3>
                     <div>
@@ -18,11 +19,8 @@ export default function Septumplasty({lang}: { lang: string }) {
                     </div>
                 </div>
                 <div className="w-full lg:w-[90%] space-y-2 lg:space-y-6">
-                    <h3 className="hidden md:block text-3xl lg:text-4xl font-bold hyphens-auto">
-                        {getTranslation(lang, "septumplasty-section-2-title")}
-                    </h3>
-                    <h3 className="md:hidden text-3xl lg:text-4xl font-bold hyphens-auto">
-                        {getTranslation(lang, "septumplasty-section-2-title-small")}
+                    <h3 className={SECTION_TITLE}>
+                        <TitleWithAddition text={getText(lang, "septumplasty-section-2-title")}/>
                     </h3>
                     <div>
                         <h4 className="text-xl lg:text-2xl">

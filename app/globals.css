@@ -18,6 +18,14 @@ p, li, a {
     hyphens: auto;
 }
 
+/* Sehr schmale Handys (unter 375 px): etwas Rand, damit Text nicht am Bildschirmrand klebt.
+   Die Rasterspalten schrumpfen dafür mit (siehe tailwind.config.ts). */
+@media (max-width: 374px) {
+    .grid-cols-s {
+        padding-inline: 10px;
+    }
+}
+
 /* ---------- Buttons ----------
    .btn + Variante: .btn-light (heller Grund auf Grün), .btn-dark (grün auf hellem Grund),
    .btn-outline (Rahmen auf Grün), .btn-outline-current (Rahmen in Textfarbe).
@@ -71,6 +79,17 @@ p, li, a {
         transform: scaleX(1);
         transform-origin: left;
     }
+    /* Aktuelle Seite: dauerhaft unterstrichen, kräftigere Linie und halbfett */
+    .nav-link[aria-current="page"] {
+        @apply font-semibold;
+    }
+    .nav-link[aria-current="page"]::after {
+        @apply h-0.5;
+    }
+    /* Kontakt-Button auf der Kontaktseite: goldener Ring */
+    .btn[aria-current="page"] {
+        @apply ring-2 ring-gold-dark ring-offset-2 ring-offset-light;
+    }
 }
 
 @media (prefers-reduced-motion: no-preference) {
@@ -99,6 +118,156 @@ p, li, a {
             animation-range: entry 0% entry 55%;
         }
     }
+}
+
+/* ---------- Weihnachten: Rentierschlitten im Header (header-decoration.tsx) ----------
+   Fliegt in 10 s von links nach rechts, danach 6 s Pause. Bei „Bewegung reduzieren“ ausgeblendet. */
+.santa-fly {
+    left: -130px;
+    animation: santa-fly 16s linear infinite;
+}
+.santa-bob {
+    animation: santa-bob 1.8s ease-in-out infinite;
+}
+.santa-gallop {
+    transform-box: fill-box;
+    transform-origin: center;
+    animation: santa-gallop 0.9s ease-in-out infinite;
+}
+.santa-gallop-late {
+    animation-delay: 0.45s;
+}
+/* Goldstaub: bleibt relativ zum Schlitten zurück, sinkt und verblasst – wirkt wie eine Spur */
+.santa-dust {
+    position: absolute;
+    left: 4%;
+    width: 3px;
+    height: 3px;
+    border-radius: 9999px;
+    background: #C9A86A;
+    opacity: 0;
+    animation: santa-dust 1.2s ease-out infinite;
+}
+/* In der Pause (nach 62 %) unsichtbar, damit der Goldstaub nicht am Rand weiterrieselt */
+@keyframes santa-fly {
+    0% { left: -130px; opacity: 1; }
+    62% { left: calc(100% + 10px); opacity: 1; }
+    62.5% { opacity: 0; }
+    100% { left: calc(100% + 10px); opacity: 0; }
+}
+@keyframes santa-bob {
+    0%, 100% { transform: translateY(0); }
+    50% { transform: translateY(-2.5px); }
+}
+@keyframes santa-gallop {
+    0%, 100% { transform: rotate(-2deg) translateY(0); }
+    50% { transform: rotate(2deg) translateY(-1px); }
+}
+@keyframes santa-dust {
+    0% { opacity: 0.9; transform: translate(0, 0) scale(1); }
+    100% { opacity: 0; transform: translate(-55px, 10px) scale(0.4); }
+}
+
+/* ---------- Silvester/Neujahr: Raketen im Header (header-decoration.tsx) ----------
+   Jede Rakete: steigt auf (0–22 %), zerplatzt in 10 Funken (23–55 %), danach Pause bis zum nächsten Zyklus.
+   --burst = Höhe des Zerplatzens von oben, --delay = Startverzögerung, --hue = Farbe, --a = Funkenwinkel */
+.nye-rocket-lane {
+    width: 0;
+}
+.nye-trail {
+    position: absolute;
+    left: -1px;
+    top: 100%;
+    width: 2px;
+    height: 9px;
+    border-radius: 9999px;
+    background: linear-gradient(to top, transparent, var(--hue));
+    opacity: 0;
+    animation: nye-rise 7s ease-out infinite;
+    animation-delay: var(--delay);
+}
+.nye-burst {
+    position: absolute;
+    left: 0;
+    top: var(--burst);
+}
+/* Kurzer heller Blitz in der Mitte beim Zerplatzen */
+.nye-flash {
+    position: absolute;
+    left: -3px;
+    top: -3px;
+    width: 6px;
+    height: 6px;
+    border-radius: 9999px;
+    background: var(--hue);
+    opacity: 0;
+    animation: nye-flash 7s ease-out infinite;
+    animation-delay: var(--delay);
+}
+/* Schwerkraft: zieht jeden Strahl nach dem Zerplatzen immer schneller nach unten */
+.nye-fall {
+    position: absolute;
+    left: 0;
+    top: 0;
+    animation: nye-fall 7s infinite;
+    animation-delay: var(--delay);
+}
+@keyframes nye-fall {
+    0%, 23% { transform: translateY(0); animation-timing-function: cubic-bezier(.55, 0, 1, .6); }
+    60%, 100% { transform: translateY(calc(15px * var(--size))); }
+}
+/* Strahl: feine Leuchtspur vom Zentrum nach außen, verblassender Schweif, heller Funke an der Spitze.
+   --len variiert die Länge je Strahl, damit der Kranz dicht und unregelmäßig wirkt. */
+.nye-ray {
+    --reach: calc(var(--size) * var(--len, 1));
+    position: absolute;
+    left: -0.6px;
+    top: calc(-9px * var(--reach));
+    width: 1.2px;
+    height: calc(9px * var(--reach));
+    border-radius: 9999px;
+    background: linear-gradient(to top, transparent, var(--hue));
+    transform-origin: 50% 100%;
+    opacity: 0;
+    transform: rotate(var(--a)) translateY(0) scaleY(0.2);
+    animation: nye-ray 7s cubic-bezier(.15, .7, .3, 1) infinite;
+    animation-delay: var(--delay);
+}
+.nye-ray::after {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: -1px;
+    width: 2.4px;
+    height: 2.4px;
+    margin-left: -1.2px;
+    border-radius: 9999px;
+    /* Auf dem hellen Header ist die kräftige Farbe der „leuchtende“ Funke */
+    background: var(--hue);
+    filter: saturate(1.3) brightness(0.9);
+}
+@keyframes nye-rise {
+    0% { top: 100%; opacity: 0; }
+    3% { opacity: 1; }
+    22% { top: var(--burst); opacity: 1; }
+    23%, 100% { top: var(--burst); opacity: 0; }
+}
+@keyframes nye-flash {
+    0%, 22% { opacity: 0; transform: scale(0.4); }
+    23% { opacity: 1; transform: scale(1.2); }
+    28%, 100% { opacity: 0; transform: scale(1.8); }
+}
+@keyframes nye-ray {
+    0%, 22% { opacity: 0; transform: rotate(var(--a)) translateY(0) scaleY(0.2); }
+    24% { opacity: 1; transform: rotate(var(--a)) translateY(calc(-2px * var(--reach))) scaleY(0.9); }
+    33% { opacity: 1; transform: rotate(calc(var(--a) + var(--tilt) * 0.25)) translateY(calc(-9px * var(--reach))) scaleY(1); }
+    46% { opacity: 0.75; transform: rotate(calc(var(--a) + var(--tilt) * 0.7)) translateY(calc(-12px * var(--reach))) scaleY(0.8); }
+    60% { opacity: 0; transform: rotate(calc(var(--a) + var(--tilt))) translateY(calc(-13px * var(--reach))) scaleY(0.6); }
+    100% { opacity: 0; transform: rotate(calc(var(--a) + var(--tilt))) translateY(calc(-13px * var(--reach))) scaleY(0.6); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .santa-fly, .nye-show { display: none; }
 }
 
 @keyframes soft-rise {
