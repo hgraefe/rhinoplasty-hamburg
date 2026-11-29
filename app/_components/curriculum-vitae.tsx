@@ -112,11 +112,6 @@ export default function CurriculumVitae({lang}: { lang: string }) {
                             <h2 className={"text-3xl lg:text-4xl font-bold"}>{getTranslation(lang, "curriculum-vitae-section-1-title")}</h2>
                         </Reveal>
                         <Reveal delay={200}><p>{getTranslation(lang, "curriculum-vitae-section-1-content")}</p></Reveal>
-                        <Reveal delay={300}>
-                            {/* Gestaltete Signatur (bewusst nicht die echte Unterschrift) */}
-                            <Image src={"/assets/signature.webp"} alt={""} aria-hidden width={900} height={611}
-                                   className={"w-52 lg:w-60 h-auto mt-4"}/>
-                        </Reveal>
                     </div>
                     <div className={"lg:col-span-7 lg:pt-10"}>
                         <Timeline entries={careerEntries}/>

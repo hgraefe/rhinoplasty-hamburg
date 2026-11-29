@@ -1,5 +1,4 @@
 import Link from "next/link";
-import Image from "next/image";
 import {ArrowSmall, getText, getTranslation} from "@/app/util";
 import Reveal from "@/app/_components/reveal";
 import Kicker from "@/app/_components/kicker";
@@ -8,20 +7,15 @@ import WithExperienceYears from "@/app/_components/experience-years";
 export default function HeroSection({lang}: { lang: string }) {
     return (
         <section id={"hero"}
-                 className={"bg-primary grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center h-[calc(100vh-3.5rem)] lg:h-[calc(100vh-5rem)] relative overflow-hidden text-light"}>
+                 className={"bg-primary grid gap-[5px] grid-cols-s md:grid-cols-md md:gap-4 lg:grid-cols-lg lg:gap-5 xl:grid-cols-xl justify-center pb-10 md:pb-0 md:h-[calc(100vh-3.5rem)] lg:h-[calc(100vh-5rem)] relative overflow-hidden text-light"}>
             <div
-                className={"relative z-30 size-full flex flex-col col-span-12 md:col-span-8 md:justify-center lg:col-start-2 xl:col-span-6 mt-[4.5rem] px-2 space-y-8 xl:space-y-6 md:-top-1/4 lg:-top-[12.5%] xl:-top-[20%]"}>
+                className={"relative z-30 size-full flex flex-col col-span-12 md:col-span-8 md:justify-center lg:col-start-2 xl:col-span-6 mt-12 md:mt-[4.5rem] px-2 space-y-8 xl:space-y-6 md:-top-1/4 lg:-top-[12.5%] xl:-top-[20%]"}>
                 <Reveal immediate><Kicker dark>{getTranslation(lang, "home-hero-kicker")}</Kicker></Reveal>
                 <Reveal immediate delay={100}>
                     <h1 className={"text-4xl leading-[3rem] xl:text-6xl xl:leading-[1.1] font-bold"}>{getTranslation(lang, "home-hero-title")}</h1>
                 </Reveal>
                 <Reveal immediate delay={200}>
                     <p className={"text-light-sub !text-left max-w-xl !leading-relaxed"}><WithExperienceYears text={getText(lang, "home-hero-text")}/></p>
-                </Reveal>
-                <Reveal immediate delay={250}>
-                    {/* Gestaltete Signatur (bewusst nicht die echte Unterschrift) */}
-                    <Image src={"/assets/signature.webp"} alt={""} aria-hidden width={900} height={611}
-                           className={"w-44 xl:w-52 h-auto -my-2"}/>
                 </Reveal>
                 <Reveal immediate delay={300} className={"flex flex-wrap gap-3"}>
                     <Link href={`/${lang}/kontakt`} className={"group btn btn-light"}>
@@ -33,8 +27,9 @@ export default function HeroSection({lang}: { lang: string }) {
                     </Link>
                 </Reveal>
             </div>
-            <div className={"absolute inset-0 z-20 bg-gradient-to-t from-primary to-20% to-transparent"}/>
-            <div className={"absolute inset-0 z-10 container mx-auto flex justify-end items-end"}>
+            <div className={"hidden md:block absolute inset-0 z-20 bg-gradient-to-t from-primary to-20% to-transparent"}/>
+            {/* Mobil: Foto unter den Buttons im Fluss; ab md als Hintergrund rechts unten */}
+            <div className={"relative z-10 col-span-12 mt-8 flex justify-center md:mt-0 md:absolute md:inset-0 md:container md:mx-auto md:justify-end md:items-end"}>
                 {/*<div*/}
                 {/*    className={"relative opacity-65 aspect-[289/401] min-h-[20rem] h-1/2 max-h-[25rem] md:h-3/4 md:max-h-[32rem] lg:min-h-[20rem] lg:h-3/4 lg:max-h-[30rem] xl:min-h-[38rem] xl:h-3/4 xl:max-h-[64rem] -right-16 bg-[url('/assets/hero-stock-small.jpg')]"}*/}
                 {/*    style={{*/}
@@ -42,7 +37,7 @@ export default function HeroSection({lang}: { lang: string }) {
                 {/*        backgroundPosition: "center"*/}
                 {/*    }}/>*/}
                 <div
-                    className={"relative opacity-85 aspect-[1500/1559] min-h-[20rem] h-1/2 max-h-[25rem] md:h-3/4 md:max-h-[32rem] lg:min-h-[20rem] lg:h-3/4 lg:max-h-[30rem] xl:min-h-[38rem] xl:h-3/4 xl:max-h-[64rem] lg:right-8 bottom-16 bg-[url('/assets/new-hero-12-08.webp')]"}
+                    className={"relative opacity-85 aspect-[1500/1559] w-full max-w-[24rem] [mask-image:linear-gradient(to_bottom,black_75%,transparent)] md:[mask-image:none] md:w-auto md:max-w-none md:min-h-[20rem] md:h-3/4 md:max-h-[32rem] lg:min-h-[20rem] lg:h-3/4 lg:max-h-[30rem] xl:min-h-[38rem] xl:h-3/4 xl:max-h-[64rem] lg:right-8 md:bottom-16 bg-[url('/assets/new-hero-12-08.webp')]"}
                     style={{
                         backgroundSize: "cover",
                         backgroundPosition: "center"
